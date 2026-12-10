@@ -1,0 +1,42 @@
+{
+  "schema_version": "track_b_drr_authorization_receipt_v1",
+  "receipt_id": "TRACK-B-AUTH-B0-B2-2026-12-09",
+  "timestamp": "2026-12-09T22:15:51+05:30",
+  "authorization_scope": "Conditional isolated Track B DRR B0-B2 implementation and synthetic verification only",
+  "human_approval_basis": {
+    "approved_scope": "Independent frozen gate, score-aware ranking contract, four-cell B0/B1/B2-A/B2-B isolated implementation, and synthetic verification methodology",
+    "corresponding_decision_items": [
+      "D-B1 (enacted for isolated B0-B2 synthetic implementation)",
+      "D-B2 (enacted for last-positive duplicate score policy, exact normalized fusion, rule-class priority, and tie order)"
+    ],
+    "deferred_or_unapproved_items": [
+      "D-B3 (Optional canonical BM25F matched controls - DEFERRED)",
+      "D-B4 (Capability extraction/matching - DEFERRED; offline human review required)",
+      "D-B5 (Coverage selection / MMR - DEFERRED)",
+      "D-B6 (Fresh N=400 dataset & selection protocol - PENDING SEPARATE DATA AUTHORIZATION)",
+      "D-B7 (Fresh latency schedule & qualification design - PENDING)"
+    ]
+  },
+  "package_provenance": {
+    "package_path": "COMMANDMENT_DRR_TRACK_B_ENGINEERING.zip",
+    "package_sha256": "2bc313fd34332a03db2cf3e0c9290d9aaa00ab073583daf35a940cabe5742e1d",
+    "SPEC.md_sha256": "ff7b9f6e02470d2aa60b4d03ded092587b57bf2196bcd52692e46752baa7e943",
+    "PROTOCOL.md_sha256": "d45a16bcc5e80734d5ade99bf37d533305f8fa2be58681ba4fbb965f093ace57",
+    "DECISIONS.md_sha256": "0afba5022985b460e305860187a5bbd153a39ee854c00df0619d8d278e1f34e8",
+    "reference.py_sha256": "cc896cf52a4a39db64ee16a7e92b41b6ac86263be191de9c48ff83cb44983396",
+    "test_reference.py_sha256": "1bab28eac4b046516082a03f55a47539d0f61a2a95b15bba4410c6fcc9ff0ecc"
+  },
+  "canonical_governance_preserved": {
+    "active_decision_log": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log_v59.md",
+    "active_decision_log_sha256": "b24a55c9e910d9d6e103e84b5ee91a7a9bc8f7e9d1898d28ac8ed6fbb782e267",
+    "active_manifest": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_manifest_v61.json",
+    "active_manifest_sha256": "ec3cc8aac435a5e96517b693de1f359912d7c0f72a26b075c1d540ab9a04571e",
+    "auth_01_to_11_renumbered_or_modified": false
+  },
+  "explicit_prohibitions": [
+    "No corpus runs (historical 370, fresh N=400, Dev-Extension v1, or quarantined suites)",
+    "No modification to Router v4 (71503b3e...) or frozen Router v5 candidate (4ed04983...)",
+    "No BM25F, B3 capability extraction, B5 coverage/MMR, or B6 gate edits",
+    "No production hook activation (.agents/hooks.json enabled=false)"
+  ]
+}

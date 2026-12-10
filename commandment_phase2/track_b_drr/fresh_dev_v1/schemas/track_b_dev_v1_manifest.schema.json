@@ -1,0 +1,83 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TRACK_B_DEV_V1 Sealed Dataset Manifest Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "schema_version",
+    "dataset_name",
+    "status",
+    "canonical_catalog_sha256",
+    "prompts_file",
+    "labels_file",
+    "expected_counts",
+    "duplicate_policy",
+    "quarantine_attestation"
+  ],
+  "properties": {
+    "schema_version": {"type": "string", "const": "track_b_dev_v1_dataset_manifest_v1"},
+    "dataset_name": {"type": "string", "const": "TRACK_B_DEV_V1"},
+    "status": {"type": "string", "enum": ["TEMPLATE_UNSEALED", "SEALED_FOR_AUTHORIZED_EVALUATION"]},
+    "canonical_catalog_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+    "prompts_file": {
+      "type": "object",
+      "required": ["path", "bytes", "sha256", "record_count"],
+      "properties": {
+        "path": {"type": "string"},
+        "bytes": {"type": "integer", "minimum": 0},
+        "sha256": {"type": "string", "pattern": "^([0-9a-f]{64}|PENDING_AUTHORING)$"},
+        "record_count": {"type": "integer", "minimum": 0}
+      }
+    },
+    "labels_file": {
+      "type": "object",
+      "required": ["path", "bytes", "sha256", "record_count"],
+      "properties": {
+        "path": {"type": "string"},
+        "bytes": {"type": "integer", "minimum": 0},
+        "sha256": {"type": "string", "pattern": "^([0-9a-f]{64}|PENDING_AUTHORING)$"},
+        "record_count": {"type": "integer", "minimum": 0}
+      }
+    },
+    "expected_counts": {
+      "type": "object",
+      "required": [
+        "total",
+        "negative_ordinary",
+        "negative_hard_technical",
+        "required_single",
+        "required_multi",
+        "required_multi_three_plus_tasks_min",
+        "capability_gap",
+        "cross_provider_edge"
+      ],
+      "properties": {
+        "total": {"type": "integer", "const": 400},
+        "negative_ordinary": {"type": "integer", "const": 60},
+        "negative_hard_technical": {"type": "integer", "const": 60},
+        "required_single": {"type": "integer", "const": 100},
+        "required_multi": {"type": "integer", "const": 100},
+        "required_multi_three_plus_tasks_min": {"type": "integer", "const": 40},
+        "capability_gap": {"type": "integer", "const": 50},
+        "cross_provider_edge": {"type": "integer", "const": 30}
+      }
+    },
+    "duplicate_policy": {
+      "type": "object",
+      "required": ["exact_normalized_allowed", "trigram_jaccard_review_threshold"],
+      "properties": {
+        "exact_normalized_allowed": {"type": "boolean", "const": false},
+        "trigram_jaccard_review_threshold": {"type": "number", "const": 0.8}
+      }
+    },
+    "quarantine_attestation": {
+      "type": "object",
+      "required": ["dev_extension_v1_accessed", "confirmation_suites_accessed", "historical_dev_only_allowlist"],
+      "properties": {
+        "dev_extension_v1_accessed": {"type": "boolean", "const": false},
+        "confirmation_suites_accessed": {"type": "boolean", "const": false},
+        "historical_dev_only_allowlist": {"type": "boolean", "const": true}
+      }
+    }
+  }
+}

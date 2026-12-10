@@ -1,0 +1,15 @@
+{
+  "Pipe_BAC_tau_10.0_w_Bypass_Strict_v3": {
+    "config_id": "Pipe_BAC_tau_10.0_w_Bypass_Strict_v3",
+    "pipeline_id": "Pipe_BAC_Provider_v3",
+    "total_invocations": 8000,
+    "mean_ms": 3.104,
+    "p50_ms": 0.365,
+    "p95_ms": 1.155,
+    "p99_ms": 30.042,
+    "max_ms": 1231.465,
+    "total_wall_s": 24.84,
+    "passes_latency": true,
+    "threshold_p95_ms": 50.0
+  }
+}

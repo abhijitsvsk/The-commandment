@@ -1,0 +1,120 @@
+{
+  "version": "v5.0.0-rev2",
+  "authorization_basis": "AUTH-04 / AUTH-05 (Decision Log v58, Manifest v60)",
+  "corpus_isolation": {
+    "development_pool": {
+      "N": 370,
+      "N_req": 154,
+      "N_single": 101,
+      "N_multi": 53,
+      "N_neg": 152,
+      "N_cap_gap": 42,
+      "N_cross_provider": 22
+    },
+    "dev_extension_v1": {
+      "N": 150,
+      "N_req": 60,
+      "N_single": 35,
+      "N_multi": 25,
+      "N_neg": 65,
+      "N_cap_gap": 15,
+      "N_cross_provider": 10
+    }
+  },
+  "latency_contract": {
+    "executable": "C:\\Users\\jithu\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "percentile_formula": "ceil(p * N) - 1",
+    "strict_p95_threshold_ms": 50.0,
+    "strict_comparison": "<",
+    "dev_schedule": {
+      "prompts": 80,
+      "warmup_passes": 1,
+      "repetitions": 100,
+      "total_invocations": 8000,
+      "nearest_rank_indices": {"p50": 3999, "p90": 7199, "p95": 7599, "p99": 7919, "max": 7999}
+    },
+    "e7_schedule_proposed": {
+      "prompts": 150,
+      "warmup_passes": 1,
+      "repetitions": 54,
+      "total_invocations": 8100,
+      "nearest_rank_indices": {"p50": 4049, "p90": 7289, "p95": 7694, "p99": 8018, "max": 8099}
+    }
+  },
+  "experiments": {
+    "E-0": {
+      "description": "Exact Router v4 baseline parity with telemetry instrumentation",
+      "use_enriched_meta": false,
+      "use_synonyms": false,
+      "use_decomposition": false,
+      "use_hierarchy": false,
+      "tau_meta": 9.0,
+      "consensus_meta_min": 6.0,
+      "full_consensus_min": 12.0
+    },
+    "E-1": {
+      "description": "Fielded SKILL.md metadata enrichment ablation (refit global meta N=95 only)",
+      "use_enriched_meta": true,
+      "use_synonyms": false,
+      "use_decomposition": false,
+      "use_hierarchy": false,
+      "tau_meta": 9.0,
+      "consensus_meta_min": 6.0,
+      "full_consensus_min": 12.0
+    },
+    "E-2": {
+      "description": "Domain-scoped synonym expansion ablation (raw Q0 operational gate)",
+      "use_enriched_meta": false,
+      "use_synonyms": true,
+      "expanded_gate": false,
+      "use_decomposition": false,
+      "use_hierarchy": false,
+      "tau_meta": 9.0,
+      "consensus_meta_min": 6.0,
+      "full_consensus_min": 12.0
+    },
+    "E-3": {
+      "description": "Conservative query decomposition + Top-15 NMARRF + 1/6 rule bonus",
+      "use_enriched_meta": false,
+      "use_synonyms": false,
+      "use_decomposition": true,
+      "use_hierarchy": false,
+      "sub_aspect_weight_grid": [0.5, 0.8, 1.0],
+      "top_k_aspect": 15,
+      "rrf_k": 60,
+      "rule_bonus_rational": [1, 6],
+      "m0_mode": "v4_parity",
+      "tau_meta": 9.0,
+      "consensus_meta_min": 6.0,
+      "full_consensus_min": 12.0
+    },
+    "E-4": {
+      "description": "Partitioned 68/27 GSD hierarchy with equal family weights (w_gsd=w_gen=1.0)",
+      "use_enriched_meta": false,
+      "use_synonyms": false,
+      "use_decomposition": false,
+      "use_hierarchy": true,
+      "w_gsd": 1.0,
+      "w_gen": 1.0,
+      "top_k_family": 15,
+      "rule_bonus_rational": [1, 6],
+      "tau_meta": 9.0,
+      "consensus_meta_min": 6.0,
+      "full_consensus_min": 12.0
+    },
+    "E-5": {
+      "description": "Incremental composite integration (fixed order E1 -> E2 -> E3 -> E4 with rollback)",
+      "sequential_order": ["E-1", "E-2", "E-3", "E-4"],
+      "tau_meta": 9.0,
+      "consensus_meta_min": 6.0,
+      "full_consensus_min": 12.0
+    },
+    "E-6": {
+      "description": "Bounded 6-configuration scalar Q0 gate recalibration (no adaptive expansion)",
+      "tau_meta_grid": [9.0, 8.0, 7.5],
+      "full_consensus_min_grid": [12.0, 8.0],
+      "consensus_meta_min": 6.0,
+      "stop_on_infeasible": "NO_FREEZE_DO_NOT_CONSUME_DEV_EXT"
+    }
+  }
+}

@@ -1,0 +1,961 @@
+{
+  "version": "v5.0.0-authored-skillmd",
+  "created_at": "2026-12-09T21:12:00+05:30",
+  "authorization_basis": "AUTH-04 / AUTH-05 (AMD-D6-A Revision 2)",
+  "total_rules": 30,
+  "acronym_exception_count": 12,
+  "phrase_rule_count": 18,
+  "rules": [
+    {
+      "rule_id": "SYN-ACR-01",
+      "trigger": [
+        "a11y"
+      ],
+      "domain_anchors": [
+        "web",
+        "html",
+        "ui",
+        "css",
+        "frontend",
+        "aria",
+        "wcag",
+        "dom",
+        "component"
+      ],
+      "append_tokens": [
+        "accessibility",
+        "aria"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "a11y-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\a11y-debugging\\SKILL.md",
+        "source_sha256": "159587fc580e6112528bedcd89d8c69a52d2fbb54602f10c71d7d5ec8fdbf299",
+        "line_ranges": [
+          "L2",
+          "L3",
+          "L10",
+          "L41"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-02",
+      "trigger": [
+        "wcag"
+      ],
+      "domain_anchors": [
+        "web",
+        "html",
+        "ui",
+        "contrast",
+        "frontend",
+        "screen",
+        "aria",
+        "a11y"
+      ],
+      "append_tokens": [
+        "accessibility",
+        "a11y"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "a11y-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\a11y-debugging\\SKILL.md",
+        "source_sha256": "159587fc580e6112528bedcd89d8c69a52d2fbb54602f10c71d7d5ec8fdbf299",
+        "line_ranges": [
+          "L3",
+          "L10",
+          "L12",
+          "L18"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-03",
+      "trigger": [
+        "lcp"
+      ],
+      "domain_anchors": [
+        "page",
+        "web",
+        "image",
+        "hero",
+        "paint",
+        "render",
+        "performance",
+        "devtools"
+      ],
+      "append_tokens": [
+        "largest",
+        "contentful"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "debug-optimize-lcp",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\SKILL.md",
+        "source_sha256": "8898b35108b12f73cef83a08964ffff0ebfad429389ffd42cb49a423025657ae",
+        "line_ranges": [
+          "L2",
+          "L3",
+          "L6",
+          "L8"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-04",
+      "trigger": [
+        "cwv"
+      ],
+      "domain_anchors": [
+        "page",
+        "web",
+        "lcp",
+        "inp",
+        "cls",
+        "vitals",
+        "latency",
+        "devtools"
+      ],
+      "append_tokens": [
+        "core",
+        "vitals"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "debug-optimize-lcp",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\SKILL.md",
+        "source_sha256": "8898b35108b12f73cef83a08964ffff0ebfad429389ffd42cb49a423025657ae",
+        "line_ranges": [
+          "L3"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-05",
+      "trigger": [
+        "ttfb"
+      ],
+      "domain_anchors": [
+        "page",
+        "lcp",
+        "server",
+        "latency",
+        "load",
+        "network",
+        "devtools",
+        "vitals"
+      ],
+      "append_tokens": [
+        "lcp",
+        "vitals"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "debug-optimize-lcp",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\SKILL.md",
+        "source_sha256": "8898b35108b12f73cef83a08964ffff0ebfad429389ffd42cb49a423025657ae",
+        "line_ranges": [
+          "L22",
+          "L23",
+          "L49",
+          "L108"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-06",
+      "trigger": [
+        "inp"
+      ],
+      "domain_anchors": [
+        "web",
+        "ui",
+        "html",
+        "interaction",
+        "paint",
+        "cwv",
+        "vitals",
+        "css"
+      ],
+      "append_tokens": [
+        "vitals",
+        "modern"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "modern-web-guidance",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\modern-web-guidance-plugin\\skills\\modern-web-guidance\\SKILL.md",
+        "source_sha256": "cb98fcd2236e65c8d0c5cda6c4b6a4c0681559694c8e2bb5207546d0f0ff117b",
+        "line_ranges": [
+          "L2",
+          "L4",
+          "L5",
+          "L9"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-07",
+      "trigger": [
+        "iam"
+      ],
+      "domain_anchors": [
+        "gcp",
+        "google",
+        "cloud",
+        "service",
+        "account",
+        "role",
+        "permission",
+        "adc"
+      ],
+      "append_tokens": [
+        "auth",
+        "identity"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "google-cloud-recipe-auth",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\google-cloud-recipe-auth\\SKILL.md",
+        "source_sha256": "3415b14510b1b32a25a04233d2e81b2c8f4a923e4a40486f5b6fe5a4439afa54",
+        "line_ranges": [
+          "L6",
+          "L9",
+          "L14",
+          "L57"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-08",
+      "trigger": [
+        "adc"
+      ],
+      "domain_anchors": [
+        "gcp",
+        "google",
+        "cloud",
+        "iam",
+        "credential",
+        "credentials",
+        "auth",
+        "token"
+      ],
+      "append_tokens": [
+        "application",
+        "credentials"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "google-cloud-recipe-auth",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\google-cloud-recipe-auth\\SKILL.md",
+        "source_sha256": "3415b14510b1b32a25a04233d2e81b2c8f4a923e4a40486f5b6fe5a4439afa54",
+        "line_ranges": [
+          "L6",
+          "L42",
+          "L88",
+          "L222"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-09",
+      "trigger": [
+        "oidc"
+      ],
+      "domain_anchors": [
+        "gcp",
+        "google",
+        "cloud",
+        "github",
+        "workload",
+        "identity",
+        "federation",
+        "iam"
+      ],
+      "append_tokens": [
+        "identity",
+        "auth"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "google-cloud-recipe-auth",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\google-cloud-recipe-auth\\SKILL.md",
+        "source_sha256": "3415b14510b1b32a25a04233d2e81b2c8f4a923e4a40486f5b6fe5a4439afa54",
+        "line_ranges": [
+          "L193",
+          "L239",
+          "L242",
+          "L259"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-10",
+      "trigger": [
+        "chips"
+      ],
+      "domain_anchors": [
+        "cookie",
+        "cookies",
+        "samesite",
+        "browser",
+        "iframe",
+        "partitioned",
+        "401",
+        "403"
+      ],
+      "append_tokens": [
+        "partitioned",
+        "cookie"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "cookie-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\cookie-debugging\\SKILL.md",
+        "source_sha256": "eeb526491ce5de6f3881301886ed9c5a7fe3bd3f328e81ab39ab63510ccb0c60",
+        "line_ranges": [
+          "L3",
+          "L88",
+          "L102"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-11",
+      "trigger": [
+        "oom"
+      ],
+      "domain_anchors": [
+        "node",
+        "javascript",
+        "js",
+        "heap",
+        "browser",
+        "memory",
+        "v8",
+        "devtools"
+      ],
+      "append_tokens": [
+        "memory",
+        "heap"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "memory-leak-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\SKILL.md",
+        "source_sha256": "895127ac55a3f2c4e0ca9be496e84165eee6408637c2bcc5516d69170a8de80e",
+        "line_ranges": [
+          "L3",
+          "L12",
+          "L16",
+          "L19"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-ACR-12",
+      "trigger": [
+        "uat"
+      ],
+      "domain_anchors": [
+        "gsd",
+        "phase",
+        "milestone",
+        "roadmap",
+        "plan",
+        "audit",
+        "verify"
+      ],
+      "append_tokens": [
+        "gsd",
+        "audit"
+      ],
+      "is_acronym_exception": true,
+      "provenance": {
+        "skill_id": "gsd-audit-uat",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-audit-uat\\SKILL.md",
+        "source_sha256": "116b1e877862ca7bf00a3d70996af25c7e56cb4cea44ead32e4cc5f8b57b82b5",
+        "line_ranges": [
+          "L2",
+          "L3",
+          "L7",
+          "L11"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-01",
+      "trigger": [
+        "floating",
+        "element"
+      ],
+      "domain_anchors": [
+        "html",
+        "css",
+        "web",
+        "ui",
+        "dialog",
+        "popover",
+        "anchor"
+      ],
+      "append_tokens": [
+        "popover",
+        "anchor"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "modern-web-guidance",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\modern-web-guidance-plugin\\skills\\modern-web-guidance\\SKILL.md",
+        "source_sha256": "cb98fcd2236e65c8d0c5cda6c4b6a4c0681559694c8e2bb5207546d0f0ff117b",
+        "line_ranges": [
+          "L4",
+          "L9",
+          "L11",
+          "L48"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-02",
+      "trigger": [
+        "screen",
+        "reader"
+      ],
+      "domain_anchors": [
+        "web",
+        "html",
+        "aria",
+        "contrast",
+        "a11y",
+        "wcag",
+        "accessibility",
+        "focus"
+      ],
+      "append_tokens": [
+        "a11y",
+        "aria"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "a11y-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\a11y-debugging\\SKILL.md",
+        "source_sha256": "159587fc580e6112528bedcd89d8c69a52d2fbb54602f10c71d7d5ec8fdbf299",
+        "line_ranges": [
+          "L3",
+          "L10",
+          "L41"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-03",
+      "trigger": [
+        "color",
+        "contrast"
+      ],
+      "domain_anchors": [
+        "web",
+        "html",
+        "ui",
+        "css",
+        "accessibility",
+        "a11y",
+        "aria",
+        "wcag"
+      ],
+      "append_tokens": [
+        "a11y",
+        "accessibility"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "a11y-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\a11y-debugging\\SKILL.md",
+        "source_sha256": "159587fc580e6112528bedcd89d8c69a52d2fbb54602f10c71d7d5ec8fdbf299",
+        "line_ranges": [
+          "L3",
+          "L74",
+          "L76",
+          "L81"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-04",
+      "trigger": [
+        "heap",
+        "memory"
+      ],
+      "domain_anchors": [
+        "node",
+        "javascript",
+        "js",
+        "browser",
+        "v8",
+        "devtools",
+        "leak",
+        "oom"
+      ],
+      "append_tokens": [
+        "heapsnapshot",
+        "retainers"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "memory-leak-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\SKILL.md",
+        "source_sha256": "895127ac55a3f2c4e0ca9be496e84165eee6408637c2bcc5516d69170a8de80e",
+        "line_ranges": [
+          "L3",
+          "L19"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-05",
+      "trigger": [
+        "detached",
+        "dom"
+      ],
+      "domain_anchors": [
+        "node",
+        "javascript",
+        "js",
+        "browser",
+        "memory",
+        "leak",
+        "heap",
+        "devtools"
+      ],
+      "append_tokens": [
+        "memory",
+        "heapsnapshot"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "memory-leak-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\SKILL.md",
+        "source_sha256": "895127ac55a3f2c4e0ca9be496e84165eee6408637c2bcc5516d69170a8de80e",
+        "line_ranges": [
+          "L3",
+          "L8",
+          "L48"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-06",
+      "trigger": [
+        "first",
+        "byte"
+      ],
+      "domain_anchors": [
+        "page",
+        "web",
+        "lcp",
+        "cwv",
+        "latency",
+        "render",
+        "network"
+      ],
+      "append_tokens": [
+        "ttfb",
+        "lcp"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "debug-optimize-lcp",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\SKILL.md",
+        "source_sha256": "8898b35108b12f73cef83a08964ffff0ebfad429389ffd42cb49a423025657ae",
+        "line_ranges": [
+          "L22",
+          "L23",
+          "L49",
+          "L108"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-07",
+      "trigger": [
+        "partitioned",
+        "cookie"
+      ],
+      "domain_anchors": [
+        "browser",
+        "samesite",
+        "httponly",
+        "auth",
+        "iframe",
+        "401",
+        "403",
+        "chips"
+      ],
+      "append_tokens": [
+        "cookies",
+        "chips"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "cookie-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\cookie-debugging\\SKILL.md",
+        "source_sha256": "eeb526491ce5de6f3881301886ed9c5a7fe3bd3f328e81ab39ab63510ccb0c60",
+        "line_ranges": [
+          "L3",
+          "L88",
+          "L102"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-08",
+      "trigger": [
+        "session",
+        "cookie"
+      ],
+      "domain_anchors": [
+        "browser",
+        "samesite",
+        "httponly",
+        "auth",
+        "redirect",
+        "401",
+        "403",
+        "consent"
+      ],
+      "append_tokens": [
+        "cookies",
+        "samesite"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "cookie-debugging",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\cookie-debugging\\SKILL.md",
+        "source_sha256": "eeb526491ce5de6f3881301886ed9c5a7fe3bd3f328e81ab39ab63510ccb0c60",
+        "line_ranges": [
+          "L3",
+          "L16",
+          "L18",
+          "L22"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-09",
+      "trigger": [
+        "service",
+        "account"
+      ],
+      "domain_anchors": [
+        "gcp",
+        "google",
+        "cloud",
+        "iam",
+        "adc",
+        "auth",
+        "token",
+        "role"
+      ],
+      "append_tokens": [
+        "iam",
+        "auth"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "google-cloud-recipe-auth",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\google-cloud-recipe-auth\\SKILL.md",
+        "source_sha256": "3415b14510b1b32a25a04233d2e81b2c8f4a923e4a40486f5b6fe5a4439afa54",
+        "line_ranges": [
+          "L6",
+          "L9",
+          "L13",
+          "L14"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-10",
+      "trigger": [
+        "application",
+        "default"
+      ],
+      "domain_anchors": [
+        "gcp",
+        "google",
+        "cloud",
+        "iam",
+        "credentials",
+        "auth",
+        "role"
+      ],
+      "append_tokens": [
+        "adc",
+        "iam"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "google-cloud-recipe-auth",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\google-cloud-recipe-auth\\SKILL.md",
+        "source_sha256": "3415b14510b1b32a25a04233d2e81b2c8f4a923e4a40486f5b6fe5a4439afa54",
+        "line_ranges": [
+          "L6",
+          "L267"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-11",
+      "trigger": [
+        "browser",
+        "extension"
+      ],
+      "domain_anchors": [
+        "chrome",
+        "manifest",
+        "v3",
+        "popup",
+        "side",
+        "panel",
+        "tabs",
+        "store"
+      ],
+      "append_tokens": [
+        "chrome",
+        "manifest"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "chrome-extensions",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\modern-web-guidance-plugin\\skills\\chrome-extensions\\SKILL.md",
+        "source_sha256": "c67d9e4ba9da93ed0da8b0147235e5890aa24e659548f65b7765c5af0a470c3f",
+        "line_ranges": [
+          "L2",
+          "L4",
+          "L5",
+          "L6"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-12",
+      "trigger": [
+        "side",
+        "panel"
+      ],
+      "domain_anchors": [
+        "chrome",
+        "extension",
+        "extensions",
+        "manifest",
+        "v3",
+        "browser"
+      ],
+      "append_tokens": [
+        "chrome",
+        "manifest"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "chrome-extensions",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\modern-web-guidance-plugin\\skills\\chrome-extensions\\SKILL.md",
+        "source_sha256": "c67d9e4ba9da93ed0da8b0147235e5890aa24e659548f65b7765c5af0a470c3f",
+        "line_ranges": [
+          "L8",
+          "L42",
+          "L47",
+          "L54"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-13",
+      "trigger": [
+        "knowledge",
+        "graph"
+      ],
+      "domain_anchors": [
+        "code",
+        "repo",
+        "repository",
+        "docs",
+        "community",
+        "communities",
+        "ast",
+        "cluster"
+      ],
+      "append_tokens": [
+        "graphify",
+        "clustered"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "graphify",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\graphify\\SKILL.md",
+        "source_sha256": "988c8730885b218ba4ce2cf0d4466b537a5d4b44f7a26faaaa2c4be2af7a05a1",
+        "line_ranges": [
+          "L3",
+          "L9",
+          "L48",
+          "L260"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-14",
+      "trigger": [
+        "scheduled",
+        "task"
+      ],
+      "domain_anchors": [
+        "automation",
+        "cron",
+        "recurring",
+        "background",
+        "sidecar",
+        "schedule"
+      ],
+      "append_tokens": [
+        "automation",
+        "sidecar"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "automation",
+        "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\automation\\SKILL.md",
+        "source_sha256": "43f296abc2f206dc625669d38035be3b61a46cad1596b27dbf1134d30cf8d36b",
+        "line_ranges": [
+          "L3",
+          "L8",
+          "L10",
+          "L14"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-15",
+      "trigger": [
+        "continuation",
+        "handoff"
+      ],
+      "domain_anchors": [
+        "context",
+        "window",
+        "token",
+        "usage",
+        "history",
+        "chat",
+        "antigravity"
+      ],
+      "append_tokens": [
+        "contextguard",
+        "context"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "contextguard",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\contextguard\\skills\\contextguard\\SKILL.md",
+        "source_sha256": "dbbe69eb27eeaf6c5de07a97d906ceb1a140d1cd488a19ce8e370e51f6ccd16c",
+        "line_ranges": [
+          "L4",
+          "L6",
+          "L33"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-16",
+      "trigger": [
+        "interactive",
+        "widget"
+      ],
+      "domain_anchors": [
+        "html",
+        "chat",
+        "artifact",
+        "diagram",
+        "chart",
+        "visual",
+        "ui"
+      ],
+      "append_tokens": [
+        "generative",
+        "html"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "generative_ui",
+        "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\generative_ui\\SKILL.md",
+        "source_sha256": "d073ec25e2091c3f76fbaa4fe345e54c2ea2377a08b3a330619b075d371c5987",
+        "line_ranges": [
+          "L3"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-17",
+      "trigger": [
+        "binary",
+        "decompile"
+      ],
+      "domain_anchors": [
+        "arm64",
+        "macho",
+        "elf",
+        "firmware",
+        "frida",
+        "asm",
+        "disassemble",
+        "rea"
+      ],
+      "append_tokens": [
+        "rea",
+        "disassemble"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "reverse-engineer-anything",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\reverse-engineer-anything\\SKILL.md",
+        "source_sha256": "fbcd39d6abe803cf7aa49c1880815bc8e22ba2af87a23681944f687bb7629eb1",
+        "line_ranges": [
+          "L3",
+          "L9",
+          "L11",
+          "L14"
+        ]
+      }
+    },
+    {
+      "rule_id": "SYN-PHR-18",
+      "trigger": [
+        "phase",
+        "dependencies"
+      ],
+      "domain_anchors": [
+        "gsd",
+        "roadmap",
+        "milestone",
+        "plan",
+        "depends"
+      ],
+      "append_tokens": [
+        "roadmap",
+        "gsd"
+      ],
+      "is_acronym_exception": false,
+      "provenance": {
+        "skill_id": "gsd-analyze-dependencies",
+        "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-analyze-dependencies\\SKILL.md",
+        "source_sha256": "11022127c5c1268da25ed1c788634379429fd523a17a06f5624e3fe6989c6751",
+        "line_ranges": [
+          "L3",
+          "L12",
+          "L20",
+          "L22"
+        ]
+      }
+    }
+  ]
+}

@@ -1,0 +1,76 @@
+{
+  "schema_version": "track_b_drr_historical_regression_artifact_manifest_v1",
+  "authorization_receipt": "TRACK-B-AUTH-HIST-REG-2026-12-09",
+  "artifacts": {
+    "DRR_PROPOSED_HISTORICAL_REGRESSION_PROTOCOL.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_PROPOSED_HISTORICAL_REGRESSION_PROTOCOL.md",
+      "bytes": 7482,
+      "sha256": "8bfca2da8a87f884181afe488d31fb879702f122042a4796782550461380411b"
+    },
+    "DRR_PROPOSED_HISTORICAL_REGRESSION_PROTOCOL_REV2.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_PROPOSED_HISTORICAL_REGRESSION_PROTOCOL_REV2.md",
+      "bytes": 9524,
+      "sha256": "aa0f0c285c927fde5e0da5281c4db90ab31b87ff4e41a87adc6b76cb9ab15669"
+    },
+    "track_b_historical_regression_auth_receipt.json": {
+      "path": "commandment_phase2/track_b_drr/track_b_historical_regression_auth_receipt.json",
+      "bytes": 2152,
+      "sha256": "e84ec3842471738e1048b2003af19c2bd97b843ca740ad46068ca64f43d1c613"
+    },
+    "DRR_HISTORICAL_REGRESSION_REPORT.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_HISTORICAL_REGRESSION_REPORT.md",
+      "bytes": 7631,
+      "sha256": "15791b179c5148a5321c58e2112dc4ceacc57a57b5a69d55a80de067e43f2c19"
+    },
+    "DRR_FACTORIAL_ANALYSIS_REPORT.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_FACTORIAL_ANALYSIS_REPORT.md",
+      "bytes": 5376,
+      "sha256": "e1ab9af4f209703f11478e7a266c86e7d25aaef1b75bdaf05b66822d6586c0e0"
+    },
+    "DRR_FAILURE_ATTRIBUTION_REPORT.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_FAILURE_ATTRIBUTION_REPORT.md",
+      "bytes": 5413,
+      "sha256": "544db0d16f974ba2762a08035219769660356baa897fdddc7973824e745a3684"
+    },
+    "DRR_LATENCY_REPORT.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_LATENCY_REPORT.md",
+      "bytes": 5333,
+      "sha256": "f7163fade5db0b939cbf483cd9ecec496f81e79cbbfe535f94f756cb54b79a80"
+    },
+    "run_drr_historical_regression.py": {
+      "path": "commandment_phase2/track_b_drr/historical_regression/run_drr_historical_regression.py",
+      "bytes": 25389,
+      "sha256": "94352b443d5f6eef39283580d6f5b0207c79a9ab57c728d2b63d4250664176a5"
+    },
+    "drr_historical_regression_results.json": {
+      "path": "commandment_phase2/track_b_drr/historical_regression/drr_historical_regression_results.json",
+      "bytes": 1251946,
+      "sha256": "d2c09cc79c354c193322bcda41fedf52b2fbaff143679f7f5828794a1f99aaad"
+    },
+    "run_drr_historical_regression_log.txt": {
+      "path": "commandment_phase2/track_b_drr/historical_regression/run_drr_historical_regression_log.txt",
+      "bytes": 1448,
+      "sha256": "9e970e121f8f374b9067fb7927ce4f9186d31f87b6eeed86b7b33a20782e62f5"
+    },
+    "telemetry_drr_B0.jsonl": {
+      "path": "commandment_phase2/track_b_drr/historical_regression/telemetry_drr_B0.jsonl",
+      "bytes": 239567,
+      "sha256": "6a3dad8f6783c38938aeb7376b0c1e0d3205ba0a299dc053fd9d56a14a3ea4d3"
+    },
+    "telemetry_drr_B1.jsonl": {
+      "path": "commandment_phase2/track_b_drr/historical_regression/telemetry_drr_B1.jsonl",
+      "bytes": 239580,
+      "sha256": "02ceb046dc188ce5dbd54dd06da2a9bf93f67617650c4a75d536abd3b70101b8"
+    },
+    "telemetry_drr_B2-A.jsonl": {
+      "path": "commandment_phase2/track_b_drr/historical_regression/telemetry_drr_B2-A.jsonl",
+      "bytes": 313560,
+      "sha256": "62704c30742b8dcee9601534936714aa6afc884706cf23da105253f1b456722e"
+    },
+    "telemetry_drr_B2-B.jsonl": {
+      "path": "commandment_phase2/track_b_drr/historical_regression/telemetry_drr_B2-B.jsonl",
+      "bytes": 315322,
+      "sha256": "2284705d5edc9d1ced1fca96b6c9c49dce2c409a7bb1ea363a1a5f7d99156d2c"
+    }
+  }
+}

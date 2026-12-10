@@ -1,0 +1,74 @@
+{
+  "": "https://json-schema.org/draft/2020-12/schema",
+  "manifest_id": "the_commandment_phase1_6_calibration_manifest_v3",
+  "creation_timestamp": "2026-10-25T09:54:00.000000",
+  "phase": "Phase 1.6A: Gate Calibration Preparation and Batch 3 Review",
+  "status": "partially_reviewed_batch1_batch2_approved_batch3_audited",
+  "verification_rules": {
+    "strict_zero_leakage": true,
+    "evaluation_executed": false,
+    "retrieval_inspected": false
+  },
+  "human_review_state": {
+    "total_prompts": 120,
+    "batch1_status": "HUMAN_APPROVED_WITH_ANNOTATION_CORRECTIONS (CAL-01..CAL-10)",
+    "batch2_status": "HUMAN_APPROVED (CAL-11..CAL-17, CAL-19..CAL-20), CAL-18 AUDITED_PENDING_CONFIRMATION",
+    "batch3_status": "AUDITED_PENDING_HUMAN_APPROVAL (CAL-21..CAL-30)",
+    "total_reviewed_or_audited": 30,
+    "pending_prompts": 90,
+    "active_decision_log": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log_v2.md",
+    "active_protocol": "commandment_phase1/phase1_6_gate_calibration/phase1_6_gate_calibration_protocol_v2.md"
+  },
+  "dataset_composition": {
+    "total_prompts": 120,
+    "no_skill_negative_controls": 60,
+    "required_skill_prompts": 30,
+    "single_skill_prompts": 20,
+    "multi_skill_compound_prompts": 10,
+    "operational_capability_gaps": 20,
+    "ambiguous_intent_prompts": 7,
+    "context_dependent_prompts": 3
+  },
+  "artifacts": {
+    "phase1_6_calibration_prompts_v1.jsonl": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_prompts_v1.jsonl",
+      "sha256": "fd5fa9429190108f3a54a15289d0ce08181ca8b5fa531347c752b884a515f66b",
+      "size_bytes": 23649
+    },
+    "phase1_6_calibration_labels_proposed_v1.jsonl": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_labels_proposed_v1.jsonl",
+      "sha256": "660ef88688f919caadc6ea4e46bbc6d1cd6c46b862cdd80f5aa6fef70275bab2",
+      "size_bytes": 58361
+    },
+    "phase1_6_calibration_review.md": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_review.md",
+      "sha256": "67fde8d05a045edf0f2e4079dabec66d54c155da40753173d883004113b057eb",
+      "size_bytes": 26036
+    },
+    "phase1_6_gate_calibration_protocol.md": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_gate_calibration_protocol.md",
+      "sha256": "8c40df210838086ea34f85df4df88143c43e56a3f4e35dded73290e232a384d6",
+      "size_bytes": 6533
+    },
+    "phase1_6_gate_calibration_protocol_v2.md": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_gate_calibration_protocol_v2.md",
+      "sha256": "04b364453d6e42d1d194bd207a62cd80f6afb804c221c5d82334bf95a735165c",
+      "size_bytes": 13129
+    },
+    "phase1_6_calibration_decision_log.md": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log.md",
+      "sha256": "1996227e5839abe1b663a23c61c631e5c439adf7c0b219d2ad353bb1fbbcd9e3",
+      "size_bytes": 14076
+    },
+    "phase1_6_calibration_decision_log_v2.md": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log_v2.md",
+      "sha256": "1b9fa99b3d869bcbc20d4a9ecd10b3a9cf3f946c6dd3c81ec52f05705c3ae674",
+      "size_bytes": 26253
+    },
+    "phase1_6_batch3_label_audit.md": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_batch3_label_audit.md",
+      "sha256": "7ff2eb32463e9a0d972f3c637297587b83ac2027f7803a7b583ba775f4874f9e",
+      "size_bytes": 19737
+    }
+  }
+}

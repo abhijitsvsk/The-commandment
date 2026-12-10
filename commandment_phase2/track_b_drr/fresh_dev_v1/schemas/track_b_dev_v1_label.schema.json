@@ -1,0 +1,95 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TRACK_B_DEV_V1 Label Record Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "dataset",
+    "primary_partition",
+    "negative_subtype",
+    "task_count",
+    "required_skill_ids",
+    "acceptable_alternatives",
+    "annotator_a",
+    "annotator_b",
+    "adjudicator_status",
+    "ambiguity_flag",
+    "rationale"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^TBDEV1-(NEG-ORD|NEG-HARD|SGL|MLT|GAP|XPR)-[0-9]{3}$"
+    },
+    "dataset": {
+      "type": "string",
+      "const": "TRACK_B_DEV_V1"
+    },
+    "primary_partition": {
+      "type": "string",
+      "enum": [
+        "NEGATIVE_CONTROL",
+        "REQUIRED_SINGLE",
+        "REQUIRED_MULTI",
+        "CAPABILITY_GAP",
+        "CROSS_PROVIDER_EDGE"
+      ]
+    },
+    "negative_subtype": {
+      "type": "string",
+      "enum": ["ORDINARY", "HARD_TECHNICAL", "NONE"]
+    },
+    "task_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "required_skill_ids": {
+      "type": "array",
+      "items": {"type": "string"},
+      "uniqueItems": true
+    },
+    "acceptable_alternatives": {
+      "type": "array",
+      "items": {"type": "string"},
+      "uniqueItems": true,
+      "description": "Diagnostic only; never counts toward canonical recall without a separate scorer amendment."
+    },
+    "annotator_a": {
+      "type": "object",
+      "required": ["annotator_id", "primary_partition", "required_skill_ids", "ambiguity_flag"],
+      "properties": {
+        "annotator_id": {"type": "string", "minLength": 3},
+        "primary_partition": {"type": "string"},
+        "required_skill_ids": {"type": "array", "items": {"type": "string"}},
+        "ambiguity_flag": {"type": "boolean"},
+        "notes": {"type": "string"}
+      }
+    },
+    "annotator_b": {
+      "type": "object",
+      "required": ["annotator_id", "primary_partition", "required_skill_ids", "ambiguity_flag"],
+      "properties": {
+        "annotator_id": {"type": "string", "minLength": 3},
+        "primary_partition": {"type": "string"},
+        "required_skill_ids": {"type": "array", "items": {"type": "string"}},
+        "ambiguity_flag": {"type": "boolean"},
+        "notes": {"type": "string"}
+      }
+    },
+    "adjudicator_status": {
+      "type": "string",
+      "enum": ["AGREE_UNANIMOUS", "ADJUDICATED"]
+    },
+    "adjudicator_id": {
+      "type": "string"
+    },
+    "ambiguity_flag": {
+      "type": "boolean"
+    },
+    "rationale": {
+      "type": "string",
+      "minLength": 5
+    }
+  }
+}

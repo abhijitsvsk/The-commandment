@@ -1,0 +1,60 @@
+{
+  "schema_version": "track_b_drr_b0_b2_config_v1",
+  "track": "Track B (DRR — Deterministic Decomposed/Direct Requirement Router, B0-B2 Factorial)",
+  "python_target": "3.14.2",
+  "stdlib_only": true,
+  "inputs": {
+    "profiles_97_path": "commandment_phase1/profiles.json",
+    "profiles_97_sha256": "fd1001c1177741bc74e9bc61d3a38627ad03ce2b17c42645cac6fcd5ea198c1f",
+    "v4_metadata_path": "commandment_phase2/architecture_investigation/indexes/skill_metadata_router_v4.json",
+    "v4_metadata_sha256": "6204ea03008ba2eafeb6cac2d321c4dfe07a75e7e3e459e4df74b8c9fcc3fa4e",
+    "v5_enriched_metadata_path": "commandment_phase2/router_v5/skill_metadata_router_v5.json",
+    "v5_enriched_metadata_sha256": "d1831b347eb0e7406391925e27efcdfbefeadf2d4adef46e480c3225ef3026c6",
+    "v4_reference_router_path": "commandment_phase2/architecture_investigation/the_commandment_router_v4.py",
+    "v4_reference_router_sha256": "71503b3e22805fffbbc22dfa4558f23d50ab178ca7be58bc4257020b65c65f51"
+  },
+  "frozen_gate_parameters": {
+    "gate_source": "Router v4 / E0 raw-Q0 gate",
+    "tau_meta": 9.0,
+    "consensus_meta_min": 6.0,
+    "full_consensus_min": 12.0,
+    "k1": 1.2,
+    "b": 0.75,
+    "rrf_k": 60,
+    "top_k_output": 8
+  },
+  "configurations": {
+    "B0": {
+      "config_id": "B0",
+      "description": "Original frozen gate + original v4 metadata + original RRF (baseline parity control)",
+      "gate_mode": "frozen_v4_raw_q0",
+      "retrieval_metadata": "original",
+      "fusion_mode": "rrf",
+      "channel_weights": [1.0, 0.8, 1.2]
+    },
+    "B1": {
+      "config_id": "B1",
+      "description": "Original frozen gate + v5 enriched metadata + original RRF",
+      "gate_mode": "frozen_v4_raw_q0",
+      "retrieval_metadata": "enriched",
+      "fusion_mode": "rrf",
+      "channel_weights": [1.0, 0.8, 1.2]
+    },
+    "B2-A": {
+      "config_id": "B2-A",
+      "description": "Original frozen gate + original v4 metadata + exact normalized score-aware fusion",
+      "gate_mode": "frozen_v4_raw_q0",
+      "retrieval_metadata": "original",
+      "fusion_mode": "score_aware",
+      "channel_weights": ["1", "4/5", "6/5"]
+    },
+    "B2-B": {
+      "config_id": "B2-B",
+      "description": "Original frozen gate + v5 enriched metadata + exact normalized score-aware fusion",
+      "gate_mode": "frozen_v4_raw_q0",
+      "retrieval_metadata": "enriched",
+      "fusion_mode": "score_aware",
+      "channel_weights": ["1", "4/5", "6/5"]
+    }
+  }
+}

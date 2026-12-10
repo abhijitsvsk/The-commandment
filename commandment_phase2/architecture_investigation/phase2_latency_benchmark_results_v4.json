@@ -1,0 +1,18 @@
+{
+  "TheCommandmentRouterV4_CascadedHybrid": {
+    "config_id": "TheCommandmentRouterV4_CascadedHybrid",
+    "architecture_family": "Family_E_Cascaded_Hybrid",
+    "total_invocations": 8000,
+    "mean_ms": 0.3135,
+    "p50_ms": 0.2968,
+    "p90_ms": 0.4416,
+    "p95_ms": 0.6009,
+    "p99_ms": 1.2536,
+    "max_ms": 46.8461,
+    "throughput_qps": 3185.6,
+    "passes_latency": true,
+    "threshold_p95_ms": 50.0,
+    "measurement_date": "2026-10-30T01:07:25+05:30",
+    "governing_protocol": "phase2_architecture_experiment_protocol_v5.md"
+  }
+}

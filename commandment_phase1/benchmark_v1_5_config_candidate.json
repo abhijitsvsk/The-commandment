@@ -1,0 +1,103 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "configuration_id": "the_commandment_retrieval_candidate_v1_5",
+  "creation_timestamp": "2026-10-25T01:21:40+05:30",
+  "status": "provisional_frozen_candidate",
+  "description": "Provisional frozen candidate retrieval configuration for The Commandment local skill router, specifying two-stage confidence gating and Canonical Reciprocal Rank Fusion candidate ranking.",
+  "provenance": {
+    "development_baseline": "Phase 1.4 Method F (Canonical RRF, k=60)",
+    "audit_report": "commandment_phase1/phase1_5_rRF_audit.md",
+    "source_file": "commandment_phase1/retrieval_field_experiment.py",
+    "source_file_sha256": "91ab27f97bff0fbe6d8e247c2125cfc4913a78bbcdca21e034570ba820603ffb",
+    "skill_inventory_sha256": "6722fedf3388695fe079d2ec5450bc9a168244ff86e30d98c769440e2a284107",
+    "profiles_sha256": "fd1001c1177741bc74e9bc61d3a38627ad03ce2b17c42645cac6fcd5ea198c1f"
+  },
+  "architecture": {
+    "type": "two_stage_filter_and_rank",
+    "stages": [
+      "stage_1_abstention_gate",
+      "stage_2_candidate_ranking"
+    ]
+  },
+  "stage_1_abstention_gate": {
+    "enabled": true,
+    "gate_type": "upstream_bm25_maximum_confidence",
+    "formula": "S_max = max(max_d(BM25_B(d)), max_d(BM25_C(d)))",
+    "threshold_tau": 9.0,
+    "evidence_required_to_abstain": "S_max < threshold_tau",
+    "behavior_on_abstain": {
+      "action": "ABSTAIN",
+      "returned_candidates": [],
+      "ui_action": "pass_through_to_llm_without_injection",
+      "rationale": "Prevents noisy skill suggestions on general software engineering queries with low skill term overlap."
+    },
+    "calibration_basis": {
+      "development_negatives_max": 6.700,
+      "development_required_min": 9.624,
+      "chosen_threshold": 9.0,
+      "tuning_rule": "Calibrated strictly on Development Set partition (DEV-01 to DEV-20). Held-out exploratory partition was not used for tuning."
+    }
+  },
+  "stage_2_candidate_ranking": {
+    "method": "Canonical Reciprocal Rank Fusion",
+    "formula": "RRF(d) = sum_{m in {B, C}} (I(d in valid_m) / (k_rrf + rank_m(d)))",
+    "parameters": {
+      "rank_constant_k": 60,
+      "max_shortlist_k": 8,
+      "zero_score_filtering": true,
+      "zero_score_rule": "Only documents with score_m(d) > 0.0 in system m are assigned ordinal ranks 1..N. Documents with score_m(d) == 0.0 are excluded and contribute 0.0 to RRF sum."
+    },
+    "input_retrievers": {
+      "retriever_B": {
+        "name": "Method B (BM25 Metadata Only)",
+        "fields_indexed": ["name", "description"],
+        "algorithm": "BM25 (Robertson/Spärck Jones)",
+        "k1": 1.2,
+        "b": 0.75,
+        "tokenizer": "lowercase_alphanumeric_regex_r'[a-zA-Z0-9_\\-\\.]+'"
+      },
+      "retriever_C": {
+        "name": "Method C (BM25 Metadata + Body)",
+        "fields_indexed": ["name", "description", "body"],
+        "algorithm": "BM25 (Robertson/Spärck Jones)",
+        "k1": 1.2,
+        "b": 0.75,
+        "tokenizer": "lowercase_alphanumeric_regex_r'[a-zA-Z0-9_\\-\\.]+'"
+      }
+    },
+    "tie_breaking_rules": [
+      {
+        "priority": 1,
+        "field": "score_rrf",
+        "order": "descending",
+        "description": "Primary ranking by fused RRF score."
+      },
+      {
+        "priority": 2,
+        "field": "rank_b",
+        "order": "ascending",
+        "description": "Secondary tie-breaker preferring higher rank in metadata-only BM25."
+      },
+      {
+        "priority": 3,
+        "field": "canonical_skill_id",
+        "order": "ascending",
+        "description": "Tertiary tie-breaker by alphabetical canonical skill ID for strict determinism."
+      }
+    ],
+    "deduplication_rules": {
+      "strategy": "collapse_by_canonical_skill_id",
+      "conflict_precedence": [
+        "local_workspace",
+        "plugin",
+        "global_user"
+      ],
+      "description": "If duplicate physical installations of a skill exist across discovery roots, only the highest precedence instance is retained."
+    }
+  },
+  "constraints_and_limitations": {
+    "is_optimal": false,
+    "is_generally_reliable": false,
+    "provisional_status": "Candidate configuration frozen for blind confirmation evaluation. Must not be tuned against confirmation set."
+  }
+}

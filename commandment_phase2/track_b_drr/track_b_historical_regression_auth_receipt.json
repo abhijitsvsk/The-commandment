@@ -1,0 +1,32 @@
+{
+  "schema_version": "track_b_drr_historical_regression_auth_receipt_v1",
+  "receipt_id": "TRACK-B-AUTH-HIST-REG-2026-12-09",
+  "timestamp": "2026-12-09T23:04:14+05:30",
+  "authorization_scope": "Conditional historical regression evaluation of sealed B0, B1, B2-A, B2-B on the authorized 370-prompt historical development pool",
+  "frozen_protocol": {
+    "path": "commandment_phase2/track_b_drr/DRR_PROPOSED_HISTORICAL_REGRESSION_PROTOCOL_REV2.md",
+    "sha256": "aa0f0c285c927fde5e0da5281c4db90ab31b87ff4e41a87adc6b76cb9ab15669",
+    "superseded_rev1_preserved": "commandment_phase2/track_b_drr/DRR_PROPOSED_HISTORICAL_REGRESSION_PROTOCOL.md",
+    "superseded_rev1_sha256": "8bfca2da8a87f884181afe488d31fb879702f122042a4796782550461380411b"
+  },
+  "pre_execution_checkpoints_passed": {
+    "dataset_counts_reconciled": "Frozen_Phase2=80, Diagnostic_v1=30, Diagnostic_v2=160, Validation_v1=100 (Total=370, N_req=154)",
+    "quarantine_boundary_corrected": "Allowlist + existing partition-integrity audit only; zero restricted file access",
+    "latency_schedule_frozen": "Python 3.14.2, 80 warmups, 370 x 22 = 8140 timed calls, P95 index 7732, GC disabled/finally, (prompt_id, rep_idx, elapsed_ns) in memory",
+    "implementation_manifest_verified": "10/10 DRR implementation manifest hashes matched (d75bcb67...)",
+    "reference_suite": "14/14 passed (exit 0)",
+    "synthetic_suite": "8/8 passed (exit 0)",
+    "exact_int_differential_audit": "8/8 edge groups + 500/500 differential trials passed (exit 0)"
+  },
+  "canonical_governance_preserved": {
+    "decision_log_v59_sha256": "b24a55c9e910d9d6e103e84b5ee91a7a9bc8f7e9d1898d28ac8ed6fbb782e267",
+    "calibration_manifest_v61_sha256": "ec3cc8aac435a5e96517b693de1f359912d7c0f72a26b075c1d540ab9a04571e",
+    "auth_01_to_11_modified": false
+  },
+  "prohibitions": [
+    "No modification to Router v4, frozen Router v5 candidate, or sealed DRR implementation",
+    "No tuning, BM25F, capability reranking, or coverage selection",
+    "No fresh N=400 authoring/consumption, no Dev-Extension v1, no quarantined datasets, no AUTH-07+",
+    "No candidate freezing or production hook activation"
+  ]
+}

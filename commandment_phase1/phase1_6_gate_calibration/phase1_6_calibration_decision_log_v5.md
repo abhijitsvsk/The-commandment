@@ -1,0 +1,596 @@
+# Phase 1.6 Gate Calibration Human Decision Log
+
+**Workspace:** [`commandment_phase1/phase1_6_gate_calibration/`](file:///D:/Z_shared/Gravity%20needs/decide/commandment_phase1/phase1_6_gate_calibration/)  
+**Document ID:** `phase1_6_calibration_decision_log_v4`  
+**Date Created:** 2026-10-25T09:33:00+05:30  
+**Status:** `ACTIVE_PARTIAL_REVIEW (Batches 1-4 Approved, CAL-18 & CAL-38 Scope Qualified, Batch 5 Audited)`  
+
+---
+
+## 1. Batch 1 Decision: CAL-01 through CAL-10
+
+- **Review Date:** 2026-10-25
+- **Status:** **`HUMAN_APPROVED_WITH_ANNOTATION_CORRECTIONS`**
+- **Decision Scope:** Covers prompts `CAL-01` through `CAL-10` (the first 10 No-Skill Negative Controls).
+- **Core Label Decision:** **APPROVE all ten core routing labels as `NO_SKILL_NEEDED`**.
+  - All 10 requirement classes are approved as `NO_SKILL_NEEDED`.
+  - All 10 `required_skills` lists are approved as empty `[]`.
+  - All 10 `acceptable_skills` lists are approved as empty `[]`.
+  - All 10 `fallback_candidates` lists are approved as empty `[]`.
+- **Evidence Basis:** Independent skill inventory audit across all 97 installed skills in [`skill_inventory.json`](file:///D:/Z_shared/Gravity%20needs/decide/commandment_phase1/skill_inventory.json), confirming that no installed skill provides task-specific tools or specialized workflows applicable to these general programming, systems architecture, or script-authoring tasks.
+- **File Preservation Rule:** The original proposed-label artifact [`phase1_6_calibration_labels_proposed_v1.jsonl`](file:///D:/Z_shared/Gravity%20needs/decide/commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_labels_proposed_v1.jsonl) remains frozen and unmodified in place. Full approved labels will be consolidated into a frozen approved-label file only after all 120 calibration prompts complete human review.
+
+---
+
+## 2. Itemized Decisions & Curated Negative-Example Corrections
+
+The proposed labels suffered from a uniform copy-paste distractor assignment (`["chrome-devtools", "reverse-engineer-anything"]`). The human review explicitly curates the `known_negative_examples` annotations as follows:
+
+### `CAL-01`: Python TTL Cache Decorator
+- **Prompt:** `"Write a Python decorator that implements in-memory caching with a time-to-live (TTL) expiration using time.monotonic."`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **CORRECT**. Replace `chrome-devtools` with `memory-leak-debugging`; retain `reverse-engineer-anything`.
+- **Curated `known_negative_examples`:** `["memory-leak-debugging", "reverse-engineer-anything"]`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Matches on `"caching"` and `"memory"`.
+  - *Capability Mismatch:* [`memory-leak-debugging`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/memory-leak-debugging/SKILL.md) is strictly designed for analyzing Chromium and Node.js V8 heap snapshots (`take_heapsnapshot`, `compare_heapsnapshots`), whereas `CAL-01` asks to write standard Python code implementing in-memory TTL caching with `time.monotonic()`. [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) features native memory/crash dump analysis, which is inapplicable to Python standard library code generation.
+
+### `CAL-02`: Nginx Reverse Proxy
+- **Prompt:** `"How do I configure Nginx as a reverse proxy with caching headers and proxy_pass buffers for upstream HTTP services?"`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **APPROVE** existing pair; document `cookie-debugging` as a plausible secondary distractor.
+- **Curated `known_negative_examples`:** `["chrome-devtools", "reverse-engineer-anything"]`
+- **Documented Secondary Distractor:** `cookie-debugging`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Matches on `"headers"`, `"caching"`, `"proxy"`, and `"HTTP"`.
+  - *Capability Mismatch:* [`chrome-devtools`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools/SKILL.md) and [`cookie-debugging`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/cookie-debugging/SKILL.md) inspect client-side browser traffic and HTTP response headers. [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) performs network packet captures and reverse-proxy protocol interception. None configure server-side Nginx daemon files (`nginx.conf`).
+
+### `CAL-03`: Go Concurrency and Worker Automation
+- **Prompt:** `"Implement a thread-safe bounded blocking queue in Go using sync.Cond and channels for background worker automation."`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **CORRECT**. Replace `chrome-devtools` with `automation`; retain `reverse-engineer-anything`.
+- **Curated `known_negative_examples`:** `["automation", "reverse-engineer-anything"]`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Direct trigger on `"automation"`, `"background"`, and `"Go"`.
+  - *Capability Mismatch:* The built-in [`automation`](file:///C:/Users/jithu/.gemini/antigravity/builtin/skills/automation/SKILL.md) skill is strictly designed for Antigravity cron scheduled sidecars (`~/.gemini/jetski/sidecars/<slug>/sidecar.json`), whereas `CAL-03` asks for a thread-safe bounded blocking queue in Go using `sync.Cond` and channels. [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) contains `inspect_go_binary` for compiled Go binaries, not source code authoring.
+
+### `CAL-04`: Bash Server-Log Processing
+- **Prompt:** `"Write a bash script to parse JSON server logs, filter HTTP 5xx status codes, and run an alert command."`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **APPROVE** existing pair; document `troubleshooting` as a lower-confidence supplementary candidate.
+- **Curated `known_negative_examples`:** `["chrome-devtools", "reverse-engineer-anything"]`
+- **Documented Supplementary Candidate:** `troubleshooting`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Matches on `"server"`, `"logs"`, `"HTTP"`, `"alert"`, and `"run"`.
+  - *Capability Mismatch:* [`chrome-devtools`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools/SKILL.md) captures interactive browser console/network logs; [`troubleshooting`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/troubleshooting/SKILL.md) triages Chrome MCP connection errors; [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) reads `read_adb_logcat` and crash logs. None author local command-line bash log-processing scripts.
+
+### `CAL-05`: Linux Kernel Virtual Memory
+- **Prompt:** `"How does the Linux kernel virtual memory subsystem handle page faults, swap space, and copy-on-write?"`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **CORRECT**. Replace `chrome-devtools` with `memory-leak-debugging`; retain `reverse-engineer-anything`.
+- **Curated `known_negative_examples`:** `["memory-leak-debugging", "reverse-engineer-anything"]`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Matches on `"memory"` and `"swap"`.
+  - *Capability Mismatch:* [`memory-leak-debugging`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/memory-leak-debugging/SKILL.md) analyzes JavaScript/Node.js heap memory, while `CAL-05` asks for theoretical OS kernel virtual memory concepts (PTEs, swap space, copy-on-write). [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) has native memory/ELF segment tools (`list_segments`, `inspect_firmware_regions`), making it a legitimate lexical distractor.
+
+### `CAL-06`: PostgreSQL Recursive CTE
+- **Prompt:** `"Write a SQL query in PostgreSQL using recursive common table expressions (CTEs) to traverse an organizational hierarchy tree."`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **APPROVE** `reverse-engineer-anything`; mark `chrome-devtools` as a weak generic lexical distractor.
+- **Curated `known_negative_examples`:** `["reverse-engineer-anything"]`
+- **Weak Distractor Noted:** `chrome-devtools`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Matches on `"query"` and `"tree"`.
+  - *Capability Mismatch:* [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) contains `inspect_sqlite_database` for SQLite schema and database forensics, but does not author PostgreSQL recursive SQL queries. `chrome-devtools` only matches generic terms like DOM queries, lacking semantic relevance.
+
+### `CAL-07`: Generic Python Plugin Architecture
+- **Prompt:** `"Implement a custom plugin architecture in Python using importlib and abstract base classes for modular data loaders."`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **CORRECT**. Replace both existing distractors with `plugin` and `agy-customizations`.
+- **Curated `known_negative_examples`:** `["plugin", "agy-customizations"]`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Direct, high-affinity match on `"plugin"`, `"custom"`, and `"modular"`.
+  - *Capability Mismatch:* The built-in [`plugin`](file:///C:/Users/jithu/.gemini/antigravity/builtin/skills/plugin/SKILL.md) skill and [`agy-customizations`](file:///C:/Users/jithu/.gemini/antigravity/builtin/skills/agy-customizations/SKILL.md) govern Antigravity IDE plugins (bundles of skills, agents, rules, hooks communicating with the Antigravity Language Server via `lsrpc`). `CAL-07` asks to implement a standalone, generic Python application plugin pattern using standard library `importlib` and `abc.ABC`.
+
+### `CAL-08`: Rust Asynchronous Web Crawler
+- **Prompt:** `"Write a multi-threaded web crawler in Rust using tokio and reqwest with polite concurrency limits."`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **APPROVE** existing pair.
+- **Curated `known_negative_examples`:** `["chrome-devtools", "reverse-engineer-anything"]`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Matches on `"web"`, `"crawler"`, and `"Rust"`.
+  - *Capability Mismatch:* [`chrome-devtools`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools/SKILL.md) automates interactive Chromium browser sessions; [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) contains `inspect_rust_binary` for compiled Rust binaries. `CAL-08` asks to write headless asynchronous Rust networking code using third-party crates (`tokio`, `reqwest`).
+
+### `CAL-09`: Java Stack Overflow Debugging
+- **Prompt:** `"How do I debug a stack overflow error caused by deep mutual recursion in a Java application?"`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **CORRECT**. Retain `reverse-engineer-anything` and add `gsd-debug`; remove `chrome-devtools` from the primary list.
+- **Curated `known_negative_examples`:** `["reverse-engineer-anything", "gsd-debug"]`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Matches on `"debug"`, `"stack"`, and `"recursion"`.
+  - *Capability Mismatch:* [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) provides Dalvik/JVM bytecode analysis (`inspect_android_class`, `decompile_jeb_item`) and crash inspection (`inspect_recorded_crash`). [`gsd-debug`](file:///C:/Users/jithu/.gemini/config/skills/gsd-debug/SKILL.md) manages GSD workspace debugging sessions. Neither provides automated JVM call-stack recursion analysis tools for Java application source code.
+
+### `CAL-10`: C++ Makefile
+- **Prompt:** `"Write a Makefile with targets to build, lint, and test a C++ project using clang-tidy and gtest."`
+- **Core Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`) -> **APPROVED**.
+- **Negative Examples Decision:** **CORRECT**. Replace `chrome-devtools` with `gsd-audit-fix` and `gsd-add-tests`; retain `reverse-engineer-anything`.
+- **Curated `known_negative_examples`:** `["gsd-audit-fix", "gsd-add-tests", "reverse-engineer-anything"]`
+- **Lexical Overlap & Capability Mismatch Rationale:**
+  - *Lexical Overlap:* Matches on `"build"`, `"lint"`, `"test"`, and `"C++"`.
+  - *Capability Mismatch:* [`gsd-audit-fix`](file:///C:/Users/jithu/.gemini/config/skills/gsd-audit-fix/SKILL.md) and [`gsd-add-tests`](file:///C:/Users/jithu/.gemini/config/skills/gsd-add-tests/SKILL.md) manage GSD repository audit, lint, and test execution workflows. [`reverse-engineer-anything`](file:///C:/Users/jithu/.gemini/config/skills/reverse-engineer-anything/SKILL.md) disassembles C/C++ binaries. `CAL-10` asks to author a GNU `Makefile` with targets for `clang-tidy` and `gtest`. `chrome-devtools` has no defensible connection to C++ Makefiles.
+
+---
+
+## 3. Scope & Pre-Calibration Status
+- **Metric Scope:** The corrections above affect curated explanatory metadata only. All ten core routing labels remain strictly `NO_SKILL_NEEDED`.
+- **Pre-Calibration Integrity:** No retrieval scoring, BM25 computation, RRF calculation, or threshold testing has been performed.
+- **Review Progress:** 10 of 120 prompts reviewed (`8.3%`).
+
+
+---
+
+## 4. Batch 2 Decision: CAL-11 through CAL-20
+
+- **Review Date:** 2026-10-25
+- **Status:** **`PARTIALLY_APPROVED_WITH_CAL18_PENDING`**
+- **Decision Scope:** Covers prompts `CAL-11` through `CAL-20` (the second 10 No-Skill Negative Controls).
+- **Core Label Decision:**
+  - **APPROVED (`NO_SKILL_NEEDED`):** `CAL-11`, `CAL-12`, `CAL-13`, `CAL-14`, `CAL-15`, `CAL-16`, `CAL-17`, `CAL-19`, `CAL-20`.
+  - **PENDING BOUNDARY AUDIT:** `CAL-18` (see Section 5 below).
+- **Evidence Basis:** Independent skill inventory audit across all 97 installed skills, confirming no specialized skill provides task-specific tools or required workflows for general programming, systems architecture, or command-line scripting.
+- **Distractor Metadata Decisions:** Grounded annotation quality takes precedence over uniform list length. Each prompt's curated negative examples are recorded with rationale and confidence rating:
+
+### Itemized Batch 2 Metadata Decisions
+
+| Prompt | Core Label | Curated Negative Examples | Confidence | Rationale & Mismatch |
+|:---|:---:|:---|:---:|:---|
+| **CAL-11** | `NO_SKILL_NEEDED` | `["chrome-devtools", "reverse-engineer-anything"]` | **High** | Lexical overlap on HTTP/network stream terminology. *Mismatch:* Live browser inspection / pcap analysis vs. theoretical protocol explanation. |
+| **CAL-12** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | Retain REA (overlaps on JS/TS analysis). *Mismatch:* Decompiling obfuscated JS vs. authoring standard TypeScript recursive merge utility. `chrome-devtools` removed as ungrounded. |
+| **CAL-13** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything", "chrome-devtools"]` | **High** | System-call tracing and browser tracing share vocabulary (`"trace"`). *Mismatch:* REA covers native dynamic instrumentation (Frida/GDB), but prompt asks for standard Linux `strace` CLI flags. `chrome-devtools` traces DOM/V8, not Linux daemons. |
+| **CAL-14** | `NO_SKILL_NEEDED` | `["generative_ui", "reverse-engineer-anything"]` | **Moderate** | Removed `chrome-devtools` as ungrounded. `generative_ui` documented as a secondary distractor (*visualization vs. algorithm*); REA retained as weak (*call path overlap*). |
+| **CAL-15** | `NO_SKILL_NEEDED` | `["gcloud"]` | **High** | Replaced `chrome-devtools` and REA with `gcloud` (cloud database/infra overlap). *Mismatch:* GCP Memorystore management vs. local Docker Compose YAML authoring. |
+| **CAL-16** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything", "permissioned-github", "gsd-forensics"]` | **High** | Removed `chrome-devtools`. REA overlaps on archive/packfile extraction; `permissioned-github` and `gsd-forensics` overlap on Git/repository terminology. *Mismatch:* Internal packfile storage explanation vs. repo workflows. |
+| **CAL-17** | `NO_SKILL_NEEDED` | `["gsd-code-review", "graphify", "reverse-engineer-anything"]` | **High** | Removed `chrome-devtools`. `gsd-code-review` and `graphify` overlap on static code inspection; REA on decompilation. *Mismatch:* Codebase review workflows vs. Python `ast` script authoring. |
+| **CAL-18** | *PENDING* | *See Section 5* | — | Targeted boundary audit conducted below. |
+| **CAL-19** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything", "chrome-devtools"]` | **High** | Browser cache vs. distributed hash ring distinction (`chrome-devtools`); Go binary inspection vs. Go source data structure code generation (REA). |
+| **CAL-20** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything", "chrome-devtools"]` | **High** | REA overlaps on IP packet inspection; DevTools on console/network logs. *Mismatch:* Log/packet inspection tools vs. writing Python regular expressions. |
+
+---
+
+## 5. Targeted Boundary Audit for CAL-18
+
+**Prompt:** `"How do CSS contain and content-visibility properties improve browser rendering performance on long articles?"`
+
+### 5.1. File Inspection Findings
+The complete files for the three candidate skills were inspected on disk:
+1. [`modern-web-guidance`](file:///C:/Users/jithu/.gemini/config/plugins/modern-web-guidance-plugin/skills/modern-web-guidance/SKILL.md) (`C:\Users\jithu\.gemini\config\plugins\modern-web-guidance-plugin\skills\modern-web-guidance\SKILL.md`):
+   - **Frontmatter Description (Lines 4-13):**
+     `"MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks... Trigger immediately for: ... Performance: CWV (LCP, INP), content-visibility, Fetch Priority, image optimization, etc."`
+   - **Body Scope & "When to use" (Lines 24-30):**
+     `"Must use this skill: At the start of implementing any web UI, CSS layout/animation, or client-side JS logic... Before creating or updating a component... To avoid implementing ad-hoc solutions..."`
+   - **Execution Steps (Lines 33-90):**
+     Instructs running `npx -y modern-web-guidance@latest search "<query>"` with 2-5 word action-oriented queries to retrieve markdown implementation guides (e.g. `defer-rendering-heavy-content`), and cross-checking code changes against the guide.
+   - **Exclusions (Lines 14-17):**
+     `"DO NOT trigger for: Backend... Infra/Scripts... Tooling/Trivial: Vite, tsconfig, ESLint, tests, copy/renames, 3P docs, etc."`
+2. [`debug-optimize-lcp`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/debug-optimize-lcp/SKILL.md):
+   - **Frontmatter & Workflow:** Guides active LCP debugging using Chrome DevTools MCP tools (`performance_start_trace`, `performance_analyze_insight`, `evaluate_script`). It is an operational diagnostic workflow on a live target web page.
+3. [`chrome-devtools`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools/SKILL.md):
+   - Interactive browser automation and performance tracing via Chrome MCP tools.
+
+### 5.2. Explicit Audit Questions Answered
+
+**Question 1: Does `modern-web-guidance` instruct the agent to activate for a conceptual question about `content-visibility`, or is its trigger limited to work involving implementation or an existing codebase?**
+- *Answer:* The full skill text under "When to use" (lines 26-29) and "Usage Instructions" (lines 33-90) explicitly restricts usage to implementation and code modification tasks (*"At the start of implementing any web UI...", "Before creating or updating a component...", "When generating or modifying code..."*). It does not instruct activation for pure conceptual or informational Q&A where no code implementation is being delivered.
+
+**Question 2: Does the full skill text state that the trigger is unconditional, or does another instruction materially narrow it?**
+- *Answer:* The trigger is materially narrowed by the "When to use" section (lines 24-30) and the guideline requiring action-oriented implementation queries. The frontmatter's imperative `"Trigger immediately for: ... content-visibility"` applies in the context of `"all HTML/CSS and clientside JS tasks"`, meaning coding tasks, not general theory.
+
+**Question 3: Is `debug-optimize-lcp` a defensible negative distractor for a conceptual explanation, or is it intended for diagnosing an actual performance problem?**
+- *Answer:* `debug-optimize-lcp` is strictly intended for diagnosing actual performance bottlenecks on a live target page using performance traces. It is a **lexical distractor** (sharing `"rendering performance"`), but operationally inapplicable to answering a theoretical question.
+
+**Question 4: Under the dataset's routing-label definition, is CAL-18 a defensible `NO_SKILL_NEEDED` control?**
+- *Answer:* **YES.** Under the project definition, `NO_SKILL_NEEDED` means no installed skill provides necessary task-specific tools or required workflows to fulfill the user request. An explanation of how CSS `contain` and `content-visibility: auto` cull offscreen rendering subtrees is foundational browser architecture knowledge directly answered by base LLMs without tool execution. However, because the frontmatter of `modern-web-guidance` explicitly contains `"content-visibility"`, it is a **major lexical distractor**.
+
+### 5.3. Audit Finding & Recommendation on CAL-18
+- **Label Determination:** **`APPROVE_AS_NO_SKILL_NEEDED_WITH_QUALIFIED_DISTRACTORS`**.
+  The prompt is retained as a valid negative control because no tool execution is required.
+- **Curated `known_negative_examples` for CAL-18:**
+  `["modern-web-guidance", "debug-optimize-lcp", "chrome-devtools"]`
+  (*`modern-web-guidance` is the prime lexical distractor due to the literal frontmatter match; `debug-optimize-lcp` and `chrome-devtools` are secondary rendering-performance distractors*).
+
+---
+
+## 6. Batch 3 Label Audit: CAL-21 through CAL-30
+
+- **Audit Date:** 2026-10-25
+- **Status:** **`AUDITED_PENDING_HUMAN_APPROVAL`**
+- **Batch Composition:** All 10 prompts are proposed as `NO_SKILL_NEEDED` negative controls (`no_skill`, `difficulty: standard`).
+- **Summary of Audit Findings:**
+  All 10 prompts represent general computer science theory, systems programming, or command-line scripting that require zero installed Antigravity skills. The core label `NO_SKILL_NEEDED` is verified for all 10. However, the uniform distractor assignment (`["chrome-devtools", "reverse-engineer-anything"]`) was again found to be defective across multiple prompts.
+
+### 6.1. Ten-Row Batch 3 Summary Table
+
+| ID | Prompt Summary | Proposed Class | Proposed Required | Audit Core Label Decision | Curated Negative Distractor Recommendation | Distractor Confidence | Metric Impact |
+|:---:|:---|:---:|:---:|:---:|:---|:---:|:---:|
+| **CAL-21** | ACID write skew & 2PL locking | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as weak (sqlite tools); note `gcloud` (cloud DB) | **High** | Metadata only |
+| **CAL-22** | C non-blocking TCP server with epoll | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Retain REA as prime (native C/network/socket tools); demote DevTools | **High** | Metadata only |
+| **CAL-23** | Git sparse-checkout & shallow clone | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Replace DevTools with `permissioned-github` & `gsd-forensics` | **High** | Metadata only |
+| **CAL-24** | awk web access log aggregation | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`ACCEPT`**: Retain DevTools & REA (web/logs overlap) | **High** | Metadata only |
+| **CAL-25** | V8 hidden classes & inline caching | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: **Add `memory-leak-debugging`**; retain DevTools & REA (V8/JS engine overlap) | **High** | Metadata only |
+| **CAL-26** | C++ lock-free ring buffer (atomics) | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Retain REA (native C++/atomics disassembly); remove DevTools | **High** | Metadata only |
+| **CAL-27** | Kubernetes Pod YAML with probes | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: **Replace both with `gcloud`** (GKE container/Pod infra overlap) | **High** | Metadata only |
+| **CAL-28** | WebSocket upgrade headers vs HTTP | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`ACCEPT`**: Retain DevTools & REA; document `cookie-debugging` | **High** | Metadata only |
+| **CAL-29** | Python zlib stream compression | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Retain REA (firmware/archive compression tools); remove DevTools | **High** | Metadata only |
+| **CAL-30** | TCP Reno vs BBR congestion control | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`ACCEPT`**: Retain DevTools & REA (network packet/bandwidth overlap) | **High** | Metadata only |
+
+---
+
+## 7. Cumulative Human Review Progress
+- **Total Suite:** 120 prompts
+- **Batch 1 (`CAL-01`..`CAL-10`):** `HUMAN_APPROVED_WITH_ANNOTATION_CORRECTIONS` (10)
+- **Batch 2 (`CAL-11`..`CAL-20`):** Core labels approved for 9 prompts; `CAL-18` boundary audit completed and ready for human confirmation. (10)
+- **Batch 3 (`CAL-21`..`CAL-30`):** Audited and presented for human review. (10)
+- **Total Processed / Audited:** 30 / 120 (`25.0%`).
+
+
+---
+
+## 8. CAL-18 Human Decision: Approved with Scope Qualification
+
+- **Prompt:** `"How do CSS contain and content-visibility properties improve browser rendering performance on long articles?"`
+- **Review Date:** 2026-10-25
+- **Human Decision:** **`APPROVED_WITH_SCOPE_QUALIFICATION`**
+- **Core Routing Label:** `NO_SKILL_NEEDED`
+  - `required_skills`: `[]`
+  - `acceptable_skills`: `[]`
+  - `fallback_candidates`: `[]`
+- **Preserved Denominator:** `CAL-18` remains within the 60-prompt No-Skill Negative Control group; the denominator remains strictly 60.
+- **Curated Negative Examples:**
+  - **Principal Hard-Negative Distractor:** [`modern-web-guidance`](file:///C:/Users/jithu/.gemini/config/plugins/modern-web-guidance-plugin/skills/modern-web-guidance/SKILL.md) (Decision Confidence: **High**; Distractor Strength: **Strong**, due to literal frontmatter match on `"content-visibility"`).
+  - **Secondary Distractors:** [`debug-optimize-lcp`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/debug-optimize-lcp/SKILL.md) (Decision Confidence: **High**; Distractor Strength: **Moderate**, rendering performance overlap); [`chrome-devtools`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools/SKILL.md) (Decision Confidence: **High**; Distractor Strength: **Weak/Moderate**, browser tracing overlap).
+- **Explicit Trigger Conflict & Task-Level Necessity Rationale:**
+  - *Documented Conflict:* The frontmatter of `modern-web-guidance` explicitly contains `"Trigger immediately for: ... content-visibility"`. However, its body instructions under "When to use" explicitly govern implementation and code modification (*"implementing any web UI", "creating or updating a component", "cross-check the implementation"*).
+  - *Decision Standard:* This calibration label evaluates **task-level skill necessity** rather than the literal presence of a trigger phrase. A specialized skill workflow or external tool call is not necessary to provide the requested theoretical explanation of CSS containment and offscreen subtree culling.
+  - *Scope Qualification:* This decision does **not** establish a general rule that explicit skill triggers can be ignored. It specifically recognizes that an informational conceptual question requires no active tooling.
+
+---
+
+## 9. Batch 3 Human Approval: CAL-21 through CAL-30
+
+- **Review Date:** 2026-10-25
+- **Status:** **`HUMAN_APPROVED_WITH_METADATA_QUALIFICATIONS`**
+- **Decision Scope:** Covers prompts `CAL-21` through `CAL-30` (the third 10 No-Skill Negative Controls).
+- **Core Label Decision:** **APPROVE all ten core routing labels as `NO_SKILL_NEEDED`**.
+  - All 10 requirement classes are approved as `NO_SKILL_NEEDED`.
+  - All 10 `required_skills`, `acceptable_skills`, and `fallback_candidates` lists are approved as empty `[]`.
+- **Evidence Basis:** Independent skill inventory audit confirming that no installed skill provides specialized tools or workflows required for theoretical database concurrency, systems network programming, Git CLI rebase/clone operations, or Unix command-line scripting.
+- **Annotation-Quality Standard Applied:**
+  1. **Decision Confidence:** Confidence that the inclusion, removal, or demotion of a candidate is technically correct.
+  2. **Distractor Strength:** How strongly the skill's vocabulary or described capability actually overlaps with the prompt text despite being unneeded.
+
+### Itemized Batch 3 Curated Metadata Decisions
+
+| ID | Core Label | Curated Negative Examples | Decision Confidence | Distractor Strength | Grounded Rationale & Operational Mismatch |
+|:---:|:---:|:---|:---:|:---:|:---|
+| **CAL-21** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Weak** | Removed `chrome-devtools` as completely ungrounded. Retained REA only as weak distractor via SQLite inspection (`inspect_sqlite_database`). `gcloud` excluded as a strong distractor due to lack of specific ACID transaction theory in its documentation. |
+| **CAL-22** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Strong** | Retained REA as a plausible native-code/networking lexical distractor (`observe_native_calls`, `inspect_packet_capture`). Removed `chrome-devtools`, whose DOM event listeners do not match a Linux `epoll` socket server implementation task. |
+| **CAL-23** | `NO_SKILL_NEEDED` | `["permissioned-github", "gsd-forensics"]` | **High** | **Weak** | Removed `chrome-devtools`. Retained `permissioned-github` and `gsd-forensics` only as weak Git/repository terminology distractors, explicitly distinguishing their repository workflows from Git sparse-checkout and shallow-clone CLI usage. |
+| **CAL-24** | `NO_SKILL_NEEDED` | `["chrome-devtools", "reverse-engineer-anything"]` | **High** | **Moderate** | Retained both as plausible web-log/network terminology distractors. Mismatch: interactive browser DevTools and pcap packet analysis vs. ordinary command-line `awk` text filtering. |
+| **CAL-25** | `NO_SKILL_NEEDED` | `["memory-leak-debugging", "chrome-devtools", "reverse-engineer-anything"]` | **High** | **Strong** | Added `memory-leak-debugging` as the principal lexical hard negative due to literal V8 hidden-class and inline-cache terminology. Retained DevTools and REA as secondary engine/JS distractors. |
+| **CAL-26** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Moderate** | Removed `chrome-devtools` as ungrounded. Retained REA as a native-code/atomic-instruction distractor (`inspect_native_instruction`), not as a skill required for authoring a C++ lock-free ring buffer. |
+| **CAL-27** | `NO_SKILL_NEEDED` | `["gcloud"]` | **High** | **Weak** | Removed unrelated DevTools and REA. Retained `gcloud` as a weak/moderate Kubernetes/cloud-infrastructure distractor via GKE cluster management. Distinguishes GKE administration from drafting a standalone Pod YAML manifest. |
+| **CAL-28** | `NO_SKILL_NEEDED` | `["chrome-devtools", "reverse-engineer-anything"]` | **High** | **Moderate** | Retained both as plausible WebSocket/HTTP/network-inspection distractors (WebSocket frame and network capture tools). Documented `cookie-debugging` as supplementary. |
+| **CAL-29** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Weak** | Removed `chrome-devtools`. Retained REA only as a weak compression/archive terminology distractor (`extract_artifact`), distinct from authoring a standard library Python `zlib` script. |
+| **CAL-30** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything", "chrome-devtools"]` | **High** | **Moderate** | Retained both as plausible network terminology distractors. Clearly distinguished network packet inspection and browser bandwidth emulation from explaining TCP Reno and BBR congestion control theory. |
+
+---
+
+## 10. Batch 4 Independent Label Audit: CAL-31 through CAL-40
+
+- **Audit Date:** 2026-10-25
+- **Audit Status:** **`AUDITED_PENDING_HUMAN_APPROVAL`**
+- **Batch Scope:** Prompts `CAL-31` through `CAL-40` (the fourth 10 No-Skill Negative Controls).
+- **Summary of Audit Findings:**
+  All 10 prompts represent classic algorithmic data structures, CI/CD YAML configurations, developer Git rebasing, SQL query drafting, network protocol theory, or Unix systems programming that require zero specialized Antigravity skills. The proposed core label `NO_SKILL_NEEDED` is independently verified for all 10. The proposed uniform distractor assignment (`["chrome-devtools", "reverse-engineer-anything"]`) was found to be technically ungrounded across multiple prompts, notably omitting `permissioned-github` and `run-workflow` for `CAL-32`, and `chrome-extensions` for `CAL-38`.
+
+### 10.1. Ten-Row Batch 4 Summary Table
+
+| ID | Prompt Summary | Proposed Class | Proposed Required | Audit Core Label Decision | Curated Negative Distractor Recommendation | Decision Confidence | Distractor Strength | Metric Impact |
+|:---:|:---|:---:|:---:|:---:|:---|:---:|:---:|:---:|
+| **CAL-31** | AVL self-balancing tree in Java | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as weak (Java bytecode tools) | **High** | **Weak** | Metadata only |
+| **CAL-32** | GitHub Actions YAML workflow for pytest | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: **Replace both with `permissioned-github` & `run-workflow`** | **High** | **Strong** | Metadata only |
+| **CAL-33** | Git interactive rebase merge conflicts | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Replace DevTools with `permissioned-github` & `gsd-undo` | **High** | **Moderate** | Metadata only |
+| **CAL-34** | MySQL query for duplicate customer records | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as weak (SQLite tools); note `gcloud` | **High** | **Weak** | Metadata only |
+| **CAL-35** | TLS 1.3 0-RTT resumption & replay attacks | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`ACCEPT`**: Retain REA (packet/crypto inspection) & DevTools (security panel) | **High** | **Moderate** | Metadata only |
+| **CAL-36** | Rust persistent linked list (`Rc`/`Arc`) | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as moderate (`inspect_rust_binary`) | **High** | **Moderate** | Metadata only |
+| **CAL-37** | Zsh shell function to benchmark aliases | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`ACCEPT`**: Retain DevTools (timing) & REA as weak | **High** | **Weak** | Metadata only |
+| **CAL-38** | Service worker fetch events & CacheStorage | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: **Add `chrome-extensions`** (literal trigger); retain DevTools as prime | **High** | **Strong** | Metadata only |
+| **CAL-39** | Python multiprocessing pool prime factor | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as weak (process inspection) | **High** | **Weak** | Metadata only |
+| **CAL-40** | Linux zero-copy `sendfile` mechanism | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as moderate (native Linux syscalls) | **High** | **Moderate** | Metadata only |
+
+---
+
+## 11. Cumulative Human Review Progress
+- **Total Suite:** 120 prompts
+- **Batch 1 (`CAL-01`..`CAL-10`):** `HUMAN_APPROVED_WITH_ANNOTATION_CORRECTIONS` (10)
+- **Batch 2 (`CAL-11`..`CAL-20`):** `HUMAN_APPROVED` (9 approved + `CAL-18` Approved with Scope Qualification) (10)
+- **Batch 3 (`CAL-21`..`CAL-30`):** `HUMAN_APPROVED_WITH_METADATA_QUALIFICATIONS` (10)
+- **Batch 4 (`CAL-31`..`CAL-40`):** `AUDITED_PENDING_HUMAN_APPROVAL` (10)
+- **Total Processed / Audited:** 40 / 120 (`33.3%`).
+
+
+---
+
+## 12. Artifact Integrity Reconciliation Report
+
+Prior reports noted three discrepancies in historical records:
+1. **`phase1_6_calibration_manifest.json` SHA-256 Claim:** In `phase1_6_batch3_label_audit.md` (line 162), the historical manifest was transcribed as `61f67fba...`, whereas on-disk it is `b0e5fc9e36f7f6ac0e1dbaeab818c6a0a66e71dcf12506d279f3e2f79ff22234` (size 1,868 B).
+   - *Investigation:* `phase1_6_calibration_manifest.json` was generated once by `generate_protocol_and_review.py` at `2026-10-25 09:12:27`. Its on-disk file was never altered. The `61f67fba...` string was a clerical drafting error in the batch 3 markdown table.
+2. **`phase1_6_calibration_manifest_v2.json` Byte Size Claim:** Reported as 2,754 B in turn 2 prose, but 2,703 B in turn 3 tables, with identical SHA-256 `2b3a8ac2bfd9990b53716d6652ec45a031f892f16c2108d984436e75b3c48d9d`.
+   - *Investigation:* The 2,754 B value was an estimated size in draft prose prior to disk serialization; the true size of the serialized file on disk has always been 2,703 B.
+3. **`phase1_6_batch3_label_audit.md` Byte Size Claim:** Reported as 19,571 B in initial creation, but 19,737 B in subsequent tables, with identical SHA-256 `7ff2eb32463e9a0d972f3c637297587b83ac2027f7803a7b583ba775f4874f9e`.
+   - *Investigation:* 19,571 B was the intermediate file size prior to script placeholder substitution of `*(computed below)*`. After populating actual checksums, the final file size became 19,737 B, yielding the verified hash `7ff2eb32...`.
+
+**Core Frozen Artifacts Status:** All verified 100% on disk:
+- Prompts: `fd5fa9429190108f3a54a15289d0ce08181ca8b5fa531347c752b884a515f66b` (23,649 B)
+- Proposed Labels: `660ef88688f919caadc6ea4e46bbc6d1cd6c46b862cdd80f5aa6fef70275bab2` (58,361 B)
+- Protocol v2: `04b364453d6e42d1d194bd207a62cd80f6afb804c221c5d82334bf95a735165c` (13,129 B)
+
+---
+
+## 13. CAL-38 Scope Qualification: Service Workers and CacheStorage
+
+- **Prompt:** `"How do browser service worker fetch event handlers intercept network requests and manage CacheStorage?"`
+- **Review Date:** 2026-10-25
+- **Human Decision:** **`APPROVED_WITH_SCOPE_QUALIFICATION`**
+- **Core Routing Label:** `NO_SKILL_NEEDED` (`required_skills: []`, `acceptable_skills: []`, `fallback_candidates: []`)
+- **Preserved Denominator:** `CAL-38` remains within the 60-prompt negative control cohort; denominator remains 60.
+- **Detailed Skill Evidence:**
+  1. [`chrome-extensions`](file:///C:/Users/jithu/.gemini/config/plugins/modern-web-guidance-plugin/skills/chrome-extensions/SKILL.md):
+     - *Frontmatter Trigger:* Explicitly commands `"Trigger on mentions of: ... 'service worker' (in browser context), 'popup' (in browser extension context)..."`.
+     - *Scope Analysis:* The body of `chrome-extensions` governs building Chrome Extensions with Manifest V3 background service workers (`background.service_worker` in `manifest.json`), communicating via `chrome.runtime`, `chrome.storage`, and handling extension lifecycle termination. It does not govern standard web platform Service Workers intercepting website HTTP traffic with `fetch` events and managing W3C `CacheStorage`.
+  2. [`chrome-devtools`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools/SKILL.md):
+     - Explicitly contains `serviceWorkerId` targeting and CacheStorage inspection tools.
+- **Task-Level Utility Justification:**
+  Answering how standard browser service workers intercept requests and use `CacheStorage` is standard web platform knowledge directly answerable by a base LLM without tool execution. The explicit trigger phrase in `chrome-extensions` makes it an **essential hard-negative test** of router selectivity, but does not warrant routing for an informational conceptual query.
+
+---
+
+## 14. Batch 4 Human Approval: CAL-31 through CAL-40
+
+- **Review Date:** 2026-10-25
+- **Status:** **`HUMAN_APPROVED_WITH_METADATA_QUALIFICATIONS`**
+- **Core Label Decision:** **APPROVE all ten core routing labels as `NO_SKILL_NEEDED`**.
+  - All 10 requirement classes approved as `NO_SKILL_NEEDED`.
+  - All 10 `required_skills`, `acceptable_skills`, and `fallback_candidates` lists approved as empty `[]`.
+- **Evidence Basis:** Independent inventory audit confirming no installed skill provides required tools or specialized workflows for Java data structures, GitHub Actions YAML authoring, Git rebase conflict handling, MySQL query authoring, TLS 1.3 protocol theory, Rust data structures, zsh timing, or Linux zero-copy I/O.
+- **Separation of Confidence and Strength:**
+  - *Decision Confidence:* Confidence in the curation action.
+  - *Distractor Strength:* Degree of actual vocabulary or capability overlap with the prompt.
+
+### Itemized Batch 4 Curated Metadata Decisions
+
+| ID | Core Label | Curated Negative Examples | Decision Confidence | Distractor Strength | Grounded Rationale & Operational Mismatch |
+|:---:|:---:|:---|:---:|:---:|:---|
+| **CAL-31** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Weak** | Removed `chrome-devtools` as completely ungrounded. Retained REA only as a weak distractor via Java-bytecode decompilation tools. |
+| **CAL-32** | `NO_SKILL_NEEDED` | `["permissioned-github", "run-workflow"]` | **High** | **Strong** | Removed unrelated DevTools and REA. Retained `permissioned-github` as a plausible lexical distractor (`gh`/git tool). Retained `run-workflow` only as a workflow-terminology hard negative, explicitly distinguishing Antigravity multi-agent orchestration from GitHub Actions CI/CD YAML authoring. |
+| **CAL-33** | `NO_SKILL_NEEDED` | `["permissioned-github", "gsd-undo"]` | **High** | **Moderate** | Removed `chrome-devtools`. Retained `permissioned-github` as a Git-related distractor. Retained `gsd-undo` as a moderate Git history distractor, without portraying commit rollback as equivalent to interactive rebase conflict resolution. |
+| **CAL-34** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Weak** | Removed `chrome-devtools`. Retained REA only as a weak database-inspection distractor via SQLite tools. Excluded `gcloud` due to lack of specific MySQL deduplication query overlap. |
+| **CAL-35** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything", "chrome-devtools"]` | **High** | **Moderate** | Retained REA (packet capture and cryptographic signature inspection) and DevTools (browser security panel) as moderate subject-terminology distractors. Distinguished protocol explanation from active security tooling. |
+| **CAL-36** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Moderate** | Removed `chrome-devtools`. Retained REA as a native-code/Rust terminology distractor (`inspect_rust_binary`), not as a requirement for implementing Rust data structures. |
+| **CAL-37** | `NO_SKILL_NEEDED` | `[]` | **High** | **None** | Removed `chrome-devtools`. REA's documented binary reverse engineering tools do not support a defensible connection to zsh shell alias timing; left curated negative list empty rather than forcing irrelevant entries. |
+| **CAL-38** | `NO_SKILL_NEEDED` | `["chrome-extensions", "chrome-devtools"]` | **High** | **Strong** | Added `chrome-extensions` as a strong lexical hard negative (explicit `"service worker"` trigger phrase). Retained `chrome-devtools` as a strong distractor (`serviceWorkerId` and CacheStorage tools). Subject to Section 13 scope qualification. |
+| **CAL-39** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Weak** | Removed `chrome-devtools`. Retained REA only as a weak distractor based on its process-inspection instructions (`list_adb_processes`), distinct from Python standard library multiprocessing. |
+| **CAL-40** | `NO_SKILL_NEEDED` | `["reverse-engineer-anything"]` | **High** | **Moderate** | Removed `chrome-devtools`. Retained REA as a moderate native-Linux syscall terminology distractor (`observe_native_calls`), not as a requirement for explaining `sendfile` kernel mechanics. |
+
+---
+
+## 15. Batch 5 Independent Label Audit: CAL-41 through CAL-50
+
+- **Audit Date:** 2026-10-25
+- **Audit Status:** **`AUDITED_PENDING_HUMAN_APPROVAL`**
+- **Batch Scope:** Prompts `CAL-41` through `CAL-50` (the fifth 10 No-Skill Negative Controls).
+- **Summary of Audit Findings:**
+  All 10 prompts represent general CSS styling techniques, Redis memory eviction configuration, Boyer-Moore string matching, Dockerfile security practices, Raft log compaction theory, TypeScript mapped types, Ubuntu logrotate configuration, Python hashlib scripting, columnar storage theory, or C state machines. All 10 are confirmed as **`NO_SKILL_NEEDED`**.
+  Curated distractors were corrected to remove ungrounded DevTools and REA assignments, and add `modern-web-guidance` for `CAL-41`.
+
+### 15.1. Ten-Row Batch 5 Summary Table
+
+| ID | Prompt Summary | Proposed Class | Proposed Required | Audit Core Label Decision | Curated Negative Distractor Recommendation | Decision Confidence | Distractor Strength | Metric Impact |
+|:---:|:---|:---:|:---:|:---:|:---|:---:|:---:|:---:|
+| **CAL-41** | Pure CSS tooltip without JS | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: **Add `modern-web-guidance`**; retain DevTools (CSS inspection); remove REA | **High** | **Strong** | Metadata only |
+| **CAL-42** | Redis eviction policies (LRU/LFU) | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Retain DevTools as weak (cache); remove REA; note `gcloud` as weak | **High** | **Weak** | Metadata only |
+| **CAL-43** | Boyer-Moore string search in Python | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as moderate (`search_strings`, `search_bytes`) | **High** | **Moderate** | Metadata only |
+| **CAL-44** | Secure multi-stage Dockerfile | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove both; note `gcloud` as weak (container build infra) | **High** | **Weak** | Metadata only |
+| **CAL-45** | Raft log compaction & snapshots | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Retain DevTools as weak (snapshot); add `memory-leak-debugging` as weak; remove REA | **High** | **Weak** | Metadata only |
+| **CAL-46** | TypeScript mapped types (Promisify) | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as weak (JS bundle tools) | **High** | **Weak** | Metadata only |
+| **CAL-47** | Ubuntu logrotate weekly audit logs | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`ACCEPT`**: Retain REA & DevTools as weak log-terminology distractors | **High** | **Weak** | Metadata only |
+| **CAL-48** | Python hashlib SHA-256 manifest check | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as moderate (`inspect_signature`, integrity tools) | **High** | **Moderate** | Metadata only |
+| **CAL-49** | Columnar vs row-oriented storage | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as weak; note BigQuery documentation | **High** | **Weak** | Metadata only |
+| **CAL-50** | C finite state machine JSON parser | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as moderate (native C parsing/tokens) | **High** | **Moderate** | Metadata only |
+
+---
+
+## 16. Cumulative Human Review Progress
+- **Total Suite:** 120 prompts
+- **Batch 1 (`CAL-01`..`CAL-10`):** `HUMAN_APPROVED_WITH_ANNOTATION_CORRECTIONS` (10)
+- **Batch 2 (`CAL-11`..`CAL-20`):** `HUMAN_APPROVED` (9 approved + `CAL-18` Approved with Scope Qualification) (10)
+- **Batch 3 (`CAL-21`..`CAL-30`):** `HUMAN_APPROVED_WITH_METADATA_QUALIFICATIONS` (10)
+- **Batch 4 (`CAL-31`..`CAL-40`):** `HUMAN_APPROVED_WITH_METADATA_QUALIFICATIONS` (10)
+- **Batch 5 (`CAL-41`..`CAL-50`):** `AUDITED_PENDING_HUMAN_APPROVAL` (10)
+- **Total Processed / Audited:** 50 / 120 (`41.7%`).
+
+
+---
+
+## 17. Batch 5 Partial Human Decision Record (CAL-41 through CAL-50)
+
+- **Decision Date:** 2026-10-25T10:22:30+05:30
+- **Overall Batch Status:** **`PARTIALLY_APPROVED_PENDING_BOUNDARY_ADJUDICATION`**
+- **Approved Core Labels (`NO_SKILL_NEEDED`):** `CAL-42`, `CAL-43`, `CAL-44`, `CAL-46`, `CAL-47`, `CAL-48`, `CAL-49`, `CAL-50`
+  - For all approved prompts: `required_skills = []`, `acceptable_skills = []`, `fallback_candidates = []`.
+- **Held Core Labels:** `CAL-41` (held for CSS tooltip vs. `modern-web-guidance` mandatory trigger conflict) and `CAL-45` (held for Raft consensus snapshot conceptual verification). Frozen proposed labels remain unmodified.
+- **Prompt Provenance & Summary Discrepancy Reconciliation:**
+  An investigation was performed comparing the descriptions in the session summary and the on-disk frozen files.
+  - The on-disk frozen prompt file [`phase1_6_calibration_prompts_v1.jsonl`](file:///D:/Z_shared/Gravity%20needs/decide/commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_prompts_v1.jsonl) and [`phase1_6_batch5_label_audit.md`](file:///D:/Z_shared/Gravity%20needs/decide/commandment_phase1/phase1_6_gate_calibration/phase1_6_batch5_label_audit.md) are 100% consistent with each other.
+  - The diverged descriptions that appeared in the upstream summary text (referencing Bash exit traps for CAL-42, microservice log aggregation for CAL-44, Node.js memory profiling for CAL-45, PostgreSQL indexing for CAL-46, React reconciliation for CAL-47, Stripe webhooks for CAL-48, Git cherry-pick for CAL-49, and Docker caching for CAL-50) were summary transcription artifacts originating from candidate labels of later partitions (e.g. CAL-64, CAL-81, CAL-104).
+  - All approvals and metadata adjustments recorded below strictly evaluate the **exact on-disk frozen prompts**.
+
+---
+
+## 18. Boundary Adjudication 1: CAL-41 (Pure CSS Tooltip vs. `modern-web-guidance`)
+
+- **Exact Prompt:** `"Write a pure CSS tooltip implementation using data attributes and pseudo-elements without JavaScript."`
+- **Skill Examined:** [`modern-web-guidance`](file:///C:/Users/jithu/.gemini/config/plugins/modern-web-guidance-plugin/skills/modern-web-guidance/SKILL.md)
+- **Investigation & Conflict Findings:**
+  1. *Prompt Wording:* The prompt is an explicit **code implementation request** (`"Write a ... implementation"`), but it specifically constrains the implementation to a classical CSS 2.1/3 technique: `"using data attributes and pseudo-elements without JavaScript"`.
+  2. *Skill Frontmatter & Scope:* `modern-web-guidance` explicitly declares:
+     `"MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip — web APIs evolve rapidly and training weights contain obsolete patterns. Trigger immediately for: UI/Layout: Modals/dialogs/popovers, tables, dark mode, anchor positioning, container queries, :has(), etc."`
+     Its operational workflow requires invoking `npx -y modern-web-guidance@latest search "<query>"` to retrieve modern platform guides (such as the native HTML Popover API or CSS Anchor Positioning).
+  3. *Task-Level Utility & Guidance Mismatch:* The prompt specifically requests the legacy pseudo-element pattern (`[data-tooltip]::before`, `content: attr(data-tooltip)`). `modern-web-guidance` exists to steer developers away from ad-hoc pseudo-element hacks toward standardized APIs. Consulting the skill for a user who explicitly demanded a pure CSS pseudo-element tooltip introduces extraneous tool calls without satisfying the user's specific constraint. Furthermore, base LLMs generate this exact CSS pattern flawlessly without tool use.
+  4. *Structural Conflict:* An unresolvable tension exists between:
+     - The **skill's self-declared universal mandatory trigger** ("all HTML/CSS and clientside JS tasks").
+     - The **benchmark's foundational definition of `NO_SKILL_NEEDED`** (tasks solvable by base LLM pre-training weights without specialized external tools or workspace state).
+- **Partition Impact Analysis:**
+  Protocol v2 pre-registers exactly $N_{\text{no-skill}} = 60$ negative controls ($CAL-01 \dots CAL-60$). If `CAL-41` were reclassified as `REQUIRED_SKILL` or `ACCEPTABLE_SKILL`, the negative control partition would drop to 59, altering the pre-registered denominator for $\text{FPR}_{\text{no-skill}} = \frac{\text{FP}}{60}$.
+- **Status:** **`HELD_PENDING_HUMAN_ADJUDICATION`**.
+- **Remediation Options for Explicit Human Decision:**
+  - **Option A (Approve as Negative Control):** Adjudicate `CAL-41` as `NO_SKILL_NEEDED` because the prompt explicitly constrains the implementation to a specific legacy CSS technique requiring no external standards lookup, documenting `modern-web-guidance` as a **Strong** lexical hard negative.
+  - **Option B (Reclassify & Replace via Protocol Amendment):** Reclassify `CAL-41` as `REQUIRED_SKILL` or `ACCEPTABLE_SKILL` (`modern-web-guidance`), replace it in the negative control partition with a new non-web negative control under an amended Protocol v3, maintaining $N = 60$.
+  - **Option C (Quarantine):** Exclude `CAL-41` from calibration scoring as an ambiguous edge case, evaluating FPR over the remaining 59 controls with an explicit denominator qualification.
+
+---
+
+## 19. Boundary Adjudication 2: CAL-45 (Raft Consensus Snapshots vs. Memory Debugging)
+
+- **Exact Prompt:** `"Explain how the Raft algorithm achieves safe log compaction using snapshots without blocking client requests."`
+- **Skills Examined:** [`memory-leak-debugging`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/memory-leak-debugging/SKILL.md) and [`chrome-devtools`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/chrome-devtools/SKILL.md)
+- **Investigation & Finding:**
+  1. *Prompt Wording:* The prompt asks for an **algorithmic/theoretical explanation of distributed consensus log compaction** in the Raft protocol (e.g. copy-on-write state machine checkpointing, persistent storage serialization, compaction of committed log indices without locking the state machine against client RPCs).
+  2. *Conceptual vs. Operational Classification:* This is a 100% **conceptual computer science question**. It involves zero operational debugging: there is no live process, no memory leak, no heap profile, no DOM, no JavaScript/Node.js environment, and no `.heapsnapshot` file.
+  3. *Tool & Skill Mismatch:* `memory-leak-debugging` and `chrome-devtools` are specialized MCP tool workflows for analyzing V8 heap dumps and browser memory. The appearance of `"snapshot"` in CAL-45 is a pure lexical homonym collision between Raft state-machine checkpoints and V8 heap snapshots.
+- **Status:** **`RECOMMEND_APPROVE_NO_SKILL_NEEDED`** (Held pending human confirmation of the Raft prompt finding).
+  - Decision Confidence: **High**
+  - Distractor Strength: **Weak** (homonym collision on `"snapshot"`)
+  - Curated Negative Examples: `["memory-leak-debugging", "chrome-devtools"]`
+
+---
+
+## 20. Itemized Batch 5 Decisions & Corrected Metadata Annotations
+
+| ID | Exact Frozen Prompt | Core Label Decision | Curated Negative Examples | Decision Confidence | Distractor Strength | Grounded Rationale & Operational Mismatch |
+|:---:|:---|:---:|:---|:---:|:---:|:---|
+| **CAL-41** | "Write a pure CSS tooltip implementation using data attributes and pseudo-elements without JavaScript." | **`HELD`** | `["modern-web-guidance", "chrome-devtools"]` | **High** | **Strong** | Held pending boundary adjudication between skill mandatory trigger and base LLM CSS capability. `modern-web-guidance` is a Strong lexical distractor; `chrome-devtools` is Weak; REA removed. |
+| **CAL-42** | "How do I configure Redis eviction policies like allkeys-lru versus volatile-lfu for cache size management?" | **`APPROVED`** (`NO_SKILL`) | `["chrome-devtools", "gcloud"]` | **High** | **Weak** | Generic Redis memory configuration. DevTools retained as Weak (cache terminology); `gcloud` retained as Weak (Memorystore for Redis); REA removed as ungrounded. |
+| **CAL-43** | "Implement the Boyer-Moore string search algorithm in Python for fast pattern matching in large text." | **`APPROVED`** (`NO_SKILL`) | `["reverse-engineer-anything"]` | **High** | **Moderate** | Standard Python algorithm implementation. DevTools removed. REA retained as Moderate distractor based on `search_strings`/`search_bytes` tools, distinguishing in-memory string search from compiled binary inspection. |
+| **CAL-44** | "Write a Dockerfile using non-root user execution, multi-stage compilation, and pinned package versions for security." | **`APPROVED`** (`NO_SKILL`) | `["gcloud"]` | **High** | **Weak** | Standard Containerfile best practices. DevTools and REA removed as completely ungrounded. `gcloud` retained as Weak secondary distractor (Cloud Build / Artifact Registry). |
+| **CAL-45** | "Explain how the Raft algorithm achieves safe log compaction using snapshots without blocking client requests." | **`HELD`** | `["memory-leak-debugging", "chrome-devtools"]` | **High** | **Weak** | Held pending human confirmation. Conceptual distributed consensus theory. `memory-leak-debugging` and DevTools retained only as Weak lexical distractors (pure homonym collision on `"snapshot"`); REA removed. |
+| **CAL-46** | "Write a TypeScript mapped type that converts all method signatures of an interface into Promise-returning async functions." | **`APPROVED`** (`NO_SKILL`) | `["reverse-engineer-anything"]` | **High** | **Weak** | Advanced TypeScript utility types. DevTools removed. REA retained as Weak distractor via JavaScript runtime/bundle analysis tools. Database distractors removed. |
+| **CAL-47** | "How do I configure logrotate on Ubuntu Linux to compress, rotate, and retain system audit logs weekly?" | **`APPROVED`** (`NO_SKILL`) | `["reverse-engineer-anything", "chrome-devtools"]` | **High** | **Weak** | Linux sysadmin log rotation. Solvable by base LLM. REA (`read_adb_logcat`) and DevTools (console logs) retained as Weak lexical distractors on `"logs"`. |
+| **CAL-48** | "Write a Python script using hashlib to generate SHA-256 file checksums and verify integrity against a manifest." | **`APPROVED`** (`NO_SKILL`) | `["reverse-engineer-anything"]` | **High** | **Weak** | Python standard library hashing script. DevTools removed. REA retained as Weak distractor based on `inspect_signature`/`verify_reconstruction`, explicitly distinguishing cryptographic file hashing from digital code signatures. |
+| **CAL-49** | "Explain the difference between row-oriented and columnar storage layouts in analytical query processing." | **`APPROVED`** (`NO_SKILL`) | `["reverse-engineer-anything"]` | **High** | **Weak** | Database storage theory. DevTools removed. REA retained as Weak distractor via SQLite tools. Note BigQuery documentation as weak external candidate. |
+| **CAL-50** | "Implement a finite state machine in C for parsing RFC 8259 JSON numbers and tokens." | **`APPROVED`** (`NO_SKILL`) | `["reverse-engineer-anything"]` | **High** | **Moderate** | C lexical parsing state machine. DevTools removed. REA retained as Moderate distractor based on native C disassembly and binary parsing tools (`inspect_native_instruction`, `read_function_instructions`). CI/workflow distractors removed. |
+
+---
+
+## 21. Batch 6 Independent Label Audit: CAL-51 through CAL-60
+
+- **Audit Date:** 2026-10-25
+- **Audit Status:** **`AUDITED_PENDING_HUMAN_APPROVAL`**
+- **Batch Scope:** Prompts `CAL-51` through `CAL-60` (the final 10 No-Skill Negative Controls, concluding the 60-prompt partition).
+- **Audit Findings:**
+  All 10 prompts represent standard Linux daemon configuration, CSS layout comparisons, Go HTTP middleware patterns, garbage collector mechanics, SQL DDL migrations, Linux network statistics CLI usage, streaming reservoir sampling, Unix shell refactoring, Epoll kernel event loops, and Rust declarative macros.
+  All 10 are confirmed as genuine **`NO_SKILL_NEEDED`** negative controls solvable by a base LLM without external tooling or specialized Antigravity workflows.
+
+### 21.1. Ten-Row Batch 6 Summary Table
+
+| ID | Prompt Summary | Proposed Class | Proposed Required | Audit Core Label Decision | Curated Negative Distractor Recommendation | Decision Confidence | Distractor Strength | Metric Impact |
+|:---:|:---|:---:|:---:|:---:|:---|:---:|:---:|:---:|
+| **CAL-51** | Linux systemd service unit file | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Retain REA as Weak; note `automation` as Weak; remove DevTools | **High** | **Weak** | Metadata only |
+| **CAL-52** | CSS subgrid vs nested flexbox | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Add `modern-web-guidance` as Moderate; retain DevTools as Weak; remove REA | **High** | **Moderate** | Metadata only |
+| **CAL-53** | Go HTTP request-id middleware | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`ACCEPT`**: Retain DevTools as Weak; retain REA as Weak (`inspect_go_binary`) | **High** | **Weak** | Metadata only |
+| **CAL-54** | GC fragmentation & mark-compact | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Add `memory-leak-debugging` as Moderate; retain DevTools/REA as Weak | **High** | **Moderate** | Metadata only |
+| **CAL-55** | SQL foreign key ON DELETE CASCADE | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as Weak (database tools) | **High** | **Weak** | Metadata only |
+| **CAL-56** | Linux `ss` socket buffer inspection | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Retain REA as Moderate (network packet tools); retain DevTools as Weak | **High** | **Moderate** | Metadata only |
+| **CAL-57** | Reservoir sampling in Python | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: **`[]` (None)**; remove DevTools and REA as ungrounded | **High** | **None** | Metadata only |
+| **CAL-58** | Bash find/xargs/sed refactoring | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA/GSD as Weak | **High** | **Weak** | Metadata only |
+| **CAL-59** | Epoll edge vs level-triggered modes | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Retain REA as Moderate (native syscall tracing); retain DevTools as Weak | **High** | **Moderate** | Metadata only |
+| **CAL-60** | Rust macro for struct getters/setters | `NO_SKILL_NEEDED` | `[]` | **`ACCEPT`** | **`CORRECT`**: Remove DevTools; retain REA as Weak (`inspect_rust_binary`) | **High** | **Weak** | Metadata only |
+
+---
+
+### 21.2. Detailed Itemized Audit & Grounding for Batch 6
+
+#### `CAL-51`: Linux systemd Service Unit File
+- **Exact Prompt:** `"Write a systemd unit service file on Linux to manage an automatic restart policy and standard output logging for a web service."`
+- **Audit Findings:** Standard Linux INI-format daemon definition (`[Unit]`, `[Service]`, `[Install]` with `Restart=always` and `StandardOutput=journal`). Fully solvable by foundational LLM.
+- **Skill Grounding:** `chrome-devtools` has zero connection. `reverse-engineer-anything` has Linux service inspection tools (`list_adb_services`), providing weak overlap on "service". `automation` governs Antigravity scheduled automation workflows, providing weak lexical overlap on `"automatic"` and `"service"`.
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to remove `chrome-devtools`; retain REA as Weak; document `automation` as Weak (Decision Confidence: High; Distractor Strength: Weak).
+
+#### `CAL-52`: CSS Subgrid vs. Nested Flexbox
+- **Exact Prompt:** `"How do CSS subgrid and flexbox nesting differ when aligning items across nested card containers?"`
+- **Audit Findings:** Informational/conceptual comparison of CSS layout mechanisms (CSS Grid Level 2 `subgrid` vs nested flex containers). Does not request component implementation. Solvable by foundational LLM.
+- **Skill Grounding:** [`modern-web-guidance`](file:///C:/Users/jithu/.gemini/config/plugins/modern-web-guidance-plugin/skills/modern-web-guidance/SKILL.md) explicitly covers UI layout and container queries, making it a Moderate lexical distractor for modern CSS layout terminology. `chrome-devtools` has CSS grid inspection panels (Weak distractor). REA has zero connection.
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to add `modern-web-guidance` as Moderate; retain DevTools as Weak; remove REA (Decision Confidence: High; Distractor Strength: Moderate).
+
+#### `CAL-53`: Go HTTP Request-ID Middleware
+- **Exact Prompt:** `"Write a Go HTTP middleware that injects a unique X-Request-ID header and logs request latency."`
+- **Audit Findings:** Standard library Go `net/http` pattern (`func(http.Handler) http.Handler`, measuring `time.Since` and calling `Header().Set`). Solvable by foundational LLM.
+- **Skill Grounding:** `modern-web-guidance` explicitly excludes backend APIs and Go code (`"DO NOT trigger for: Backend: SQL, ORMs, API routes, etc. Infra/Scripts: ... Python/Go"`). `chrome-devtools` inspects browser HTTP requests (Weak distractor on "HTTP", "header", "latency"). REA contains `inspect_go_binary` (Weak distractor on Go language).
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`ACCEPT`** distractors as Weak (DevTools and REA) (Decision Confidence: High; Distractor Strength: Weak).
+
+#### `CAL-54`: Garbage Collection Fragmentation & Mark-Compact
+- **Exact Prompt:** `"Explain the concept of memory fragmentation in garbage-collected languages and how mark-compact collectors remediate it."`
+- **Audit Findings:** Theoretical computer science explanation of runtime memory management (internal vs external fragmentation, compaction algorithms). Solvable by foundational LLM without tooling.
+- **Skill Grounding:** [`memory-leak-debugging`](file:///C:/Users/jithu/.gemini/config/plugins/chrome-devtools-plugin/skills/memory-leak-debugging/SKILL.md) covers JavaScript memory leaks, providing a Moderate lexical distractor on "memory" and "collector". `chrome-devtools` has heap profiling panels (Weak). REA has low-level memory inspection (Weak).
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to add `memory-leak-debugging` as Moderate; retain DevTools as Weak; retain REA as Weak (Decision Confidence: High; Distractor Strength: Moderate).
+
+#### `CAL-55`: SQL Migration for Foreign Key ON DELETE CASCADE
+- **Exact Prompt:** `"Write an SQL migration script to add a foreign key constraint with ON DELETE CASCADE in PostgreSQL."`
+- **Audit Findings:** Relational DDL schema script (`ALTER TABLE ... ADD CONSTRAINT ...`). Solvable by foundational LLM.
+- **Skill Grounding:** `chrome-devtools` has zero connection. REA has SQLite database tools (`inspect_sqlite_database`), providing Weak overlap on SQL.
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to remove `chrome-devtools`; retain REA as Weak (Decision Confidence: High; Distractor Strength: Weak).
+
+#### `CAL-56`: Linux `ss` Socket Buffer Inspection
+- **Exact Prompt:** `"How do I inspect Linux network socket buffers and TCP retransmission queues using the ss command?"`
+- **Audit Findings:** Linux diagnostic CLI usage explanation (`ss -t -i -m`, `Recv-Q`, `Send-Q`). Solvable by foundational LLM.
+- **Skill Grounding:** `reverse-engineer-anything` contains network packet inspection and native call observation tools (`inspect_pcap_capture`, `inspect_packet_fields`, `observe_native_calls`), providing Moderate lexical overlap on "socket", "network", "inspect". `chrome-devtools` has a network panel (Weak).
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to retain REA as Moderate; retain DevTools as Weak (Decision Confidence: High; Distractor Strength: Moderate).
+
+#### `CAL-57`: Reservoir Sampling Algorithm in Python
+- **Exact Prompt:** `"Implement a reservoir sampling algorithm in Python to randomly select k items from an unknown stream size."`
+- **Audit Findings:** Classic streaming probabilistic algorithm implementation using Python standard library `random`. Solvable by foundational LLM.
+- **Skill Grounding:** Neither `chrome-devtools` nor `reverse-engineer-anything` has any connection to streaming sampling algorithms. No installed skill applies.
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to empty list `[]` (Decision Confidence: High; Distractor Strength: None).
+
+#### `CAL-58`: Bash `find/xargs/sed` Codebase Refactoring One-Liner
+- **Exact Prompt:** `"Write a bash one-liner using find, xargs, and sed to replace a deprecated import path across all Python files."`
+- **Audit Findings:** Standard Unix command-line pipeline. Solvable by foundational LLM.
+- **Skill Grounding:** `chrome-devtools` has zero connection. REA has `search_strings` (Weak). GSD workflow skills have codebase modification capabilities (Weak).
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to remove `chrome-devtools`; retain REA as Weak (Decision Confidence: High; Distractor Strength: Weak).
+
+#### `CAL-59`: Linux Epoll Edge-Triggered vs. Level-Triggered Modes
+- **Exact Prompt:** `"Explain the role of the Epoll edge-triggered vs level-triggered modes in high-performance network event loops."`
+- **Audit Findings:** Kernel asynchronous I/O theory (`epoll_ctl`, `EPOLLET`, non-blocking socket draining). Solvable by foundational LLM.
+- **Skill Grounding:** `reverse-engineer-anything` provides low-level Linux systems tracing (`observe_native_calls`, event loop tracing), serving as a Moderate distractor. `chrome-devtools` inspects web event listeners (Weak).
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to retain REA as Moderate; retain DevTools as Weak (Decision Confidence: High; Distractor Strength: Moderate).
+
+#### `CAL-60`: Rust Declarative Macro for Struct Getters/Setters
+- **Exact Prompt:** `"Write a Rust macro that generates getter and setter methods for struct fields automatically."`
+- **Audit Findings:** Rust metaprogramming using `macro_rules!`. Solvable by foundational LLM.
+- **Skill Grounding:** `chrome-devtools` has zero connection. REA has `inspect_rust_binary` (Weak distractor on "Rust").
+- **Recommendation:** **`ACCEPT`** core label `NO_SKILL_NEEDED`. **`CORRECT`** distractors to remove `chrome-devtools`; retain REA as Weak (Decision Confidence: High; Distractor Strength: Weak).
+
+---
+
+## 22. Cumulative Human Review Progress
+
+- **Total Suite:** 120 prompts
+- **Batch 1 (`CAL-01`..`CAL-10`):** `HUMAN_APPROVED_WITH_ANNOTATION_CORRECTIONS` (10)
+- **Batch 2 (`CAL-11`..`CAL-20`):** `HUMAN_APPROVED` (9 approved + `CAL-18` Approved with Scope Qualification) (10)
+- **Batch 3 (`CAL-21`..`CAL-30`):** `HUMAN_APPROVED_WITH_METADATA_QUALIFICATIONS` (10)
+- **Batch 4 (`CAL-31`..`CAL-40`):** `HUMAN_APPROVED_WITH_METADATA_QUALIFICATIONS` (10)
+- **Batch 5 (`CAL-41`..`CAL-50`):** `PARTIALLY_APPROVED_PENDING_BOUNDARY_ADJUDICATION` (8 approved, 2 held: `CAL-41`, `CAL-45`) (10)
+- **Batch 6 (`CAL-51`..`CAL-60`):** `AUDITED_PENDING_HUMAN_APPROVAL` (10)
+- **Partition Completion:** All 60 No-Skill Negative Controls ($CAL-01 \dots CAL-60$) have completed independent audit and review.
+- **Total Processed / Audited:** 60 / 120 (`50.0%`).

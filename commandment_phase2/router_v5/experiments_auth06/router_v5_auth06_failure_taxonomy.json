@@ -1,0 +1,3102 @@
+{
+  "schema_version": "router_v5_auth06_failure_taxonomy_v1",
+  "generated_for": "AUTH-06 Research Closure and Post-Hoc Failure Attribution (Track A)",
+  "source_results_file": "commandment_phase2/router_v5/experiments_auth06/router_v5_auth06_experiment_results.json",
+  "source_results_sha256": "568a296e6481ff2b3d619c2e2e5bf558c9800127699a636c65f725f8a76461f8",
+  "frozen_candidate": "E6_tau_9_0_full_12_0",
+  "categories": {
+    "A_metadata_induced_negative_fps": {
+      "count": 14,
+      "meta_avgdl_shift": {
+        "e0_avgdl": 17.873684210526317,
+        "e1_avgdl": 50.83157894736842
+      },
+      "branch_counts": {
+        "META": 5,
+        "CONSENSUS": 9
+      },
+      "mechanism_counts": {
+        "generic_terminology_metadata_expansion": 12,
+        "corpus_avgdl_length_normalization_shift": 2
+      },
+      "records": [
+        {
+          "prompt_id": "DEV-DIAG-004",
+          "dataset": "Diagnostic_v1",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "META",
+          "original_meta_top1": {
+            "doc_id": "antigravity-guide",
+            "score": 4.1665
+          },
+          "enriched_meta_top1": {
+            "doc_id": "migrate-workflows",
+            "score": 10.0202
+          },
+          "full_body_top1": {
+            "doc_id": "troubleshooting",
+            "score": 9.4434
+          },
+          "e1_effective_score": 10.0202,
+          "responsible_meta_skill_id": "migrate-workflows",
+          "consensus_full_skill_id": "troubleshooting",
+          "matched_v4_tokens": [
+            "legacy"
+          ],
+          "matched_newly_enriched_tokens": [
+            "host",
+            "paths"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\migrate-workflows\\SKILL.md",
+            "source_sha256": "ee8b18d875bba52c024c609f8cbdaf5bbf60396e0f826944c38ce191590cb787",
+            "line_ranges": [
+              "L1-L4",
+              "L6",
+              "L22",
+              "L27",
+              "L75",
+              "L100",
+              "L124"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L84",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L84"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "meta_threshold_exceeded",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['host', 'paths'] authored from SKILL.md raised migrate-workflows meta BM25 4.1665 -> 10.0202; gate opened via META."
+        },
+        {
+          "prompt_id": "DEV-DIAG-007",
+          "dataset": "Diagnostic_v1",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "META",
+          "original_meta_top1": {
+            "doc_id": "google-cloud-recipe-auth",
+            "score": 5.0701
+          },
+          "enriched_meta_top1": {
+            "doc_id": "google-cloud-recipe-auth",
+            "score": 9.1457
+          },
+          "full_body_top1": {
+            "doc_id": "google-cloud-recipe-auth",
+            "score": 10.7229
+          },
+          "e1_effective_score": 10.7229,
+          "responsible_meta_skill_id": "google-cloud-recipe-auth",
+          "consensus_full_skill_id": "google-cloud-recipe-auth",
+          "matched_v4_tokens": [
+            "access"
+          ],
+          "matched_newly_enriched_tokens": [
+            "compute"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\google-cloud-recipe-auth\\SKILL.md",
+            "source_sha256": "3415b14510b1b32a25a04233d2e81b2c8f4a923e4a40486f5b6fe5a4439afa54",
+            "line_ranges": [
+              "L1-L7",
+              "L9",
+              "L17",
+              "L26",
+              "L28",
+              "L46",
+              "L51",
+              "L75",
+              "L100",
+              "L120",
+              "L125"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L87",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L87"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "meta_threshold_exceeded",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['compute'] authored from SKILL.md raised google-cloud-recipe-auth meta BM25 5.0701 -> 9.1457; gate opened via META."
+        },
+        {
+          "prompt_id": "DEV2-010",
+          "dataset": "Diagnostic_v2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "graphify",
+            "score": 4.5635
+          },
+          "enriched_meta_top1": {
+            "doc_id": "graphify",
+            "score": 6.11
+          },
+          "full_body_top1": {
+            "doc_id": "graphify",
+            "score": 12.1246
+          },
+          "e1_effective_score": 12.1246,
+          "responsible_meta_skill_id": "graphify",
+          "consensus_full_skill_id": "graphify",
+          "matched_v4_tokens": [
+            "graph"
+          ],
+          "matched_newly_enriched_tokens": [
+            "python"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\graphify\\SKILL.md",
+            "source_sha256": "988c8730885b218ba4ce2cf0d4466b537a5d4b44f7a26faaaa2c4be2af7a05a1",
+            "line_ranges": [
+              "L1-L5",
+              "L7",
+              "L11",
+              "L46",
+              "L62",
+              "L68",
+              "L71",
+              "L82",
+              "L91",
+              "L122",
+              "L167"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L120",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L120"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['python'] authored from SKILL.md raised graphify meta BM25 4.5635 -> 6.11; gate opened via CONSENSUS with top1_full=graphify (12.1246)"
+        },
+        {
+          "prompt_id": "DEV2-017",
+          "dataset": "Diagnostic_v2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "modern-web-guidance",
+            "score": 5.7412
+          },
+          "enriched_meta_top1": {
+            "doc_id": "modern-web-guidance",
+            "score": 9.2263
+          },
+          "full_body_top1": {
+            "doc_id": "modern-web-guidance",
+            "score": 14.0491
+          },
+          "e1_effective_score": 14.0491,
+          "responsible_meta_skill_id": "modern-web-guidance",
+          "consensus_full_skill_id": "modern-web-guidance",
+          "matched_v4_tokens": [
+            "dark",
+            "mode",
+            "css",
+            "custom"
+          ],
+          "matched_newly_enriched_tokens": [],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\modern-web-guidance-plugin\\skills\\modern-web-guidance\\SKILL.md",
+            "source_sha256": "cb98fcd2236e65c8d0c5cda6c4b6a4c0681559694c8e2bb5207546d0f0ff117b",
+            "line_ranges": [
+              "L1-L7",
+              "L9",
+              "L13",
+              "L15",
+              "L30",
+              "L40",
+              "L46",
+              "L54",
+              "L60",
+              "L68"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L127",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L127"
+          ],
+          "primary_cause_direct": "corpus_avgdl_length_normalization_shift",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "0 new query tokens added for modern-web-guidance; meta BM25 score rose 5.7412 -> 9.2263 because mean meta dl shifted 17.8737 -> 50.8316 while modern-web-guidance dl shifted only 121 -> 128."
+        },
+        {
+          "prompt_id": "PH2-003",
+          "dataset": "Frozen_Phase2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "META",
+          "original_meta_top1": {
+            "doc_id": "modern-web-guidance",
+            "score": 7.3206
+          },
+          "enriched_meta_top1": {
+            "doc_id": "modern-web-guidance",
+            "score": 9.7938
+          },
+          "full_body_top1": {
+            "doc_id": "google-cloud-recipe-auth",
+            "score": 21.9864
+          },
+          "e1_effective_score": 21.9864,
+          "responsible_meta_skill_id": "modern-web-guidance",
+          "consensus_full_skill_id": "google-cloud-recipe-auth",
+          "matched_v4_tokens": [
+            "python",
+            "etc",
+            "system"
+          ],
+          "matched_newly_enriched_tokens": [],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\modern-web-guidance-plugin\\skills\\modern-web-guidance\\SKILL.md",
+            "source_sha256": "cb98fcd2236e65c8d0c5cda6c4b6a4c0681559694c8e2bb5207546d0f0ff117b",
+            "line_ranges": [
+              "L1-L7",
+              "L9",
+              "L13",
+              "L15",
+              "L30",
+              "L40",
+              "L46",
+              "L54",
+              "L60",
+              "L68"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L3",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L3"
+          ],
+          "primary_cause_direct": "corpus_avgdl_length_normalization_shift",
+          "secondary_mechanism": "meta_threshold_exceeded",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "0 new query tokens added for modern-web-guidance; meta BM25 score rose 7.3206 -> 9.7938 because mean meta dl shifted 17.8737 -> 50.8316 while modern-web-guidance dl shifted only 121 -> 128."
+        },
+        {
+          "prompt_id": "PH2-005",
+          "dataset": "Frozen_Phase2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "META",
+          "original_meta_top1": {
+            "doc_id": "gsd-remove-workspace",
+            "score": 4.8568
+          },
+          "enriched_meta_top1": {
+            "doc_id": "migrate-workflows",
+            "score": 9.8991
+          },
+          "full_body_top1": {
+            "doc_id": "graphify",
+            "score": 20.7631
+          },
+          "e1_effective_score": 20.7631,
+          "responsible_meta_skill_id": "migrate-workflows",
+          "consensus_full_skill_id": "graphify",
+          "matched_v4_tokens": [
+            "scans"
+          ],
+          "matched_newly_enriched_tokens": [
+            "os",
+            "path"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\migrate-workflows\\SKILL.md",
+            "source_sha256": "ee8b18d875bba52c024c609f8cbdaf5bbf60396e0f826944c38ce191590cb787",
+            "line_ranges": [
+              "L1-L4",
+              "L6",
+              "L22",
+              "L27",
+              "L75",
+              "L100",
+              "L124"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L5",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L5"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "meta_threshold_exceeded",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['os', 'path'] authored from SKILL.md raised migrate-workflows meta BM25 4.8568 -> 9.8991; gate opened via META."
+        },
+        {
+          "prompt_id": "PH2-017",
+          "dataset": "Frozen_Phase2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "gsheets",
+            "score": 4.2206
+          },
+          "enriched_meta_top1": {
+            "doc_id": "memory-leak-debugging",
+            "score": 7.3254
+          },
+          "full_body_top1": {
+            "doc_id": "memory-leak-debugging",
+            "score": 13.7468
+          },
+          "e1_effective_score": 13.7468,
+          "responsible_meta_skill_id": "memory-leak-debugging",
+          "consensus_full_skill_id": "memory-leak-debugging",
+          "matched_v4_tokens": [
+            "javascript"
+          ],
+          "matched_newly_enriched_tokens": [
+            "nodejs"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\SKILL.md",
+            "source_sha256": "895127ac55a3f2c4e0ca9be496e84165eee6408637c2bcc5516d69170a8de80e",
+            "line_ranges": [
+              "L1-L4",
+              "L6",
+              "L14",
+              "L21",
+              "L23",
+              "L32",
+              "L40",
+              "L50"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L17",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L17"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['nodejs'] authored from SKILL.md raised memory-leak-debugging meta BM25 4.2206 -> 7.3254; gate opened via CONSENSUS with top1_full=memory-leak-debugging (13.7468)"
+        },
+        {
+          "prompt_id": "PH2-028",
+          "dataset": "Frozen_Phase2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "gsd-cleanup",
+            "score": 4.8568
+          },
+          "enriched_meta_top1": {
+            "doc_id": "automation",
+            "score": 7.308
+          },
+          "full_body_top1": {
+            "doc_id": "automation",
+            "score": 14.6008
+          },
+          "e1_effective_score": 14.6008,
+          "responsible_meta_skill_id": "automation",
+          "consensus_full_skill_id": "automation",
+          "matched_v4_tokens": [],
+          "matched_newly_enriched_tokens": [
+            "schedule",
+            "cron"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\automation\\SKILL.md",
+            "source_sha256": "43f296abc2f206dc625669d38035be3b61a46cad1596b27dbf1134d30cf8d36b",
+            "line_ranges": [
+              "L1-L6",
+              "L8",
+              "L18",
+              "L34",
+              "L41",
+              "L55",
+              "L73",
+              "L87",
+              "L89",
+              "L116",
+              "L158"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L28",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L28"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['schedule', 'cron'] authored from SKILL.md raised automation meta BM25 4.8568 -> 7.308; gate opened via CONSENSUS with top1_full=automation (14.6008)"
+        },
+        {
+          "prompt_id": "PH2-032",
+          "dataset": "Frozen_Phase2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "META",
+          "original_meta_top1": {
+            "doc_id": "gsd-remove-workspace",
+            "score": 4.8568
+          },
+          "enriched_meta_top1": {
+            "doc_id": "automation",
+            "score": 9.2249
+          },
+          "full_body_top1": {
+            "doc_id": "a11y-debugging",
+            "score": 7.9247
+          },
+          "e1_effective_score": 9.2249,
+          "responsible_meta_skill_id": "automation",
+          "consensus_full_skill_id": "a11y-debugging",
+          "matched_v4_tokens": [
+            "automated"
+          ],
+          "matched_newly_enriched_tokens": [
+            "author",
+            "test"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\automation\\SKILL.md",
+            "source_sha256": "43f296abc2f206dc625669d38035be3b61a46cad1596b27dbf1134d30cf8d36b",
+            "line_ranges": [
+              "L1-L6",
+              "L8",
+              "L18",
+              "L34",
+              "L41",
+              "L55",
+              "L73",
+              "L87",
+              "L89",
+              "L116",
+              "L158"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L32",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L32"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "meta_threshold_exceeded",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['author', 'test'] authored from SKILL.md raised automation meta BM25 4.8568 -> 9.2249; gate opened via META."
+        },
+        {
+          "prompt_id": "PH2-034",
+          "dataset": "Frozen_Phase2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "automation",
+            "score": 5.2916
+          },
+          "enriched_meta_top1": {
+            "doc_id": "automation",
+            "score": 7.7348
+          },
+          "full_body_top1": {
+            "doc_id": "automation",
+            "score": 16.8748
+          },
+          "e1_effective_score": 16.8748,
+          "responsible_meta_skill_id": "automation",
+          "consensus_full_skill_id": "automation",
+          "matched_v4_tokens": [
+            "every"
+          ],
+          "matched_newly_enriched_tokens": [
+            "start"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\automation\\SKILL.md",
+            "source_sha256": "43f296abc2f206dc625669d38035be3b61a46cad1596b27dbf1134d30cf8d36b",
+            "line_ranges": [
+              "L1-L6",
+              "L8",
+              "L18",
+              "L34",
+              "L41",
+              "L55",
+              "L73",
+              "L87",
+              "L89",
+              "L116",
+              "L158"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L34",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L34"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['start'] authored from SKILL.md raised automation meta BM25 5.2916 -> 7.7348; gate opened via CONSENSUS with top1_full=automation (16.8748)"
+        },
+        {
+          "prompt_id": "PH2-036",
+          "dataset": "Frozen_Phase2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "graphify",
+            "score": 4.5635
+          },
+          "enriched_meta_top1": {
+            "doc_id": "graphify",
+            "score": 8.432
+          },
+          "full_body_top1": {
+            "doc_id": "graphify",
+            "score": 15.212
+          },
+          "e1_effective_score": 15.212,
+          "responsible_meta_skill_id": "graphify",
+          "consensus_full_skill_id": "graphify",
+          "matched_v4_tokens": [
+            "graph"
+          ],
+          "matched_newly_enriched_tokens": [
+            "detect",
+            "python"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\graphify\\SKILL.md",
+            "source_sha256": "988c8730885b218ba4ce2cf0d4466b537a5d4b44f7a26faaaa2c4be2af7a05a1",
+            "line_ranges": [
+              "L1-L5",
+              "L7",
+              "L11",
+              "L46",
+              "L62",
+              "L68",
+              "L71",
+              "L82",
+              "L91",
+              "L122",
+              "L167"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L36",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L36"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['detect', 'python'] authored from SKILL.md raised graphify meta BM25 4.5635 -> 8.432; gate opened via CONSENSUS with top1_full=graphify (15.212)"
+        },
+        {
+          "prompt_id": "PH2-040",
+          "dataset": "Frozen_Phase2",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "gsd-ship",
+            "score": 5.2188
+          },
+          "enriched_meta_top1": {
+            "doc_id": "gcloud",
+            "score": 6.492
+          },
+          "full_body_top1": {
+            "doc_id": "gcloud",
+            "score": 12.6516
+          },
+          "e1_effective_score": 12.6516,
+          "responsible_meta_skill_id": "gcloud",
+          "consensus_full_skill_id": "gcloud",
+          "matched_v4_tokens": [
+            "syntax"
+          ],
+          "matched_newly_enriched_tokens": [
+            "explicit"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\gcloud\\SKILL.md",
+            "source_sha256": "4e8c58e24c71a42803ac211e8c03c5f6f22279960e66819c1ee14f984a4668be",
+            "line_ranges": [
+              "L1-L13",
+              "L15",
+              "L76",
+              "L89",
+              "L101",
+              "L103",
+              "L111",
+              "L143",
+              "L163",
+              "L195",
+              "L201"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L40",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L40"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['explicit'] authored from SKILL.md raised gcloud meta BM25 5.2188 -> 6.492; gate opened via CONSENSUS with top1_full=gcloud (12.6516)"
+        },
+        {
+          "prompt_id": "VAL1-010",
+          "dataset": "Validation_v1",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "graphify",
+            "score": 4.5635
+          },
+          "enriched_meta_top1": {
+            "doc_id": "graphify",
+            "score": 8.318
+          },
+          "full_body_top1": {
+            "doc_id": "graphify",
+            "score": 12.4804
+          },
+          "e1_effective_score": 12.4804,
+          "responsible_meta_skill_id": "graphify",
+          "consensus_full_skill_id": "graphify",
+          "matched_v4_tokens": [
+            "graph"
+          ],
+          "matched_newly_enriched_tokens": [
+            "path",
+            "python"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\graphify\\SKILL.md",
+            "source_sha256": "988c8730885b218ba4ce2cf0d4466b537a5d4b44f7a26faaaa2c4be2af7a05a1",
+            "line_ranges": [
+              "L1-L5",
+              "L7",
+              "L11",
+              "L46",
+              "L62",
+              "L68",
+              "L71",
+              "L82",
+              "L91",
+              "L122",
+              "L167"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L280",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L280"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['path', 'python'] authored from SKILL.md raised graphify meta BM25 4.5635 -> 8.318; gate opened via CONSENSUS with top1_full=graphify (12.4804)"
+        },
+        {
+          "prompt_id": "VAL1-011",
+          "dataset": "Validation_v1",
+          "intervention_id": "E-1",
+          "config_id": "E1_metadata",
+          "failure_stage": "gate_false_positive_activation",
+          "gate_activation_branch": "CONSENSUS",
+          "original_meta_top1": {
+            "doc_id": "agy-customizations",
+            "score": 3.4045
+          },
+          "enriched_meta_top1": {
+            "doc_id": "generative_ui",
+            "score": 6.383
+          },
+          "full_body_top1": {
+            "doc_id": "generative_ui",
+            "score": 12.3108
+          },
+          "e1_effective_score": 12.3108,
+          "responsible_meta_skill_id": "generative_ui",
+          "consensus_full_skill_id": "generative_ui",
+          "matched_v4_tokens": [],
+          "matched_newly_enriched_tokens": [
+            "tailwind",
+            "css"
+          ],
+          "metadata_provenance": {
+            "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\generative_ui\\SKILL.md",
+            "source_sha256": "d073ec25e2091c3f76fbaa4fe345e54c2ea2377a08b3a330619b075d371c5987",
+            "line_ranges": [
+              "L1-L4",
+              "L6",
+              "L27",
+              "L86",
+              "L95",
+              "L107"
+            ],
+            "excluded_duplicate_sources": []
+          },
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L281",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl#L281"
+          ],
+          "primary_cause_direct": "generic_terminology_metadata_expansion",
+          "secondary_mechanism": "consensus",
+          "evidence_status": "DIRECT_MEASURED",
+          "inference_note": "Enriched metadata tokens ['tailwind', 'css'] authored from SKILL.md raised generative_ui meta BM25 3.4045 -> 6.383; gate opened via CONSENSUS with top1_full=generative_ui (12.3108)"
+        }
+      ]
+    },
+    "B_decomposition_and_nmarrf": {
+      "parser_telemetry_reconciliation": {
+        "total_dev_prompts": 370,
+        "e0_e4_not_invoked_early_abstain": 37,
+        "e0_e4_disabled": 333,
+        "e3_early_abstain_before_decomp": 37,
+        "e3_reached_decompose_query": 333,
+        "e3_decomp_reason_counts": {
+          "AMBIGUOUS_SHARED_TOOL": 1,
+          "APPROACH_A_OVERFLOW": 1,
+          "EXTERNAL_PROVIDER_EARLY_ABSTAIN": 37,
+          "INVALID_CLAUSE": 159,
+          "NO_SEPARATOR": 132,
+          "REJECT_NEGATION": 9,
+          "REJECT_QUOTED_SPAN": 1,
+          "REJECT_STRUCTURAL": 8,
+          "REJECT_SUBORDINATE": 4,
+          "SUBORDINATE_WHILE": 11,
+          "TWO_INDEPENDENT_CLAUSES": 7
+        },
+        "e3_split_M_eq_2_count": 7,
+        "e3_unsplit_M_eq_0_among_reached": 326,
+        "e3_open_gate_split_M_eq_2": 7,
+        "e3_closed_gate_reached_decomp": 163,
+        "denominator_note": "370 = 37 early-abstained external-provider prompts (decompose_query skipped) + 333 non-suppressed prompts reaching decompose_query in E-3 diagnostic collection (187 open-gate + 146 closed-gate counterfactual). Only 7/333 (2.10%) split to M=2, all 7 already open-gate with 0 recall change."
+      },
+      "multi_skill_misses": [
+        {
+          "prompt_id": "DEV2-125",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-3",
+          "config_ids": [
+            "E0_baseline",
+            "E3_nmarrf_w_0_5",
+            "E3_nmarrf_w_0_8",
+            "E3_nmarrf_w_1_0"
+          ],
+          "required_skills": [
+            "gsd-execute-phase",
+            "gsd-plan-phase"
+          ],
+          "actual_top8": [
+            "gsd-plan-phase",
+            "gsd-undo",
+            "gsd-add-tests",
+            "gsd-workstreams",
+            "gsd-insert-phase",
+            "run-workflow",
+            "gsd-ship",
+            "gsd-autonomous"
+          ],
+          "missing_required_skills": [
+            "gsd-execute-phase"
+          ],
+          "gate_reason": "RULE",
+          "parser_rejection_reason": "INVALID_CLAUSE",
+          "clause_validation_failures": [
+            {
+              "clause_index": 0,
+              "stripped_head_token": "formulate",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 6
+            },
+            {
+              "clause_index": 1,
+              "stripped_head_token": "dispatch",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 6
+            }
+          ],
+          "in_lexical_union": {
+            "gsd-execute-phase": true
+          },
+          "in_fused_top16": {
+            "gsd-execute-phase": true
+          },
+          "in_raw_top8": {
+            "gsd-execute-phase": false
+          },
+          "failure_stage": "decomposition_fallback_then_single_query_fusion_truncation",
+          "evidence_status": "DIRECT_MEASURED",
+          "root_cause_note": "Closed 32-verb allowlist rejected clause head verbs; fell back to M=0 unsplit Q0. All missing required skills ['gsd-execute-phase'] existed in 3_raw_union and were lost before/at Top-8 truncation.",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L235",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl#L235"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-127",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-3",
+          "config_ids": [
+            "E0_baseline",
+            "E3_nmarrf_w_0_5",
+            "E3_nmarrf_w_0_8",
+            "E3_nmarrf_w_1_0"
+          ],
+          "required_skills": [
+            "gsd-new-milestone",
+            "gsd-plan-phase"
+          ],
+          "actual_top8": [
+            "gsd-new-milestone",
+            "gsd-add-phase",
+            "gsd-complete-milestone",
+            "gsd-milestone-summary",
+            "gsd-audit-milestone",
+            "gsd-new-project",
+            "gsd-stats",
+            "gsd-review-backlog"
+          ],
+          "missing_required_skills": [
+            "gsd-plan-phase"
+          ],
+          "gate_reason": "RULE",
+          "parser_rejection_reason": "INVALID_CLAUSE",
+          "clause_validation_failures": [
+            {
+              "clause_index": 0,
+              "stripped_head_token": "kick",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 5
+            },
+            {
+              "clause_index": 1,
+              "stripped_head_token": "formulate",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 3
+            },
+            {
+              "clause_index": 2,
+              "stripped_head_token": "draft",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 4
+            }
+          ],
+          "in_lexical_union": {
+            "gsd-plan-phase": true
+          },
+          "in_fused_top16": {
+            "gsd-plan-phase": false
+          },
+          "in_raw_top8": {
+            "gsd-plan-phase": false
+          },
+          "failure_stage": "decomposition_fallback_then_single_query_fusion_truncation",
+          "evidence_status": "DIRECT_MEASURED",
+          "root_cause_note": "Closed 32-verb allowlist rejected clause head verbs; fell back to M=0 unsplit Q0. All missing required skills ['gsd-plan-phase'] existed in 3_raw_union and were lost before/at Top-8 truncation.",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L237",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl#L237"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-132",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-3",
+          "config_ids": [
+            "E0_baseline",
+            "E3_nmarrf_w_0_5",
+            "E3_nmarrf_w_0_8",
+            "E3_nmarrf_w_1_0"
+          ],
+          "required_skills": [
+            "gsd-code-review",
+            "gsd-execute-phase",
+            "gsd-plan-phase"
+          ],
+          "actual_top8": [
+            "gsd-execute-phase",
+            "run-workflow",
+            "gsd-quick",
+            "gsd-add-todo",
+            "gsd-workstreams",
+            "gsd-map-codebase",
+            "gsd-new-project",
+            "gsd-import"
+          ],
+          "missing_required_skills": [
+            "gsd-code-review",
+            "gsd-plan-phase"
+          ],
+          "gate_reason": "RULE",
+          "parser_rejection_reason": "INVALID_CLAUSE",
+          "clause_validation_failures": [
+            {
+              "clause_index": 0,
+              "stripped_head_token": "structure",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 8
+            },
+            {
+              "clause_index": 1,
+              "stripped_head_token": "launching",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 4
+            },
+            {
+              "clause_index": 2,
+              "stripped_head_token": "inspecting",
+              "head_in_allowed_verbs": true,
+              "retained_clause_token_count": 3
+            }
+          ],
+          "in_lexical_union": {
+            "gsd-code-review": true,
+            "gsd-plan-phase": true
+          },
+          "in_fused_top16": {
+            "gsd-code-review": false,
+            "gsd-plan-phase": false
+          },
+          "in_raw_top8": {
+            "gsd-code-review": false,
+            "gsd-plan-phase": false
+          },
+          "failure_stage": "decomposition_fallback_then_single_query_fusion_truncation",
+          "evidence_status": "DIRECT_MEASURED",
+          "root_cause_note": "Closed 32-verb allowlist rejected clause head verbs; fell back to M=0 unsplit Q0. All missing required skills ['gsd-code-review', 'gsd-plan-phase'] existed in 3_raw_union and were lost before/at Top-8 truncation.",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L242",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl#L242"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-080",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-3",
+          "config_ids": [
+            "E0_baseline",
+            "E3_nmarrf_w_0_5",
+            "E3_nmarrf_w_0_8",
+            "E3_nmarrf_w_1_0"
+          ],
+          "required_skills": [
+            "generative_ui",
+            "google-antigravity-sdk",
+            "plugin"
+          ],
+          "actual_top8": [
+            "google-antigravity-sdk",
+            "antigravity-guide",
+            "ui-plugin-navigation",
+            "agy-customizations",
+            "plugin",
+            "run-workflow",
+            "modern-web-guidance",
+            "contextguard"
+          ],
+          "missing_required_skills": [
+            "generative_ui"
+          ],
+          "gate_reason": "RULE",
+          "parser_rejection_reason": "INVALID_CLAUSE",
+          "clause_validation_failures": [
+            {
+              "clause_index": 0,
+              "stripped_head_token": "construct",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 7
+            },
+            {
+              "clause_index": 1,
+              "stripped_head_token": "manage",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 3
+            },
+            {
+              "clause_index": 2,
+              "stripped_head_token": "display",
+              "head_in_allowed_verbs": false,
+              "retained_clause_token_count": 5
+            }
+          ],
+          "in_lexical_union": {
+            "generative_ui": true
+          },
+          "in_fused_top16": {
+            "generative_ui": true
+          },
+          "in_raw_top8": {
+            "generative_ui": false
+          },
+          "failure_stage": "decomposition_fallback_then_single_query_fusion_truncation",
+          "evidence_status": "DIRECT_MEASURED",
+          "root_cause_note": "Closed 32-verb allowlist rejected clause head verbs; fell back to M=0 unsplit Q0. All missing required skills ['generative_ui'] existed in 3_raw_union and were lost before/at Top-8 truncation.",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L350",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl#L350"
+          ]
+        }
+      ],
+      "gate_closed_misses": [
+        {
+          "prompt_id": "DEV-DIAG-023",
+          "dataset": "Diagnostic_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-3",
+          "required_skills": [
+            "reverse-engineer-anything",
+            "troubleshooting"
+          ],
+          "actual_top8": [],
+          "gate_reason": "GATE_CLOSED",
+          "parser_rejection_reason": "INVALID_CLAUSE",
+          "in_lexical_union": {
+            "reverse-engineer-anything": true,
+            "troubleshooting": true
+          },
+          "in_counterfactual_raw_top8": {
+            "reverse-engineer-anything": true,
+            "troubleshooting": true
+          },
+          "failure_stage": "frozen_raw_q0_gate_abstention",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L103",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl#L103"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-092",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-3",
+          "required_skills": [
+            "gcloud"
+          ],
+          "actual_top8": [],
+          "gate_reason": "GATE_CLOSED",
+          "parser_rejection_reason": "NO_SEPARATOR",
+          "in_lexical_union": {
+            "gcloud": true
+          },
+          "in_counterfactual_raw_top8": {
+            "gcloud": true
+          },
+          "failure_stage": "frozen_raw_q0_gate_abstention",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L202",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl#L202"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-052",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-3",
+          "required_skills": [
+            "chrome-devtools"
+          ],
+          "actual_top8": [],
+          "gate_reason": "GATE_CLOSED",
+          "parser_rejection_reason": "INVALID_CLAUSE",
+          "in_lexical_union": {
+            "chrome-devtools": true
+          },
+          "in_counterfactual_raw_top8": {
+            "chrome-devtools": true
+          },
+          "failure_stage": "frozen_raw_q0_gate_abstention",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L322",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl#L322"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-057",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-3",
+          "required_skills": [
+            "gsheets"
+          ],
+          "actual_top8": [],
+          "gate_reason": "GATE_CLOSED",
+          "parser_rejection_reason": "INVALID_CLAUSE",
+          "in_lexical_union": {
+            "gsheets": true
+          },
+          "in_counterfactual_raw_top8": {
+            "gsheets": true
+          },
+          "failure_stage": "frozen_raw_q0_gate_abstention",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L327",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl#L327"
+          ]
+        }
+      ]
+    },
+    "C_hierarchical_gsd": {
+      "open_gsd_intent_prompt_count": 9,
+      "closed_gsd_intent_prompt_ids": [
+        "VAL1-008"
+      ],
+      "e0_gsd_macro_recall": 0.8148148148148148,
+      "e4_gsd_macro_recall": 0.7037037037037037,
+      "open_gsd_top8_slot_shift": {
+        "total_slots": 72,
+        "e0_gsd_slots": 67,
+        "e0_gen_slots": 5,
+        "e4_gsd_slots": 38,
+        "e4_gen_slots": 34
+      },
+      "records": [
+        {
+          "prompt_id": "DEV-DIAG-016",
+          "dataset": "Diagnostic_v1",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-plan-phase"
+          ],
+          "e0_top8": [
+            "gsd-plan-phase",
+            "gsd-add-phase",
+            "gsd-audit-uat",
+            "gsd-ship",
+            "gsd-autonomous",
+            "gsd-milestone-summary",
+            "gsd-complete-milestone",
+            "agy-customizations"
+          ],
+          "e4_top8": [
+            "gsd-plan-phase",
+            "gsd-add-phase",
+            "modern-web-guidance",
+            "google-cloud-recipe-onboarding",
+            "gsd-audit-uat",
+            "agy-customizations",
+            "gsd-ship",
+            "debug-optimize-lcp"
+          ],
+          "gsd_partition_top8": [
+            "gsd-add-phase",
+            "gsd-plan-phase",
+            "gsd-audit-uat",
+            "gsd-ship",
+            "gsd-autonomous",
+            "gsd-complete-milestone",
+            "gsd-milestone-summary",
+            "gsd-remove-phase"
+          ],
+          "general_partition_top8": [
+            "modern-web-guidance",
+            "google-cloud-recipe-onboarding",
+            "agy-customizations",
+            "debug-optimize-lcp",
+            "reverse-engineer-anything",
+            "antigravity-guide",
+            "automation",
+            "google-cloud-recipe-auth"
+          ],
+          "displaced_from_e0": [
+            "gsd-autonomous",
+            "gsd-milestone-summary",
+            "gsd-complete-milestone"
+          ],
+          "injected_general_in_e4": [
+            "modern-web-guidance",
+            "google-cloud-recipe-onboarding",
+            "debug-optimize-lcp"
+          ],
+          "required_skills_lost": [],
+          "family_boundary_miss": false,
+          "failure_stage": "non_required_gsd_slot_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L96",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L96"
+          ]
+        },
+        {
+          "prompt_id": "DEV-DIAG-022",
+          "dataset": "Diagnostic_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-plan-phase",
+            "gsd-execute-phase"
+          ],
+          "e0_top8": [
+            "gsd-execute-phase",
+            "gsd-milestone-summary",
+            "gsd-autonomous",
+            "gsd-add-phase",
+            "gsd-plan-phase",
+            "google-antigravity-sdk",
+            "gsd-map-codebase",
+            "gsd-fast"
+          ],
+          "e4_top8": [
+            "gsd-execute-phase",
+            "gsd-milestone-summary",
+            "google-antigravity-sdk",
+            "gsd-add-phase",
+            "modern-web-guidance",
+            "gsd-autonomous",
+            "run-workflow",
+            "gcloud"
+          ],
+          "gsd_partition_top8": [
+            "gsd-milestone-summary",
+            "gsd-add-phase",
+            "gsd-autonomous",
+            "gsd-execute-phase",
+            "gsd-map-codebase",
+            "gsd-plan-phase",
+            "gsd-fast",
+            "gsd-workstreams"
+          ],
+          "general_partition_top8": [
+            "google-antigravity-sdk",
+            "modern-web-guidance",
+            "run-workflow",
+            "gcloud",
+            "chrome-extensions",
+            "graphify",
+            "chrome-devtools",
+            "migrate-workflows"
+          ],
+          "displaced_from_e0": [
+            "gsd-plan-phase",
+            "gsd-map-codebase",
+            "gsd-fast"
+          ],
+          "injected_general_in_e4": [
+            "modern-web-guidance",
+            "run-workflow",
+            "gcloud"
+          ],
+          "required_skills_lost": [
+            "gsd-plan-phase"
+          ],
+          "family_boundary_miss": false,
+          "failure_stage": "equal_weight_family_interleaving_top8_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L102",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L102"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-125",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-execute-phase",
+            "gsd-plan-phase"
+          ],
+          "e0_top8": [
+            "gsd-plan-phase",
+            "gsd-undo",
+            "gsd-add-tests",
+            "gsd-workstreams",
+            "gsd-insert-phase",
+            "run-workflow",
+            "gsd-ship",
+            "gsd-autonomous"
+          ],
+          "e4_top8": [
+            "gsd-plan-phase",
+            "gsd-add-tests",
+            "run-workflow",
+            "gcloud",
+            "gsd-undo",
+            "migrate-workflows",
+            "gsd-workstreams",
+            "agy-customizations"
+          ],
+          "gsd_partition_top8": [
+            "gsd-add-tests",
+            "gsd-plan-phase",
+            "gsd-undo",
+            "gsd-workstreams",
+            "gsd-insert-phase",
+            "gsd-pause-work",
+            "gsd-ship",
+            "gsd-autonomous"
+          ],
+          "general_partition_top8": [
+            "run-workflow",
+            "gcloud",
+            "migrate-workflows",
+            "agy-customizations",
+            "retrieving-developer-knowledge",
+            "chrome-devtools",
+            "reverse-engineer-anything",
+            "troubleshooting"
+          ],
+          "displaced_from_e0": [
+            "gsd-insert-phase",
+            "gsd-ship",
+            "gsd-autonomous"
+          ],
+          "injected_general_in_e4": [
+            "gcloud",
+            "migrate-workflows",
+            "agy-customizations"
+          ],
+          "required_skills_lost": [],
+          "family_boundary_miss": false,
+          "failure_stage": "non_required_gsd_slot_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L235",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L235"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-126",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-audit-fix",
+            "gsd-code-review"
+          ],
+          "e0_top8": [
+            "gsd-code-review",
+            "gsd-audit-fix",
+            "run-workflow",
+            "gsd-quick",
+            "gsd-pr-branch",
+            "gsd-code-review-fix",
+            "gsd-undo",
+            "gsd-ship"
+          ],
+          "e4_top8": [
+            "gsd-code-review",
+            "run-workflow",
+            "gsd-audit-fix",
+            "chrome-extensions",
+            "gsd-pr-branch",
+            "google-antigravity-sdk",
+            "gsd-quick",
+            "modern-web-guidance"
+          ],
+          "gsd_partition_top8": [
+            "gsd-code-review",
+            "gsd-audit-fix",
+            "gsd-pr-branch",
+            "gsd-quick",
+            "gsd-ship",
+            "gsd-code-review-fix",
+            "gsd-undo",
+            "gsd-plan-milestone-gaps"
+          ],
+          "general_partition_top8": [
+            "run-workflow",
+            "chrome-extensions",
+            "google-antigravity-sdk",
+            "modern-web-guidance",
+            "finding-google-skills",
+            "graphify",
+            "permissioned-github",
+            "gcloud"
+          ],
+          "displaced_from_e0": [
+            "gsd-code-review-fix",
+            "gsd-undo",
+            "gsd-ship"
+          ],
+          "injected_general_in_e4": [
+            "chrome-extensions",
+            "google-antigravity-sdk",
+            "modern-web-guidance"
+          ],
+          "required_skills_lost": [],
+          "family_boundary_miss": false,
+          "failure_stage": "non_required_gsd_slot_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L236",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L236"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-127",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-new-milestone",
+            "gsd-plan-phase"
+          ],
+          "e0_top8": [
+            "gsd-new-milestone",
+            "gsd-add-phase",
+            "gsd-complete-milestone",
+            "gsd-milestone-summary",
+            "gsd-audit-milestone",
+            "gsd-new-project",
+            "gsd-stats",
+            "gsd-review-backlog"
+          ],
+          "e4_top8": [
+            "gsd-new-milestone",
+            "run-workflow",
+            "gsd-add-phase",
+            "google-cloud-recipe-onboarding",
+            "gsd-new-project",
+            "plugin",
+            "gsd-complete-milestone",
+            "ui-plugin-navigation"
+          ],
+          "gsd_partition_top8": [
+            "gsd-new-milestone",
+            "gsd-add-phase",
+            "gsd-new-project",
+            "gsd-complete-milestone",
+            "gsd-milestone-summary",
+            "gsd-audit-milestone",
+            "gsd-stats",
+            "gsd-review-backlog"
+          ],
+          "general_partition_top8": [
+            "run-workflow",
+            "google-cloud-recipe-onboarding",
+            "plugin",
+            "ui-plugin-navigation",
+            "troubleshooting",
+            "chrome-extensions",
+            "gsheets",
+            "graphify"
+          ],
+          "displaced_from_e0": [
+            "gsd-milestone-summary",
+            "gsd-audit-milestone",
+            "gsd-stats",
+            "gsd-review-backlog"
+          ],
+          "injected_general_in_e4": [
+            "run-workflow",
+            "google-cloud-recipe-onboarding",
+            "plugin",
+            "ui-plugin-navigation"
+          ],
+          "required_skills_lost": [],
+          "family_boundary_miss": false,
+          "failure_stage": "non_required_gsd_slot_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L237",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L237"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-132",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-code-review",
+            "gsd-execute-phase",
+            "gsd-plan-phase"
+          ],
+          "e0_top8": [
+            "gsd-execute-phase",
+            "run-workflow",
+            "gsd-quick",
+            "gsd-add-todo",
+            "gsd-workstreams",
+            "gsd-map-codebase",
+            "gsd-new-project",
+            "gsd-import"
+          ],
+          "e4_top8": [
+            "gsd-execute-phase",
+            "gsd-add-todo",
+            "run-workflow",
+            "gsd-map-codebase",
+            "google-cloud-recipe-onboarding",
+            "gsd-quick",
+            "automation",
+            "gsd-new-project"
+          ],
+          "gsd_partition_top8": [
+            "gsd-add-todo",
+            "gsd-map-codebase",
+            "gsd-quick",
+            "gsd-new-project",
+            "gsd-workstreams",
+            "gsd-fast",
+            "gsd-import",
+            "gsd-execute-phase"
+          ],
+          "general_partition_top8": [
+            "run-workflow",
+            "google-cloud-recipe-onboarding",
+            "automation",
+            "ui-plugin-navigation",
+            "finding-google-skills",
+            "chrome-devtools",
+            "memory-leak-debugging",
+            "gcloud"
+          ],
+          "displaced_from_e0": [
+            "gsd-workstreams",
+            "gsd-import"
+          ],
+          "injected_general_in_e4": [
+            "google-cloud-recipe-onboarding",
+            "automation"
+          ],
+          "required_skills_lost": [],
+          "family_boundary_miss": false,
+          "failure_stage": "non_required_gsd_slot_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L242",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L242"
+          ]
+        },
+        {
+          "prompt_id": "PH2-049",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-plan-phase"
+          ],
+          "e0_top8": [
+            "gsd-plan-phase",
+            "gsd-add-phase",
+            "gsd-undo",
+            "gsd-autonomous",
+            "gsd-next",
+            "gsd-plan-milestone-gaps",
+            "gsd-remove-phase",
+            "gsd-new-milestone"
+          ],
+          "e4_top8": [
+            "gsd-plan-phase",
+            "gsd-add-phase",
+            "run-workflow",
+            "gsd-undo",
+            "gcloud",
+            "migrate-workflows",
+            "gsd-autonomous",
+            "troubleshooting"
+          ],
+          "gsd_partition_top8": [
+            "gsd-add-phase",
+            "gsd-undo",
+            "gsd-plan-phase",
+            "gsd-autonomous",
+            "gsd-next",
+            "gsd-remove-phase",
+            "gsd-plan-milestone-gaps",
+            "gsd-settings"
+          ],
+          "general_partition_top8": [
+            "run-workflow",
+            "gcloud",
+            "migrate-workflows",
+            "troubleshooting",
+            "reverse-engineer-anything",
+            "chrome-devtools",
+            "generative_ui",
+            "a11y-debugging"
+          ],
+          "displaced_from_e0": [
+            "gsd-next",
+            "gsd-plan-milestone-gaps",
+            "gsd-remove-phase",
+            "gsd-new-milestone"
+          ],
+          "injected_general_in_e4": [
+            "run-workflow",
+            "gcloud",
+            "migrate-workflows",
+            "troubleshooting"
+          ],
+          "required_skills_lost": [],
+          "family_boundary_miss": false,
+          "failure_stage": "non_required_gsd_slot_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L49",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L49"
+          ]
+        },
+        {
+          "prompt_id": "PH2-062",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-plan-phase",
+            "gsd-execute-phase"
+          ],
+          "e0_top8": [
+            "gsd-execute-phase",
+            "gsd-plan-phase",
+            "gsd-fast",
+            "gsd-undo",
+            "gsd-autonomous",
+            "gsd-workstreams",
+            "gsd-stats",
+            "gsd-review"
+          ],
+          "e4_top8": [
+            "gsd-execute-phase",
+            "run-workflow",
+            "gsd-fast",
+            "google-antigravity-sdk",
+            "gsd-plan-phase",
+            "modern-web-guidance",
+            "gsd-undo",
+            "gcloud"
+          ],
+          "gsd_partition_top8": [
+            "gsd-execute-phase",
+            "gsd-fast",
+            "gsd-plan-phase",
+            "gsd-undo",
+            "gsd-autonomous",
+            "gsd-workstreams",
+            "gsd-stats",
+            "gsd-audit-fix"
+          ],
+          "general_partition_top8": [
+            "run-workflow",
+            "google-antigravity-sdk",
+            "modern-web-guidance",
+            "gcloud",
+            "chrome-devtools",
+            "retrieving-developer-knowledge",
+            "graphify",
+            "troubleshooting"
+          ],
+          "displaced_from_e0": [
+            "gsd-autonomous",
+            "gsd-workstreams",
+            "gsd-stats",
+            "gsd-review"
+          ],
+          "injected_general_in_e4": [
+            "run-workflow",
+            "google-antigravity-sdk",
+            "modern-web-guidance",
+            "gcloud"
+          ],
+          "required_skills_lost": [],
+          "family_boundary_miss": false,
+          "failure_stage": "non_required_gsd_slot_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L62",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L62"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-083",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-4",
+          "config_id": "E4_hierarchy",
+          "required_skills": [
+            "gsd-execute-phase",
+            "gsd-plan-phase"
+          ],
+          "e0_top8": [
+            "gsd-plan-phase",
+            "gsd-quick",
+            "gsd-add-tests",
+            "gsd-execute-phase",
+            "gsd-validate-phase",
+            "gsd-add-phase",
+            "gsd-fast",
+            "gsd-autonomous"
+          ],
+          "e4_top8": [
+            "gsd-plan-phase",
+            "gsd-quick",
+            "run-workflow",
+            "gsd-validate-phase",
+            "gcloud",
+            "gsd-fast",
+            "modern-web-guidance",
+            "gsd-add-tests"
+          ],
+          "gsd_partition_top8": [
+            "gsd-quick",
+            "gsd-validate-phase",
+            "gsd-fast",
+            "gsd-add-tests",
+            "gsd-execute-phase",
+            "gsd-autonomous",
+            "gsd-add-phase",
+            "gsd-remove-phase"
+          ],
+          "general_partition_top8": [
+            "run-workflow",
+            "gcloud",
+            "modern-web-guidance",
+            "automation",
+            "ui-plugin-navigation",
+            "finding-google-skills",
+            "google-cloud-recipe-onboarding",
+            "retrieving-developer-knowledge"
+          ],
+          "displaced_from_e0": [
+            "gsd-execute-phase",
+            "gsd-add-phase",
+            "gsd-autonomous"
+          ],
+          "injected_general_in_e4": [
+            "run-workflow",
+            "gcloud",
+            "modern-web-guidance"
+          ],
+          "required_skills_lost": [
+            "gsd-execute-phase"
+          ],
+          "family_boundary_miss": false,
+          "failure_stage": "equal_weight_family_interleaving_top8_displacement",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L353",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl#L353"
+          ]
+        }
+      ]
+    },
+    "D_synonym_expansion": {
+      "triggered_prompt_count": 33,
+      "already_100pct_in_e0_top8_required_count": 33,
+      "top8_order_changed_count": 12,
+      "top8_set_changed_count": 6,
+      "counterfactual_gate_flips_count": 0,
+      "records": [
+        {
+          "prompt_id": "DEV-DIAG-013",
+          "dataset": "Diagnostic_v1",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-02"
+          ],
+          "required_skills": [
+            "a11y-debugging"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 16.5032,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L93",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L93"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-061",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-02"
+          ],
+          "required_skills": [
+            "a11y-debugging"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 23.7981,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L171",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L171"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-062",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-02"
+          ],
+          "required_skills": [
+            "a11y-debugging"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 14.1418,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L172",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L172"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-064",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-11"
+          ],
+          "required_skills": [
+            "chrome-extensions"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": true,
+          "e2_added_to_top8": [
+            "a11y-debugging",
+            "memory-leak-debugging",
+            "retrieving-developer-knowledge",
+            "troubleshooting"
+          ],
+          "e2_evicted_from_top8": [
+            "antigravity-guide",
+            "google-antigravity-sdk",
+            "modern-web-guidance",
+            "plugin"
+          ],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 18.4868,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L174",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L174"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-065",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-12"
+          ],
+          "required_skills": [
+            "chrome-extensions"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 20.9566,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L175",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L175"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-069",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-03"
+          ],
+          "required_skills": [
+            "debug-optimize-lcp"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 10.9284,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L179",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L179"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-071",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-05"
+          ],
+          "required_skills": [
+            "memory-leak-debugging"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 16.0445,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L181",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L181"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-086",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-10",
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "google-cloud-recipe-auth"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": true,
+          "e2_added_to_top8": [
+            "gsheets"
+          ],
+          "e2_evicted_from_top8": [
+            "chrome-extensions"
+          ],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 26.6963,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L196",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L196"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-087",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "google-cloud-recipe-auth"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 15.7456,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L197",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L197"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-109",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-02"
+          ],
+          "required_skills": [
+            "a11y-debugging",
+            "modern-web-guidance"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 17.2737,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L219",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L219"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-113",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-08"
+          ],
+          "required_skills": [
+            "gcloud",
+            "google-cloud-recipe-auth"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 15.0506,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L223",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L223"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-115",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "google-cloud-recipe-auth",
+            "google-cloud-recipe-onboarding"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 19.0506,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L225",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L225"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-122",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-12"
+          ],
+          "required_skills": [
+            "chrome-extensions",
+            "modern-web-guidance"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": true,
+          "e2_added_to_top8": [
+            "troubleshooting"
+          ],
+          "e2_evicted_from_top8": [
+            "migrate-workflows"
+          ],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 19.7821,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L232",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L232"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-128",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-02"
+          ],
+          "required_skills": [
+            "a11y-debugging",
+            "debug-optimize-lcp",
+            "modern-web-guidance"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 15.3432,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L238",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L238"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-129",
+          "dataset": "Diagnostic_v2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-08",
+            "SYN-PHR-09",
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "gcloud",
+            "google-cloud-recipe-auth",
+            "retrieving-developer-knowledge"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": true,
+          "e2_added_to_top8": [
+            "gsheets"
+          ],
+          "e2_evicted_from_top8": [
+            "finding-google-skills"
+          ],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 26.7034,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L239",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L239"
+          ]
+        },
+        {
+          "prompt_id": "DEV2-152",
+          "dataset": "Diagnostic_v2",
+          "category": "CROSS_PROVIDER_EDGE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "google-cloud-recipe-auth",
+            "retrieving-developer-knowledge"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 11.1133,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L262",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L262"
+          ]
+        },
+        {
+          "prompt_id": "PH2-041",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-09"
+          ],
+          "required_skills": [
+            "gcloud"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 11.061,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L41",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L41"
+          ]
+        },
+        {
+          "prompt_id": "PH2-042",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-07",
+            "SYN-PHR-10",
+            "SYN-PHR-09"
+          ],
+          "required_skills": [
+            "google-cloud-recipe-auth"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 32.1532,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L42",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L42"
+          ]
+        },
+        {
+          "prompt_id": "PH2-044",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-03"
+          ],
+          "required_skills": [
+            "debug-optimize-lcp"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 26.3404,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L44",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L44"
+          ]
+        },
+        {
+          "prompt_id": "PH2-045",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-05"
+          ],
+          "required_skills": [
+            "memory-leak-debugging"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 17.2829,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L45",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L45"
+          ]
+        },
+        {
+          "prompt_id": "PH2-052",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-13"
+          ],
+          "required_skills": [
+            "graphify"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 23.7831,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L52",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L52"
+          ]
+        },
+        {
+          "prompt_id": "PH2-055",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "retrieving-developer-knowledge"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 18.7754,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L55",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L55"
+          ]
+        },
+        {
+          "prompt_id": "PH2-056",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-03"
+          ],
+          "required_skills": [
+            "debug-optimize-lcp",
+            "chrome-devtools"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 24.7902,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L56",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L56"
+          ]
+        },
+        {
+          "prompt_id": "PH2-058",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-10",
+            "SYN-ACR-08",
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "gcloud",
+            "google-cloud-recipe-auth"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 25.1399,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L58",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L58"
+          ]
+        },
+        {
+          "prompt_id": "PH2-060",
+          "dataset": "Frozen_Phase2",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-12"
+          ],
+          "required_skills": [
+            "chrome-extensions",
+            "modern-web-guidance"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 16.9888,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L60",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L60"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-041",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-03"
+          ],
+          "required_skills": [
+            "a11y-debugging"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 14.1418,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L311",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L311"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-059",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_SINGLE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-08",
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "google-cloud-recipe-auth"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 19.6829,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L329",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L329"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-072",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-03"
+          ],
+          "required_skills": [
+            "chrome-devtools",
+            "debug-optimize-lcp"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 18.376,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L342",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L342"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-074",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-PHR-09",
+            "SYN-ACR-08"
+          ],
+          "required_skills": [
+            "gcloud",
+            "google-cloud-recipe-auth"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": false,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 13.5959,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L344",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L344"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-076",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "gcloud",
+            "google-cloud-recipe-auth",
+            "google-cloud-recipe-onboarding"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": true,
+          "e2_added_to_top8": [
+            "gsheets",
+            "reverse-engineer-anything"
+          ],
+          "e2_evicted_from_top8": [
+            "automation",
+            "migrate-workflows"
+          ],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 12.143,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L346",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L346"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-084",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-02"
+          ],
+          "required_skills": [
+            "a11y-debugging",
+            "debug-optimize-lcp",
+            "modern-web-guidance"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 10.4943,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L354",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L354"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-085",
+          "dataset": "Validation_v1",
+          "category": "REQUIRED_MULTI",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-08",
+            "SYN-PHR-09",
+            "SYN-ACR-07"
+          ],
+          "required_skills": [
+            "gcloud",
+            "google-cloud-recipe-auth",
+            "retrieving-developer-knowledge"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": false,
+          "e2_added_to_top8": [],
+          "e2_evicted_from_top8": [],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 21.6333,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L355",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L355"
+          ]
+        },
+        {
+          "prompt_id": "VAL1-097",
+          "dataset": "Validation_v1",
+          "category": "CROSS_PROVIDER_EDGE",
+          "intervention_id": "E-2",
+          "config_id": "E2_synonyms",
+          "fired_rules": [
+            "SYN-ACR-07",
+            "SYN-PHR-09"
+          ],
+          "required_skills": [
+            "google-cloud-recipe-auth",
+            "retrieving-developer-knowledge"
+          ],
+          "e0_gate_active": true,
+          "e0_all_required_already_in_top8": true,
+          "e2_top8_order_changed": true,
+          "e2_top8_set_changed": true,
+          "e2_added_to_top8": [
+            "gsheets"
+          ],
+          "e2_evicted_from_top8": [
+            "contextguard"
+          ],
+          "expanded_gate_counterfactual_open": true,
+          "expanded_gate_counterfactual_meta_score": 10.0893,
+          "failure_stage": "null_effect_saturated_baseline_coverage",
+          "evidence_status": "DIRECT_MEASURED",
+          "telemetry_refs": [
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl#L367",
+            "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl#L367"
+          ]
+        }
+      ]
+    },
+    "E_gate_calibration_e6_grid": {
+      "feasible_count": 1,
+      "infeasible_count": 5,
+      "records": [
+        {
+          "config_id": "E6_tau_9_0_full_12_0",
+          "intervention_id": "E-6",
+          "tau_meta": 9.0,
+          "consensus_meta_min": 6.0,
+          "full_consensus_min": 12.0,
+          "macro_recall_at_8": 0.9696969696969697,
+          "negative_control_fpr": 0.09868421052631579,
+          "negative_control_fp_count": 15,
+          "negative_control_fp_prompt_ids": [
+            "DEV-DIAG-004",
+            "DEV-DIAG-007",
+            "DEV2-010",
+            "DEV2-017",
+            "PH2-003",
+            "PH2-005",
+            "PH2-017",
+            "PH2-028",
+            "PH2-032",
+            "PH2-034",
+            "PH2-036",
+            "PH2-040",
+            "VAL1-010",
+            "VAL1-011",
+            "VAL1-016"
+          ],
+          "capability_gap_injection_rate": 0.0,
+          "capability_gap_injection_count": 0,
+          "capability_gap_injected_prompts": [],
+          "feasible_on_dev_pool": true,
+          "failure_stage": "feasible_razor_thin_margin",
+          "evidence_status": "DIRECT_MEASURED"
+        },
+        {
+          "config_id": "E6_tau_9_0_full_8_0",
+          "intervention_id": "E-6",
+          "tau_meta": 9.0,
+          "consensus_meta_min": 6.0,
+          "full_consensus_min": 8.0,
+          "macro_recall_at_8": 0.9696969696969697,
+          "negative_control_fpr": 0.1513157894736842,
+          "negative_control_fp_count": 23,
+          "negative_control_fp_prompt_ids": [
+            "DEV-DIAG-004",
+            "DEV-DIAG-007",
+            "DEV-DIAG-011",
+            "DEV2-010",
+            "DEV2-017",
+            "DEV2-025",
+            "DEV2-059",
+            "PH2-003",
+            "PH2-005",
+            "PH2-016",
+            "PH2-017",
+            "PH2-028",
+            "PH2-032",
+            "PH2-034",
+            "PH2-036",
+            "PH2-040",
+            "VAL1-007",
+            "VAL1-010",
+            "VAL1-011",
+            "VAL1-014",
+            "VAL1-016",
+            "VAL1-017",
+            "VAL1-025"
+          ],
+          "capability_gap_injection_rate": 0.023809523809523808,
+          "capability_gap_injection_count": 1,
+          "capability_gap_injected_prompts": [
+            {
+              "prompt_id": "PH2-075",
+              "telemetry_ref": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_9_0_full_8_0.jsonl#L75",
+              "gate_branch": "CONSENSUS",
+              "effective_score": 11.6776,
+              "top_injected_skills": [
+                "retrieving-developer-knowledge",
+                "modern-web-guidance",
+                "memory-leak-debugging",
+                "gcloud"
+              ],
+              "root_cause": "E-1 enriched token 'query' raised retrieving-developer-knowledge meta score 5.2188 -> 8.6554 into exact cross-channel top1 consensus with full_top1=retrieving-developer-knowledge (11.6776)."
+            }
+          ],
+          "feasible_on_dev_pool": false,
+          "failure_stage": "gate_threshold_safety_collapse",
+          "evidence_status": "DIRECT_MEASURED"
+        },
+        {
+          "config_id": "E6_tau_8_0_full_12_0",
+          "intervention_id": "E-6",
+          "tau_meta": 8.0,
+          "consensus_meta_min": 6.0,
+          "full_consensus_min": 12.0,
+          "macro_recall_at_8": 0.9696969696969697,
+          "negative_control_fpr": 0.11842105263157894,
+          "negative_control_fp_count": 18,
+          "negative_control_fp_prompt_ids": [
+            "DEV-DIAG-004",
+            "DEV-DIAG-007",
+            "DEV-DIAG-011",
+            "DEV2-010",
+            "DEV2-017",
+            "DEV2-030",
+            "PH2-003",
+            "PH2-005",
+            "PH2-017",
+            "PH2-021",
+            "PH2-028",
+            "PH2-032",
+            "PH2-034",
+            "PH2-036",
+            "PH2-040",
+            "VAL1-010",
+            "VAL1-011",
+            "VAL1-016"
+          ],
+          "capability_gap_injection_rate": 0.023809523809523808,
+          "capability_gap_injection_count": 1,
+          "capability_gap_injected_prompts": [
+            {
+              "prompt_id": "PH2-075",
+              "telemetry_ref": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_8_0_full_12_0.jsonl#L75",
+              "gate_branch": "META",
+              "effective_score": 11.6776,
+              "top_injected_skills": [
+                "retrieving-developer-knowledge",
+                "modern-web-guidance",
+                "memory-leak-debugging",
+                "gcloud"
+              ],
+              "root_cause": "E-1 enriched token 'query' raised retrieving-developer-knowledge meta score 5.2188 -> 8.6554 into exact cross-channel top1 consensus with full_top1=retrieving-developer-knowledge (11.6776)."
+            }
+          ],
+          "feasible_on_dev_pool": false,
+          "failure_stage": "gate_threshold_safety_collapse",
+          "evidence_status": "DIRECT_MEASURED"
+        },
+        {
+          "config_id": "E6_tau_8_0_full_8_0",
+          "intervention_id": "E-6",
+          "tau_meta": 8.0,
+          "consensus_meta_min": 6.0,
+          "full_consensus_min": 8.0,
+          "macro_recall_at_8": 0.9696969696969697,
+          "negative_control_fpr": 0.16447368421052633,
+          "negative_control_fp_count": 25,
+          "negative_control_fp_prompt_ids": [
+            "DEV-DIAG-004",
+            "DEV-DIAG-007",
+            "DEV-DIAG-011",
+            "DEV2-010",
+            "DEV2-017",
+            "DEV2-025",
+            "DEV2-030",
+            "DEV2-059",
+            "PH2-003",
+            "PH2-005",
+            "PH2-016",
+            "PH2-017",
+            "PH2-021",
+            "PH2-028",
+            "PH2-032",
+            "PH2-034",
+            "PH2-036",
+            "PH2-040",
+            "VAL1-007",
+            "VAL1-010",
+            "VAL1-011",
+            "VAL1-014",
+            "VAL1-016",
+            "VAL1-017",
+            "VAL1-025"
+          ],
+          "capability_gap_injection_rate": 0.023809523809523808,
+          "capability_gap_injection_count": 1,
+          "capability_gap_injected_prompts": [
+            {
+              "prompt_id": "PH2-075",
+              "telemetry_ref": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_8_0_full_8_0.jsonl#L75",
+              "gate_branch": "CONSENSUS",
+              "effective_score": 11.6776,
+              "top_injected_skills": [
+                "retrieving-developer-knowledge",
+                "modern-web-guidance",
+                "memory-leak-debugging",
+                "gcloud"
+              ],
+              "root_cause": "E-1 enriched token 'query' raised retrieving-developer-knowledge meta score 5.2188 -> 8.6554 into exact cross-channel top1 consensus with full_top1=retrieving-developer-knowledge (11.6776)."
+            }
+          ],
+          "feasible_on_dev_pool": false,
+          "failure_stage": "gate_threshold_safety_collapse",
+          "evidence_status": "DIRECT_MEASURED"
+        },
+        {
+          "config_id": "E6_tau_7_5_full_12_0",
+          "intervention_id": "E-6",
+          "tau_meta": 7.5,
+          "consensus_meta_min": 6.0,
+          "full_consensus_min": 12.0,
+          "macro_recall_at_8": 0.9761904761904763,
+          "negative_control_fpr": 0.13157894736842105,
+          "negative_control_fp_count": 20,
+          "negative_control_fp_prompt_ids": [
+            "DEV-DIAG-004",
+            "DEV-DIAG-007",
+            "DEV-DIAG-011",
+            "DEV2-010",
+            "DEV2-017",
+            "DEV2-030",
+            "PH2-003",
+            "PH2-005",
+            "PH2-012",
+            "PH2-017",
+            "PH2-021",
+            "PH2-025",
+            "PH2-028",
+            "PH2-032",
+            "PH2-034",
+            "PH2-036",
+            "PH2-040",
+            "VAL1-010",
+            "VAL1-011",
+            "VAL1-016"
+          ],
+          "capability_gap_injection_rate": 0.023809523809523808,
+          "capability_gap_injection_count": 1,
+          "capability_gap_injected_prompts": [
+            {
+              "prompt_id": "PH2-075",
+              "telemetry_ref": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_7_5_full_12_0.jsonl#L75",
+              "gate_branch": "META",
+              "effective_score": 11.6776,
+              "top_injected_skills": [
+                "retrieving-developer-knowledge",
+                "modern-web-guidance",
+                "memory-leak-debugging",
+                "gcloud"
+              ],
+              "root_cause": "E-1 enriched token 'query' raised retrieving-developer-knowledge meta score 5.2188 -> 8.6554 into exact cross-channel top1 consensus with full_top1=retrieving-developer-knowledge (11.6776)."
+            }
+          ],
+          "feasible_on_dev_pool": false,
+          "failure_stage": "gate_threshold_safety_collapse",
+          "evidence_status": "DIRECT_MEASURED"
+        },
+        {
+          "config_id": "E6_tau_7_5_full_8_0",
+          "intervention_id": "E-6",
+          "tau_meta": 7.5,
+          "consensus_meta_min": 6.0,
+          "full_consensus_min": 8.0,
+          "macro_recall_at_8": 0.9761904761904763,
+          "negative_control_fpr": 0.17763157894736842,
+          "negative_control_fp_count": 27,
+          "negative_control_fp_prompt_ids": [
+            "DEV-DIAG-004",
+            "DEV-DIAG-007",
+            "DEV-DIAG-011",
+            "DEV2-010",
+            "DEV2-017",
+            "DEV2-025",
+            "DEV2-030",
+            "DEV2-059",
+            "PH2-003",
+            "PH2-005",
+            "PH2-012",
+            "PH2-016",
+            "PH2-017",
+            "PH2-021",
+            "PH2-025",
+            "PH2-028",
+            "PH2-032",
+            "PH2-034",
+            "PH2-036",
+            "PH2-040",
+            "VAL1-007",
+            "VAL1-010",
+            "VAL1-011",
+            "VAL1-014",
+            "VAL1-016",
+            "VAL1-017",
+            "VAL1-025"
+          ],
+          "capability_gap_injection_rate": 0.023809523809523808,
+          "capability_gap_injection_count": 1,
+          "capability_gap_injected_prompts": [
+            {
+              "prompt_id": "PH2-075",
+              "telemetry_ref": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_7_5_full_8_0.jsonl#L75",
+              "gate_branch": "CONSENSUS",
+              "effective_score": 11.6776,
+              "top_injected_skills": [
+                "retrieving-developer-knowledge",
+                "modern-web-guidance",
+                "memory-leak-debugging",
+                "gcloud"
+              ],
+              "root_cause": "E-1 enriched token 'query' raised retrieving-developer-knowledge meta score 5.2188 -> 8.6554 into exact cross-channel top1 consensus with full_top1=retrieving-developer-knowledge (11.6776)."
+            }
+          ],
+          "feasible_on_dev_pool": false,
+          "failure_stage": "gate_threshold_safety_collapse",
+          "evidence_status": "DIRECT_MEASURED"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,21 @@
+Loaded verified Historical Dev Pool: N=370, latency_prompts=80
+E-0 PARITY VERIFIED: 370/370 exact match with TheCommandmentRouterV4 (0 mismatches).
+
+=== AUTH-06 EXPERIMENT SUMMARY ===
+  E0_baseline                    | Macro= 96.10% | S= 97.03% | M= 94.34% | FPR=1/152 ( 0.66%) | Gap=0/42 | P95= 0.909ms
+  E1_metadata                    | Macro= 96.97% | S= 98.02% | M= 94.97% | FPR=15/152 ( 9.87%) | Gap=0/42 | P95= 1.085ms
+  E2_synonyms                    | Macro= 96.10% | S= 97.03% | M= 94.34% | FPR=1/152 ( 0.66%) | Gap=0/42 | P95= 1.470ms
+  E3_nmarrf_w_0_5                | Macro= 96.10% | S= 97.03% | M= 94.34% | FPR=1/152 ( 0.66%) | Gap=0/42 | P95= 1.127ms
+  E3_nmarrf_w_0_8                | Macro= 96.10% | S= 97.03% | M= 94.34% | FPR=1/152 ( 0.66%) | Gap=0/42 | P95= 1.150ms
+  E3_nmarrf_w_1_0                | Macro= 96.10% | S= 97.03% | M= 94.34% | FPR=1/152 ( 0.66%) | Gap=0/42 | P95= 1.171ms
+  E4_hierarchy                   | Macro= 95.45% | S= 97.03% | M= 92.45% | FPR=1/152 ( 0.66%) | Gap=0/42 | P95= 1.805ms
+  E5_step_E-1                    | Macro= 96.97% | S= 98.02% | M= 94.97% | FPR=15/152 ( 9.87%) | Gap=0/42 | P95= 1.082ms
+  E6_tau_9_0_full_12_0           | Macro= 96.97% | S= 98.02% | M= 94.97% | FPR=15/152 ( 9.87%) | Gap=0/42 | P95= 1.281ms
+  E6_tau_9_0_full_8_0            | Macro= 96.97% | S= 98.02% | M= 94.97% | FPR=23/152 (15.13%) | Gap=1/42 | P95= 1.278ms
+  E6_tau_8_0_full_12_0           | Macro= 96.97% | S= 98.02% | M= 94.97% | FPR=18/152 (11.84%) | Gap=1/42 | P95= 1.232ms
+  E6_tau_8_0_full_8_0            | Macro= 96.97% | S= 98.02% | M= 94.97% | FPR=25/152 (16.45%) | Gap=1/42 | P95= 1.296ms
+  E6_tau_7_5_full_12_0           | Macro= 97.62% | S= 99.01% | M= 94.97% | FPR=20/152 (13.16%) | Gap=1/42 | P95= 1.296ms
+  E6_tau_7_5_full_8_0            | Macro= 97.62% | S= 99.01% | M= 94.97% | FPR=27/152 (17.76%) | Gap=1/42 | P95= 1.272ms
+Eligibility: {'E-1': True, 'E-2': False, 'E-3': False, 'E-4': False}
+E-5 decision: E5_step_E-1 COMPOSITE_ACCEPTED
+E-6 decision: FEASIBLE FREEZE_CANDIDATE_FOR_E7 E6_tau_9_0_full_12_0

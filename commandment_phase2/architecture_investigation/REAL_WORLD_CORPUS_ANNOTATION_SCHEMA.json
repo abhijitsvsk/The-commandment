@@ -1,0 +1,160 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "The Commandment Real-World Developer Corpus AI & Human Annotation Schema",
+  "description": "Schema for AI-assisted multi-label reference annotation, independent review, and human ground-truth adjudication for The Commandment skill router.",
+  "type": "object",
+  "required": [
+    "record_id",
+    "physical_project_id",
+    "logical_domain",
+    "session_id",
+    "message_id",
+    "original_prompt",
+    "usability_cohort",
+    "isolated_input_expectation",
+    "category",
+    "required_skill_ids",
+    "optional_skill_ids",
+    "unnecessary_skill_ids",
+    "required_skill_priority",
+    "confidence",
+    "justification",
+    "annotation_status"
+  ],
+  "properties": {
+    "record_id": {
+      "type": "string",
+      "description": "Immutable unique identifier (e.g. 'writex-de43b68d-0')."
+    },
+    "physical_project_id": {
+      "type": "string",
+      "enum": ["bot", "gravity-needs", "writex"],
+      "description": "Physical repository or workspace where the session occurred."
+    },
+    "logical_domain": {
+      "type": "string",
+      "enum": ["ContextGuard", "WRITEX", "BOT"],
+      "description": "Semantic domain of the work (all 9 gravity-needs sessions are ContextGuard)."
+    },
+    "session_id": {
+      "type": "string",
+      "format": "uuid",
+      "description": "Original conversation session UUID in Antigravity archive."
+    },
+    "message_id": {
+      "type": "string",
+      "description": "Step index of the USER_INPUT event in the transcript."
+    },
+    "timestamp": {
+      "type": "string",
+      "format": "date-time",
+      "description": "Original UTC timestamp of the user message."
+    },
+    "original_prompt": {
+      "type": "string",
+      "description": "Verbatim prompt text as submitted by the developer."
+    },
+    "parent_session_id": {
+      "type": "string",
+      "description": "UUID of parent conversation if this is a subagent session, or empty string."
+    },
+    "usability_cohort": {
+      "type": "string",
+      "enum": ["COHORT_1_STANDALONE", "COHORT_2_CONTEXT_DEPENDENT", "COHORT_3_EMPTY"],
+      "description": "Diagnostic usability classification."
+    },
+    "duplicate_group_id": {
+      "type": ["string", "null"],
+      "description": "Identifier linking duplicate occurrences (e.g. 'DUP-02' for 'proceed'), or null if unique."
+    },
+    "duplicate_instance_index": {
+      "type": "integer",
+      "minimum": 1,
+      "description": "Occurrence number within the duplicate group (1 = first instance, 2+ = repeats)."
+    },
+    "is_duplicate": {
+      "type": "boolean",
+      "description": "True if duplicate_instance_index > 1."
+    },
+    "isolated_input_expectation": {
+      "type": "string",
+      "enum": ["EVALUATE_STANDALONE", "ABSTAIN_OR_CLARIFY", "FAIL_OPEN_BYPASS"],
+      "description": "Expected router behavior when given only this query_text without history."
+    },
+    "category": {
+      "type": "string",
+      "enum": [
+        "SINGLE_SKILL",
+        "MULTI_SKILL",
+        "NEGATIVE_CONTROL",
+        "CAPABILITY_GAP",
+        "AMBIGUOUS"
+      ],
+      "description": "Multi-label classification category."
+    },
+    "required_skill_ids": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Canonical skill IDs strictly necessary to fulfill developer intent. May contain 0 (for negative control / capability gap / ambiguous), 1 (for single-skill), or >=2 (for multi-skill)."
+    },
+    "optional_skill_ids": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Canonical skill IDs that would be beneficial but are not strictly required."
+    },
+    "unnecessary_skill_ids": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Skills that match superficial keywords but would represent false-positive over-triggering."
+    },
+    "required_skill_priority": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Ranked priority order of required skills."
+    },
+    "context_status": {
+      "type": "string",
+      "enum": ["STANDALONE", "CONTEXT_RESOLVED", "ABSTAIN_ISOLATED", "FAIL_OPEN_EMPTY"],
+      "description": "Context resolution status."
+    },
+    "confidence": {
+      "type": "number",
+      "minimum": 0.0,
+      "maximum": 1.0,
+      "description": "Confidence score of the evaluation."
+    },
+    "justification": {
+      "type": "string",
+      "description": "Detailed technical rationale explaining why skills are required or why prompt is a negative control."
+    },
+    "evidence": {
+      "type": "array",
+      "items": { "type": "string" },
+      "description": "Keywords, phrases, or code fragments supporting the classification."
+    },
+    "evaluator_model": {
+      "type": "string",
+      "description": "Name and family of the evaluating AI model (e.g. 'antigravity-gemini-2.5-pro', 'antigravity-claude-3.7-sonnet')."
+    },
+    "annotation_pass": {
+      "type": "string",
+      "enum": ["PASS_A", "PASS_B", "CONSENSUS", "ADJUDICATED"],
+      "description": "Evaluation pass identifier."
+    },
+    "annotation_status": {
+      "type": "string",
+      "enum": [
+        "AI_PROPOSED",
+        "AI_CONSENSUS",
+        "AI_DISAGREEMENT",
+        "PENDING_HUMAN_ADJUDICATION",
+        "HUMAN_ADJUDICATED"
+      ],
+      "description": "Current workflow state."
+    },
+    "human_annotation": {
+      "type": ["object", "null"],
+      "description": "Optional human adjudication block when discrepancies are resolved by human."
+    }
+  }
+}

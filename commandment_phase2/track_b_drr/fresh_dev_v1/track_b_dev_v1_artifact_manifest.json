@@ -1,0 +1,91 @@
+{
+  "schema_version": "track_b_dev_v1_preparation_manifest_v1",
+  "dataset_name": "TRACK_B_DEV_V1",
+  "scope": "Protocol preparation, empty templates, validator, synthetic validator tests ONLY (0 authored prompts/labels)",
+  "artifacts": {
+    "TRACK_B_DEV_V1_PROPOSED_PROTOCOL.md": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/TRACK_B_DEV_V1_PROPOSED_PROTOCOL.md",
+      "bytes": 8106,
+      "sha256": "50316f3589d6239dfd276e5165954f567fca4f29cb3079f3045c92166e0b86be"
+    },
+    "TRACK_B_DEV_V1_AUTHORING_GUIDE.md": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/TRACK_B_DEV_V1_AUTHORING_GUIDE.md",
+      "bytes": 4883,
+      "sha256": "e2aa6947f849195579ef9346e16f595c36d14c4a3ab44799a2ccf4d5baaef912"
+    },
+    "TRACK_B_DEV_V1_ANNOTATION_GUIDE.md": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/TRACK_B_DEV_V1_ANNOTATION_GUIDE.md",
+      "bytes": 3423,
+      "sha256": "ebfa9c3471c897d20ba92d1da4dc56dd1088ec68241e1bc078219e318448f374"
+    },
+    "TRACK_B_DEV_V1_ADJUDICATION_GUIDE.md": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/TRACK_B_DEV_V1_ADJUDICATION_GUIDE.md",
+      "bytes": 2465,
+      "sha256": "783f44efbda1141cff683bdab5e2dcbc21a173f9f54d2803dcad40864613fc16"
+    },
+    "TRACK_B_DEV_V1_EVALUATION_MATRIX.json": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/TRACK_B_DEV_V1_EVALUATION_MATRIX.json",
+      "bytes": 5382,
+      "sha256": "99e0e632a3d3df6fb544921c40b9dfdd75702c5071f6553f215e291773a0c7ba"
+    },
+    "TRACK_B_DEV_V1_DECISION_REGISTER.md": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/TRACK_B_DEV_V1_DECISION_REGISTER.md",
+      "bytes": 2324,
+      "sha256": "317ec944545e60c64520259b24881dab2944e34715f9a865657a21dfd81dbdd8"
+    },
+    "track_b_dev_v1_prompt.schema.json": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/schemas/track_b_dev_v1_prompt.schema.json",
+      "bytes": 1394,
+      "sha256": "6cdd48de982aec48e5a881d7262c321a34487b8de22b434fb0fc9fb20ca14e63"
+    },
+    "track_b_dev_v1_label.schema.json": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/schemas/track_b_dev_v1_label.schema.json",
+      "bytes": 2599,
+      "sha256": "f20d12a65b5e510cb140fa716f610f81b4757985971dc01f903781c689ecd5d9"
+    },
+    "track_b_dev_v1_manifest.schema.json": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/schemas/track_b_dev_v1_manifest.schema.json",
+      "bytes": 3137,
+      "sha256": "be6d189dc219dd0352598bebe9d34e81b788fbf3db290d1c247f8be494ff8d3d"
+    },
+    "track_b_dev_v1_prompts.template.jsonl": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_prompts.template.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "track_b_dev_v1_labels.template.jsonl": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_labels.template.jsonl",
+      "bytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "track_b_dev_v1_dataset_manifest.template.json": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_dataset_manifest.template.json",
+      "bytes": 1176,
+      "sha256": "d5c1f2f560d1df1f62b893e9dedff83a122ba717c8ac3dcda2b2c1d80c56901a"
+    },
+    "validate_track_b_dev_v1.py": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/validate_track_b_dev_v1.py",
+      "bytes": 20516,
+      "sha256": "9bcdd4a535a7493dc4e56d43c7c819576eabc1aaa800419230d6b1ad64d78166"
+    },
+    "test_validate_track_b_dev_v1.py": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/test_validate_track_b_dev_v1.py",
+      "bytes": 10546,
+      "sha256": "b4b2adadfdab1bde9b63ced268196b6dbe9825dc2c0eed120bca67431c5b5834"
+    },
+    "synthetic_validator_fixtures.json": {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/fixtures/synthetic_validator_fixtures.json",
+      "bytes": 1551,
+      "sha256": "99e2f0a54533af97a6848c624a99d4c8fa22269405ad3a6d06145616b82eb462"
+    }
+  },
+  "preserved_invariants": {
+    "v4_router_sha256": "71503b3e22805fffbbc22dfa4558f23d50ab178ca7be58bc4257020b65c65f51",
+    "v5_freeze_manifest_sha256": "4ed04983698e14b5ae6e42a130713fbdcbe2c829204a2de827b99ed2a4c53743",
+    "drr_impl_manifest_sha256": "d75bcb67b70cc41d0153c754d2cfac32daf78bbef7f52fd0c38b4af5eb75071c",
+    "drr_hist_manifest_sha256": "b9f5cc070f64af6ac276f71d951bbd74360e9585947efe9a3a010221d99c74f5",
+    "decision_log_v59_sha256": "b24a55c9e910d9d6e103e84b5ee91a7a9bc8f7e9d1898d28ac8ed6fbb782e267",
+    "calibration_manifest_v61_sha256": "ec3cc8aac435a5e96517b693de1f359912d7c0f72a26b075c1d540ab9a04571e",
+    "hooks_enabled": false
+  }
+}

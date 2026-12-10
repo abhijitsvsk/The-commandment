@@ -1,0 +1,25 @@
+{
+  "receipt_type": "DETACHED_ARTIFACT_INTEGRITY_RECEIPT",
+  "status": "VERIFIED_BIT_FOR_BIT",
+  "verification_timestamp": "2026-10-30T10:22:00.000000+05:30",
+  "verified_artifact": {
+    "relative_path": "commandment_phase2/architecture_investigation/router_v5_comprehensive_pre_authorization_audit_v3.md",
+    "byte_size": 46216,
+    "sha256_hash": "f0b2c99934bd2d3efbc68f313a92bf236be0d563b9d2c4f57e27a4bd8340b165",
+    "artifact_mirror_path": "C:\\Users\\jithu\\.gemini\\antigravity\\brain\\952a07e5-01cb-4374-a72f-5a46e0be084a\\router_v5_comprehensive_pre_authorization_audit_v3.md"
+  },
+  "verification_environment": {
+    "os": "Windows",
+    "powershell_version": "5.1 / 7",
+    "hash_algorithm": "SHA256"
+  },
+  "baseline_checks": {
+    "manifest_v53_unchanged": true,
+    "decision_log_v52_unchanged": true,
+    "router_v4_candidate_unchanged": true,
+    "production_hook_disabled": true,
+    "audit_v1_unchanged": true,
+    "audit_v2_unchanged": true,
+    "governance_four_part_provenance_verified": true
+  }
+}

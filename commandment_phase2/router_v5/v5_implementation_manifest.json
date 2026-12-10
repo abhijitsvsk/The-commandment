@@ -1,0 +1,132 @@
+{
+  "manifest_id": "router_v5_implementation_manifest_v1",
+  "created_at": "2026-12-09T21:18:00+05:30",
+  "authorization_status": {
+    "enacted": [
+      "AUTH-01",
+      "AUTH-02",
+      "AUTH-03",
+      "AUTH-04",
+      "AUTH-05"
+    ],
+    "blocked": [
+      "AUTH-06",
+      "AUTH-07",
+      "AUTH-08",
+      "AUTH-09",
+      "AUTH-10",
+      "AUTH-11"
+    ]
+  },
+  "preserved_invariants": {
+    "router_v4": {
+      "path": "commandment_phase2/architecture_investigation/the_commandment_router_v4.py",
+      "size_bytes": 20760,
+      "sha256": "71503b3e22805fffbbc22dfa4558f23d50ab178ca7be58bc4257020b65c65f51"
+    },
+    "decision_log_v56": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log_v56.md",
+      "size_bytes": 423131,
+      "sha256": "177e69aecda8a07a3698e6d7ecd2943353d99877cdad6adfe0f3b83d9777141f"
+    },
+    "manifest_v58": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_manifest_v58.json",
+      "size_bytes": 94050,
+      "sha256": "f38ddd0109f060d332e775befb90500da9300fd8294e6f9b8478160751135e21"
+    },
+    "decision_log_v58": {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log_v58.md",
+      "size_bytes": 426293,
+      "sha256": "e1075c7d5d7ebdcbe7d040569a5757afc51c210fbc0db08f8ba1394867034c98"
+    }
+  },
+  "approved_specifications": {
+    "spec_rev2": {
+      "path": "commandment_phase2/architecture_investigation/ROUTER_V5_CONSOLIDATED_PROPOSED_SPECIFICATION.md",
+      "size_bytes": 42138,
+      "sha256": "676aa050031189c08d97dae6f3168053702f87445efa8071487d0d09b36ff309"
+    },
+    "register_rev2": {
+      "path": "commandment_phase2/architecture_investigation/ROUTER_V5_AMENDMENT_AND_DECISION_REGISTER.md",
+      "size_bytes": 17028,
+      "sha256": "4845c9c33d53dd68408c8515b09635e8c5aac8e0886313aa6b082bf499b16c19"
+    },
+    "correction_report": {
+      "path": "commandment_phase2/architecture_investigation/ROUTER_V5_FINAL_CORRECTION_REPORT.md",
+      "size_bytes": 14050,
+      "sha256": "f36f222aef9f8041d218ad9f7038f48caa9ad3a05d0b2c9b074c8d5e4ccd3a97"
+    }
+  },
+  "router_v5_artifacts": {
+    "the_commandment_router_v5.py": {
+      "path": "commandment_phase2/router_v5/the_commandment_router_v5.py",
+      "size_bytes": 32481,
+      "sha256": "979a8fb7b98bf8916a3cf960918267d3dc6b0a00715f3e72a3ed6a198a40ce4f"
+    },
+    "v5_decomposition.py": {
+      "path": "commandment_phase2/router_v5/v5_decomposition.py",
+      "size_bytes": 8033,
+      "sha256": "83fc7783bcd452d4eb0192bfcc281f910dd7e62223daeca93020c1bccc08c567"
+    },
+    "v5_retrieval.py": {
+      "path": "commandment_phase2/router_v5/v5_retrieval.py",
+      "size_bytes": 10502,
+      "sha256": "7b1c3e33be70a6a45cb5faf279eae02d44eae42874964036ac0e330fa7006699"
+    },
+    "v5_metadata.py": {
+      "path": "commandment_phase2/router_v5/v5_metadata.py",
+      "size_bytes": 15433,
+      "sha256": "e2ca9985b92880f3ef70815904a2d15f9b88d87a2e11fc0b3341aeca61cc0cf1"
+    },
+    "v5_synonyms.py": {
+      "path": "commandment_phase2/router_v5/v5_synonyms.py",
+      "size_bytes": 4067,
+      "sha256": "3dd68fa7e6ee6b16380cfca90da66c92703d784ba89b5c165d112599ee035001"
+    },
+    "v5_experiment_config.json": {
+      "path": "commandment_phase2/router_v5/v5_experiment_config.json",
+      "size_bytes": 3746,
+      "sha256": "b4cc529aef812f9db73c1424b5b0c933ffede8307bdc66c3d7cc491530753df2"
+    },
+    "skill_metadata_router_v5.json": {
+      "path": "commandment_phase2/router_v5/skill_metadata_router_v5.json",
+      "size_bytes": 305842,
+      "sha256": "d1831b347eb0e7406391925e27efcdfbefeadf2d4adef46e480c3225ef3026c6"
+    },
+    "v5_synonyms.json": {
+      "path": "commandment_phase2/router_v5/v5_synonyms.json",
+      "size_bytes": 23905,
+      "sha256": "f5966fa5a8da04e540ac1fd6e889ac72ff2feb8a2a2eb006af0c56523257219f"
+    },
+    "score_router_v5.py": {
+      "path": "commandment_phase2/router_v5/score_router_v5.py",
+      "size_bytes": 12338,
+      "sha256": "778ba57cfc3c0babe220005b61b7f4fda3cadca6c89467efa43c741ee2e935dc"
+    },
+    "benchmark_latency_v5.py": {
+      "path": "commandment_phase2/router_v5/benchmark_latency_v5.py",
+      "size_bytes": 6872,
+      "sha256": "ba3bd48c65be91f73f48d16d8e93e22b61acb4b32d0f60c0ded6ab85d807fffe"
+    },
+    "test_router_v5_synthetic.py": {
+      "path": "commandment_phase2/router_v5/test_router_v5_synthetic.py",
+      "size_bytes": 21316,
+      "sha256": "69fbee95715db94b5272ec0f03aeb72fb8e5799a08359597eba090d77f4e1216"
+    },
+    "ROUTER_V5_IMPLEMENTATION_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_IMPLEMENTATION_REPORT.md",
+      "size_bytes": 11236,
+      "sha256": "1e53e60c4a0122d6f5246ccd1f0edf4895f47c6aedbd9b96bb1a928d66188a18"
+    },
+    "ROUTER_V5_SYNTHETIC_VERIFICATION_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_SYNTHETIC_VERIFICATION_REPORT.md",
+      "size_bytes": 5650,
+      "sha256": "d8fc11ef5b601c93f4049dfcdf6b3b5eafa3df424a1fe4ad674160303df1db7f"
+    },
+    "ROUTER_V5_AUTH06_READINESS_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_AUTH06_READINESS_REPORT.md",
+      "size_bytes": 2792,
+      "sha256": "3edc8bdea9996e412c79ce70830ead7a95dce29133943f553e9b012507e4a449"
+    }
+  }
+}

@@ -1,0 +1,54 @@
+# Bytecode, temp, logs & backup artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.bak
+*.log
+*.tmp
+
+# Secrets, credentials & private agent configuration/transcripts
+.env
+.env.*
+*.key
+*.pem
+*credentials*.json
+*secrets*.json
+.agents/
+.agent-context/
+phase0_spike/hooks.json.bak
+phase0_spike/diagnostics.log
+phase0_spike/test_state.json
+phase0_spike/probe_transcript.py
+
+# Binary export bundles (source & manifests tracked directly)
+*.zip
+
+# Raw prompt/label datasets, predictions, and unauthorized/local telemetry (*.jsonl)
+*.jsonl
+# Preserve ONLY the zero-byte empty TRACK_B_DEV_V1 schema templates
+!commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_prompts.template.jsonl
+!commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_labels.template.jsonl
+
+# Restricted, quarantined, blind, WRITEX, Dev-Extension v1, & internal authoring scratch
+commandment_phase1/phase1_7_confirmation/
+commandment_phase1/blind_confirmation_*
+commandment_phase1/benchmark_v1_5_confirmation_*
+commandment_phase1/build_blind_confirmation_dataset.py
+commandment_phase1/run_blind_confirmation_benchmark.py
+commandment_phase1/validate_confirmation_dataset.py
+commandment_phase1/benchmark_results.json
+commandment_phase1/benchmark_v1_results.json
+commandment_phase1/benchmark_v1_4_results.json
+commandment_phase1/create_dataset.py
+commandment_phase1/retrieval_benchmark.py
+commandment_phase1/retrieval_field_experiment.py
+commandment_phase1/run_phase1_3_evaluation.py
+commandment_phase1/phase1_6_gate_calibration/scratch/
+commandment_phase1/phase1_6_gate_calibration/build_dataset.py
+commandment_phase1/phase1_6_gate_calibration/run_phase1_6_gate_calibration_v1.py
+commandment_phase2/architecture_investigation/annotation_batches/
+commandment_phase2/architecture_investigation/dev_extension_commissioning/
+commandment_phase2/architecture_investigation/dev_extension_handoff/
+commandment_phase2/architecture_investigation/scratch/
+commandment_phase2/architecture_investigation/real_world_corpus_accounting_ledger.json
+commandment_phase2/architecture_investigation/phase2_batch*_adjudication_evidence_*.md

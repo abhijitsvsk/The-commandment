@@ -1,0 +1,57 @@
+{
+  "Pipe_0_tau_10.0": {
+    "config_id": "Pipe_0_tau_10.0",
+    "pipeline_id": "Pipe_0_Baseline",
+    "mean_ms": 1.124,
+    "p50_ms": 0.336,
+    "p95_ms": 2.835,
+    "p99_ms": 16.178,
+    "max_ms": 164.797,
+    "total_wall_s": 9.01,
+    "passes_latency": true
+  },
+  "Pipe_BA_tau_10.0_w_Bypass": {
+    "config_id": "Pipe_BA_tau_10.0_w_Bypass",
+    "pipeline_id": "Pipe_BA_Phrase",
+    "mean_ms": 1.349,
+    "p50_ms": 0.408,
+    "p95_ms": 3.6,
+    "p99_ms": 17.443,
+    "max_ms": 169.434,
+    "total_wall_s": 10.91,
+    "passes_latency": true
+  },
+  "Pipe_BAC_tau_10.0_w_Bypass_Strict": {
+    "config_id": "Pipe_BAC_tau_10.0_w_Bypass_Strict",
+    "pipeline_id": "Pipe_BAC_Provider",
+    "mean_ms": 1.455,
+    "p50_ms": 0.454,
+    "p95_ms": 3.955,
+    "p99_ms": 17.362,
+    "max_ms": 162.556,
+    "total_wall_s": 11.67,
+    "passes_latency": true
+  },
+  "Pipe_BAC_tau_10.0_w_10.0_Strict": {
+    "config_id": "Pipe_BAC_tau_10.0_w_10.0_Strict",
+    "pipeline_id": "Pipe_BAC_Provider",
+    "mean_ms": 1.489,
+    "p50_ms": 0.448,
+    "p95_ms": 3.949,
+    "p99_ms": 18.472,
+    "max_ms": 179.523,
+    "total_wall_s": 11.94,
+    "passes_latency": true
+  },
+  "Pipe_BACD_tau_10.0_Bypass_Strict_cap_2": {
+    "config_id": "Pipe_BACD_tau_10.0_Bypass_Strict_cap_2",
+    "pipeline_id": "Pipe_BACD_Full",
+    "mean_ms": 1.795,
+    "p50_ms": 0.468,
+    "p95_ms": 5.617,
+    "p99_ms": 20.619,
+    "max_ms": 272.694,
+    "total_wall_s": 14.42,
+    "passes_latency": true
+  }
+}

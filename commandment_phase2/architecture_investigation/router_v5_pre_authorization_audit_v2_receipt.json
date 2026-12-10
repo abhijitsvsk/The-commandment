@@ -1,0 +1,21 @@
+{
+  "receipt_type": "DETACHED_ARTIFACT_INTEGRITY_RECEIPT",
+  "status": "VERIFIED_BIT_FOR_BIT",
+  "verification_timestamp": "2026-10-30T10:12:13.137881+05:30",
+  "verified_artifact": {
+    "relative_path": "commandment_phase2/architecture_investigation/router_v5_comprehensive_pre_authorization_audit_v2.md",
+    "byte_size": 45838,
+    "sha256_hash": "fd66714afe44086ba3ce6d2885b58521aa38d84e826f5ac2ce6bc570a0509b96",
+    "artifact_mirror_path": "C:\\Users\\jithu\\.gemini\\antigravity\\brain\\952a07e5-01cb-4374-a72f-5a46e0be084a\\router_v5_comprehensive_pre_authorization_audit_v2.md"
+  },
+  "verification_script": {
+    "relative_path": "commandment_phase2/architecture_investigation/scratch/generate_and_verify_receipt_v2.py",
+    "python_interpreter": "Python 3.14 (Windows AMD64)"
+  },
+  "baseline_checks": {
+    "manifest_v53_unchanged": true,
+    "decision_log_v52_unchanged": true,
+    "router_v4_candidate_unchanged": true,
+    "production_hook_disabled": true
+  }
+}

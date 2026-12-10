@@ -1,0 +1,128 @@
+{
+  "dataset_name": "Commandment Skill Retrieval Benchmark v1",
+  "dataset_version": "1.0.0",
+  "schema_version": "2.0.0",
+  "creation_timestamp": "2026-10-25T00:44:00+05:30",
+  "workspace_path": "d:/Z_shared/Gravity needs/decide",
+  "benchmark_directory": "d:/Z_shared/Gravity needs/decide/commandment_phase1",
+  "summary": {
+    "total_prompts": 30,
+    "splits": {
+      "development": {
+        "file": "labels_dev_gold_v1.jsonl",
+        "prompt_file": "prompts_dev.jsonl",
+        "count": 20,
+        "requirement_classes": {
+          "REQUIRED_SKILL": 16,
+          "NO_SKILL_NEEDED": 2,
+          "AMBIGUOUS_OR_UNCERTAIN": 2
+        },
+        "case_types": {
+          "single_skill": 12,
+          "multi_skill": 2,
+          "no_skill": 2,
+          "ambiguous_intent": 2,
+          "hard_to_retrieve": 3,
+          "duplicate_or_conflict": 1
+        }
+      },
+      "held_out": {
+        "file": "labels_holdout_exploratory_v1.jsonl",
+        "prompt_file": "prompts_holdout.jsonl",
+        "count": 10,
+        "exposure_status": "exploratory_deblinded",
+        "requirement_classes": {
+          "REQUIRED_SKILL": 6,
+          "NO_SKILL_NEEDED": 2,
+          "AMBIGUOUS_OR_UNCERTAIN": 2
+        },
+        "case_types": {
+          "single_skill": 3,
+          "multi_skill": 2,
+          "no_skill": 2,
+          "capability_gap": 1,
+          "context_dependent": 1,
+          "hard_to_retrieve": 1,
+          "duplicate_or_conflict": 1
+        }
+      }
+    }
+  },
+  "file_integrity": {
+    "source_artifacts": {
+      "skill_inventory.json": {
+        "sha256": "6722fedf3388695fe079d2ec5450bc9a168244ff86e30d98c769440e2a284107",
+        "total_skills": 97
+      },
+      "profiles.json": {
+        "sha256": "fd1001c1177741bc74e9bc61d3a38627ad03ce2b17c42645cac6fcd5ea198c1f"
+      },
+      "prompts_dev.jsonl": {
+        "sha256": "73fd2c8d3e61c169c465812df5025123630fd5a22d9179923fa2c130ed2b3517"
+      },
+      "prompts_holdout.jsonl": {
+        "sha256": "7e8c1a037138e2f528d4964d58bd46012b93e1e64c8fdecce83c833da694acd4"
+      }
+    },
+    "historical_artifacts_preserved": {
+      "labels_dev.jsonl": {
+        "sha256": "3979c63233dc0cdaacc9b878b6af3af84dd96b6aca3f759a0bb987fb68e6c5d9"
+      },
+      "labels_holdout.jsonl": {
+        "sha256": "54cb6d18478ac275d304be7fb38786d3c6090b24dcda4805dda5413b690b8e28"
+      },
+      "benchmark_results.json": {
+        "sha256": "92af86bf6a756f3c756b9ec91d2c033b55d5bc41ea5278d453d8a303a257e299"
+      }
+    },
+    "frozen_v1_labels": {
+      "labels_dev_gold_v1.jsonl": {
+        "sha256": "c1a7f72cdd0ccbf16e8c7ec9ec95a50afd7b9cc0d519921b16b8ffd2198a2282",
+        "record_count": 20
+      },
+      "labels_holdout_exploratory_v1.jsonl": {
+        "sha256": "6c9df2b07487bb5eafe4769644ea980f040480de74870b3e84e2a591ae19b79a",
+        "record_count": 10
+      }
+    }
+  },
+  "validation_status": {
+    "all_checks_passed": true,
+    "id_alignment_verified": true,
+    "inventory_reference_resolution": "100% resolved (44 unique referenced canonical skills)",
+    "duplicate_skill_disambiguation": "Recorded and stable (contextguard, retrieving-developer-knowledge)",
+    "scope_incompatibility_verified": true,
+    "historical_preservation_verified": true
+  },
+  "held_out_exposure_status": {
+    "status": "exploratory_deblinded",
+    "rationale": "Model rankings, scores, and candidate outputs were inspected during the Phase 1 audit and label evaluation. Preserved for audit continuity, but not an independent blind confirmation."
+  },
+  "historical_retrieval_configuration": {
+    "reference_implementation": "retrieval_benchmark.py",
+    "retrieval_methods": ["Method A: Exact Term Match", "Method B: BM25 Metadata Only", "Method C: BM25 Metadata + Body", "Method D: BM25 Body + Aliases"],
+    "frozen_decision_threshold": 10.0,
+    "method_d_status": "INVALIDATED_UNBIASED_ESTIMATE",
+    "method_d_invalidation_reason": "ALIAS_DICTIONARY leaked vocabulary ('parking') from held-out prompt HOLD-07."
+  },
+  "known_limitations": [
+    {
+      "issue": "Negative-Control Sample Size",
+      "detail": "The dataset contains only N=2 negative controls in Dev and N=2 in Holdout. Validating a <= 10% false-positive rate with 95% confidence requires at least 29 independent trials with zero errors.",
+      "status": "UNRESOLVED_EVALUATION_REQUIREMENT",
+      "recommendation": "Expand negative-control test set to N >= 29 prior to Phase 2 production router deployment."
+    },
+    {
+      "issue": "Safari Live Inspection Tool Gap (HOLD-06)",
+      "detail": "Zero installed skills provide active Apple Safari debugging capabilities. cookie-debugging and modern-web-guidance provide conceptual guidance only.",
+      "status": "DOCUMENTED_CAPABILITY_GAP",
+      "treatment": "Evaluated under capability-gap diagnostic; conceptual fallback hits do not count as functional tool matches."
+    },
+    {
+      "issue": "De-blinded Held-Out Set",
+      "detail": "The 10 held-out prompts cannot serve as a blind test set.",
+      "status": "CLASSIFIED_AS_EXPLORATORY",
+      "recommendation": "A fresh, unexposed held-out collection must be generated for final system verification in Phase 2."
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "track_b_drr_implementation_manifest_v1",
+  "package_sha256": "2bc313fd34332a03db2cf3e0c9290d9aaa00ab073583daf35a940cabe5742e1d",
+  "artifacts": {
+    "drr_config.json": {
+      "path": "commandment_phase2/track_b_drr/drr_config.json",
+      "bytes": 2460,
+      "sha256": "18c4fb6d47b044895f02b713d90caffd434fe5127aa629221d4fb30d0449d032"
+    },
+    "drr_gate.py": {
+      "path": "commandment_phase2/track_b_drr/drr_gate.py",
+      "bytes": 20317,
+      "sha256": "551fcf2d5b0caf8bb30933279e1c75816f42c471c686975c8aabeab721a44bfc"
+    },
+    "drr_fusion.py": {
+      "path": "commandment_phase2/track_b_drr/drr_fusion.py",
+      "bytes": 8786,
+      "sha256": "2d0a514875474eadfffd07d0f6b9d6088e58700bed3cea45fb3c5b20a5015651"
+    },
+    "drr_router.py": {
+      "path": "commandment_phase2/track_b_drr/drr_router.py",
+      "bytes": 7325,
+      "sha256": "b04998f254b946535d09698f298ba9f3203331c9ec63df13cb5aa41c93e938c6"
+    },
+    "test_drr_b0_b2_synthetic.py": {
+      "path": "commandment_phase2/track_b_drr/test_drr_b0_b2_synthetic.py",
+      "bytes": 16586,
+      "sha256": "fe08f37635a279f7545fe2bdab2530254a467ed1ffefed28f59c0141a3662b98"
+    },
+    "benchmark_smoke_b0_b2.py": {
+      "path": "commandment_phase2/track_b_drr/benchmark_smoke_b0_b2.py",
+      "bytes": 5051,
+      "sha256": "5f4f2231065577aa6af1db659e54129283656e2d8c1572b112b2c6a2e71f3605"
+    },
+    "track_b_authorization_receipt.json": {
+      "path": "commandment_phase2/track_b_drr/track_b_authorization_receipt.json",
+      "bytes": 2676,
+      "sha256": "93d55bc142914d4e058cb5332d7b3ed85675754cd0fcc5b574436d936ccf4e5c"
+    },
+    "DRR_B0_B2_IMPLEMENTATION_REPORT.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_B0_B2_IMPLEMENTATION_REPORT.md",
+      "bytes": 5889,
+      "sha256": "d94b73c655f22ba3df746be6ac7e83965007fc20b1ca127caec167e9a63be3db"
+    },
+    "DRR_SYNTHETIC_VERIFICATION_REPORT.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_SYNTHETIC_VERIFICATION_REPORT.md",
+      "bytes": 6930,
+      "sha256": "b57d31eaa5c9f6d9be5b7b12a3a9cb01cfdfd3462d79ff286c48b15134b5893f"
+    },
+    "DRR_DATA_READINESS_REPORT.md": {
+      "path": "commandment_phase2/track_b_drr/DRR_DATA_READINESS_REPORT.md",
+      "bytes": 3765,
+      "sha256": "35856c5205e2fa054d3f1d05420faf68d9d7cdcf26d60d0345b2efb722854bcb"
+    }
+  },
+  "preserved_invariants": {
+    "v4_router_sha256": "71503b3e22805fffbbc22dfa4558f23d50ab178ca7be58bc4257020b65c65f51",
+    "profiles_97_sha256": "fd1001c1177741bc74e9bc61d3a38627ad03ce2b17c42645cac6fcd5ea198c1f",
+    "v4_meta_sha256": "6204ea03008ba2eafeb6cac2d321c4dfe07a75e7e3e459e4df74b8c9fcc3fa4e",
+    "v5_meta_sha256": "d1831b347eb0e7406391925e27efcdfbefeadf2d4adef46e480c3225ef3026c6",
+    "v5_freeze_manifest_sha256": "4ed04983698e14b5ae6e42a130713fbdcbe2c829204a2de827b99ed2a4c53743",
+    "decision_log_v59_sha256": "b24a55c9e910d9d6e103e84b5ee91a7a9bc8f7e9d1898d28ac8ed6fbb782e267",
+    "calibration_manifest_v61_sha256": "ec3cc8aac435a5e96517b693de1f359912d7c0f72a26b075c1d540ab9a04571e",
+    "hooks_enabled": false
+  }
+}

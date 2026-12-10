@@ -1,0 +1,1434 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "snapshot_id": "the_commandment_phase2_skill_catalog_snapshot_v1",
+  "creation_timestamp": "2026-10-25T11:45:00+00:00",
+  "total_skills": 97,
+  "bm25_configuration": {
+    "k1": 1.2,
+    "b": 0.75,
+    "tokenizer": "regex_unigram_alphanumeric_stopword_filtered",
+    "regex": "\\b[a-zA-Z0-9_-]+\\b",
+    "stopwords_count": 174,
+    "dual_methods": {
+      "Method_B": "Metadata-only unigram BM25",
+      "Method_C": "Full-body unigram BM25"
+    }
+  },
+  "rrf_configuration": {
+    "k": 60,
+    "formula": "1.0 / (60.0 + rank)",
+    "canonical_top_k": 8
+  },
+  "platform_environment": {
+    "os": "Windows 11 AMD64",
+    "python_version": "3.14.0",
+    "workspace_root": "D:\\Z_shared\\Gravity needs\\decide"
+  },
+  "underlying_indexes": {
+    "profiles_json": {
+      "path": "commandment_phase1/profiles.json",
+      "sha256": "fd1001c1177741bc74e9bc61d3a38627ad03ce2b17c42645cac6fcd5ea198c1f",
+      "size_bytes": 314049
+    },
+    "skill_inventory_json": {
+      "path": "commandment_phase1/skill_inventory.json",
+      "sha256": "6722fedf3388695fe079d2ec5450bc9a168244ff86e30d98c769440e2a284107",
+      "size_bytes": 568210
+    }
+  },
+  "skills": [
+    {
+      "skill_id": "contextguard",
+      "name": "contextguard",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\contextguard\\SKILL.md",
+      "source_sha256": "7bac12efd948f5fb7660bf65485f165db6f49749fb2837a3b81fd65769ac70be",
+      "source_size_bytes": 2108,
+      "description": "Global context-window monitor and continuation handoff tool for Google Antigravity. Provides `/contextguard status`, `/contextguard handoff`, and `/contextguard history` to check context usage, view per-chat peak usage history, or prepare a concise new chat continuation summary.",
+      "headings": [
+        "ContextGuard Tool & Workflows",
+        "Available User Commands",
+        "1. View Live Context Status (`/contextguard status`)",
+        "2. View Per-Chat History (`/contextguard history`)",
+        "3. Prepare New Chat Continuation Handoff (`/contextguard handoff`)",
+        "4. Reset Local History (`/contextguard reset`)"
+      ],
+      "metadata_token_count": 36
+    },
+    {
+      "skill_id": "graphify",
+      "name": "graphify",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\graphify\\SKILL.md",
+      "source_sha256": "988c8730885b218ba4ce2cf0d4466b537a5d4b44f7a26faaaa2c4be2af7a05a1",
+      "source_size_bytes": 81858,
+      "description": "any input (code, docs, papers, images) - knowledge graph - clustered communities - HTML + JSON + audit report",
+      "headings": [
+        "/graphify",
+        "Usage",
+        "What graphify is for",
+        "What You Must Do When Invoked",
+        "Step 1 - Ensure graphify is installed",
+        "Detect the correct Python interpreter (handles pipx, venv, system installs)",
+        "Write interpreter path for all subsequent steps (persists across invocations)",
+        "Step 2 - Detect files",
+        "Step 2.5 - Transcribe video / audio files (only if video files detected)",
+        "Step 3 - Extract entities and relationships"
+      ],
+      "metadata_token_count": 20
+    },
+    {
+      "skill_id": "gsd-add-backlog",
+      "name": "gsd-add-backlog",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-add-backlog\\SKILL.md",
+      "source_sha256": "2a76d20de659fece986d17ed5b21a60a7afd05f3167e5db4b1a476ad32c32479",
+      "source_size_bytes": 2157,
+      "description": "Add an idea to the backlog parking lot (999.x numbering)",
+      "headings": [
+        "Backlog",
+        "Phase {NEXT}: {description} (BACKLOG)",
+        "\ud83d\udccb Backlog Item Added"
+      ],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-add-phase",
+      "name": "gsd-add-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-add-phase\\SKILL.md",
+      "source_sha256": "dd2cd9823c83106f04041173df232c8426af396a69360d8dc06d66c865cc6b5c",
+      "source_size_bytes": 1090,
+      "description": "Add phase to end of current milestone in roadmap",
+      "headings": [],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-add-tests",
+      "name": "gsd-add-tests",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-add-tests\\SKILL.md",
+      "source_sha256": "46bcaabcbb20d0e8bd1f36fd69ee2de78d95f2941db42af915934decb972ee77",
+      "source_size_bytes": 1000,
+      "description": "Generate tests for a completed phase based on UAT criteria and implementation",
+      "headings": [],
+      "metadata_token_count": 13
+    },
+    {
+      "skill_id": "gsd-add-todo",
+      "name": "gsd-add-todo",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-add-todo\\SKILL.md",
+      "source_sha256": "953906287e89440e6076ba1a5d485da6436a9e2327a137b3e0412d42be9cc6d5",
+      "source_size_bytes": 1123,
+      "description": "Capture idea or task as todo from current conversation context",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-analyze-dependencies",
+      "name": "gsd-analyze-dependencies",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-analyze-dependencies\\SKILL.md",
+      "source_sha256": "11022127c5c1268da25ed1c788634379429fd523a17a06f5624e3fe6989c6751",
+      "source_size_bytes": 1125,
+      "description": "Analyze phase dependencies and suggest Depends on entries for ROADMAP.md",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-audit-fix",
+      "name": "gsd-audit-fix",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-audit-fix\\SKILL.md",
+      "source_sha256": "783597960f719c14c5c41961e7452220ed38411c98d8fc5c30c994eb27d0c3d5",
+      "source_size_bytes": 813,
+      "description": "Autonomous audit-to-fix pipeline \u2014 find issues, classify, fix, test, commit",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-audit-milestone",
+      "name": "gsd-audit-milestone",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-audit-milestone\\SKILL.md",
+      "source_sha256": "32e834b7dcbaecacf17dbd3dedfadeefc6c1a7a36d82d9e7721ec8a30ef033df",
+      "source_size_bytes": 1145,
+      "description": "Audit milestone completion against original intent before archiving",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-audit-uat",
+      "name": "gsd-audit-uat",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-audit-uat\\SKILL.md",
+      "source_sha256": "116b1e877862ca7bf00a3d70996af25c7e56cb4cea44ead32e4cc5f8b57b82b5",
+      "source_size_bytes": 572,
+      "description": "Cross-phase audit of all outstanding UAT and verification items",
+      "headings": [],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-autonomous",
+      "name": "gsd-autonomous",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-autonomous\\SKILL.md",
+      "source_sha256": "e633719141f2d224120b9381fd82083156fbb51d15173997bfb8e8e5609eb4cb",
+      "source_size_bytes": 1786,
+      "description": "Run all remaining phases autonomously \u2014 discuss\u2192plan\u2192execute per phase",
+      "headings": [],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-check-todos",
+      "name": "gsd-check-todos",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-check-todos\\SKILL.md",
+      "source_sha256": "8d69a3aae71f5b8394f37fb6404b9ac18cf966fa5f2bb264db43ecc3a98bc7cc",
+      "source_size_bytes": 1179,
+      "description": "List pending todos and select one to work on",
+      "headings": [],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-cleanup",
+      "name": "gsd-cleanup",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-cleanup\\SKILL.md",
+      "source_sha256": "3c9c989375797af6cd499a33b4cb15d91851520de3d9bef8e2c1c8bb76b1f6d1",
+      "source_size_bytes": 601,
+      "description": "Archive accumulated phase directories from completed milestones",
+      "headings": [],
+      "metadata_token_count": 8
+    },
+    {
+      "skill_id": "gsd-code-review",
+      "name": "gsd-code-review",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-code-review\\SKILL.md",
+      "source_sha256": "9313e1af7008b2919258dca4b6557eacb8a744ebf55ba7277003b1c33d6d544a",
+      "source_size_bytes": 2339,
+      "description": "Review source files changed during a phase for bugs, security issues, and code quality problems",
+      "headings": [],
+      "metadata_token_count": 16
+    },
+    {
+      "skill_id": "gsd-code-review-fix",
+      "name": "gsd-code-review-fix",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-code-review-fix\\SKILL.md",
+      "source_sha256": "41a1cb96b69c83496f7fde270db35af82f6548750ccd39b5a94b80c173c36c3e",
+      "source_size_bytes": 2032,
+      "description": "Auto-fix issues found by code review in REVIEW.md. Spawns fixer agent, commits each fix atomically, produces REVIEW-FIX.md summary.",
+      "headings": [],
+      "metadata_token_count": 19
+    },
+    {
+      "skill_id": "gsd-complete-milestone",
+      "name": "gsd-complete-milestone",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-complete-milestone\\SKILL.md",
+      "source_sha256": "0ec06a6969273f140fc0389d54b8403ccad093abca119f0d3c254bc79d90be1c",
+      "source_size_bytes": 4437,
+      "description": "Archive completed milestone and prepare for next version",
+      "headings": [
+        "Pre-flight Check"
+      ],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-debug",
+      "name": "gsd-debug",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-debug\\SKILL.md",
+      "source_sha256": "d1c23ca423578ee5ca728c36c4c81585f9b7803c00ce3539aec29107c588f234",
+      "source_size_bytes": 4834,
+      "description": "Systematic debugging with persistent state across context resets",
+      "headings": [
+        "0. Initialize Context",
+        "1. Check Active Sessions",
+        "2. Gather Symptoms (if new issue)",
+        "3. Spawn gsd-debugger Agent",
+        "4. Handle Agent Return",
+        "5. Spawn Continuation Agent (After Checkpoint or \"Fix now\")"
+      ],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-discuss-phase",
+      "name": "gsd-discuss-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-discuss-phase\\SKILL.md",
+      "source_sha256": "5b8b2d0dca5be22910a2e88ff639ba4d32c55053191253a46f29f3cf01778dea",
+      "source_size_bytes": 3027,
+      "description": "Gather phase context through adaptive questioning before planning. Use --auto to skip interactive questions (the agent picks recommended defaults). Use --chain for interactive discuss followed by automatic plan+execute. Use --power for bulk question generation into a file-based UI (answer at your own pace).",
+      "headings": [],
+      "metadata_token_count": 44
+    },
+    {
+      "skill_id": "gsd-do",
+      "name": "gsd-do",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-do\\SKILL.md",
+      "source_sha256": "f70013017e6e7ddecded51493fcdd0c0834eb085a8dcd5fdd55b3cded0e11023",
+      "source_size_bytes": 805,
+      "description": "Route freeform text to the right GSD command automatically",
+      "headings": [],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-docs-update",
+      "name": "gsd-docs-update",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-docs-update\\SKILL.md",
+      "source_sha256": "fa406ed166d05bab9d1b701555ac9904eeb1481306d079b1afe1042cfae1e9f4",
+      "source_size_bytes": 2134,
+      "description": "Generate or update project documentation verified against the codebase",
+      "headings": [],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-execute-phase",
+      "name": "gsd-execute-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-execute-phase\\SKILL.md",
+      "source_sha256": "1eb3526788f6555efe20b954a52b41e66d08da8ed7ad1305dc803161ef66f9c2",
+      "source_size_bytes": 2824,
+      "description": "Execute all plans in a phase with wave-based parallelization",
+      "headings": [],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-explore",
+      "name": "gsd-explore",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-explore\\SKILL.md",
+      "source_sha256": "3f5f9e74609c9df12ef07e55715fb43f0a7dc3556d460e48fea61f5cf7120d2f",
+      "source_size_bytes": 714,
+      "description": "Socratic ideation and idea routing \u2014 think through ideas before committing to plans",
+      "headings": [],
+      "metadata_token_count": 14
+    },
+    {
+      "skill_id": "gsd-fast",
+      "name": "gsd-fast",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-fast\\SKILL.md",
+      "source_sha256": "6a1519439d8af5babe193130be5c5379826c07b5e69259957fce51c131712e0b",
+      "source_size_bytes": 815,
+      "description": "Execute a trivial task inline \u2014 no subagents, no planning overhead",
+      "headings": [],
+      "metadata_token_count": 12
+    },
+    {
+      "skill_id": "gsd-forensics",
+      "name": "gsd-forensics",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-forensics\\SKILL.md",
+      "source_sha256": "f9af351dc5c50f1e4742987fc5971b20ea54231c01aca53aad8232ca8c1fc700",
+      "source_size_bytes": 2288,
+      "description": "Post-mortem investigation for failed GSD workflows \u2014 analyzes git history, artifacts, and state to diagnose what went wrong",
+      "headings": [],
+      "metadata_token_count": 19
+    },
+    {
+      "skill_id": "gsd-health",
+      "name": "gsd-health",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-health\\SKILL.md",
+      "source_sha256": "6eba5c092af339d057b26b6a88e34d5b9613265a40601d82f79eb65fc29d9df0",
+      "source_size_bytes": 570,
+      "description": "Diagnose planning directory health and optionally repair issues",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-help",
+      "name": "gsd-help",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-help\\SKILL.md",
+      "source_sha256": "e88f01f6408ebe81455b4bef45a98aa1d08c0bdd1280ba0a17652bb926a004e6",
+      "source_size_bytes": 619,
+      "description": "Show available GSD commands and usage guide",
+      "headings": [],
+      "metadata_token_count": 8
+    },
+    {
+      "skill_id": "gsd-import",
+      "name": "gsd-import",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-import\\SKILL.md",
+      "source_sha256": "cd5b973885ac91df60d2b13d0001b9d5eb7d155f85da0905a0f06a38d4421df6",
+      "source_size_bytes": 778,
+      "description": "Ingest external plans with conflict detection against project decisions before writing anything.",
+      "headings": [],
+      "metadata_token_count": 13
+    },
+    {
+      "skill_id": "gsd-insert-phase",
+      "name": "gsd-insert-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-insert-phase\\SKILL.md",
+      "source_sha256": "ad695aa71fc7028310c9a5e23b1e17526381953cfc26200273c1924ed0557570",
+      "source_size_bytes": 1017,
+      "description": "Insert urgent work as decimal phase (e.g., 72.1) between existing phases",
+      "headings": [],
+      "metadata_token_count": 12
+    },
+    {
+      "skill_id": "gsd-intel",
+      "name": "gsd-intel",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-intel\\SKILL.md",
+      "source_sha256": "e1ec47907f4a3d7ba6dc5965a9722cce58d84ca69124a29f2fc575170d02d518",
+      "source_size_bytes": 4891,
+      "description": "Query, inspect, or refresh codebase intelligence files in .planning/intel/",
+      "headings": [
+        "Step 0 -- Banner",
+        "Step 1 -- Config Gate",
+        "Step 2 -- Parse Argument",
+        "Step 2a -- Query",
+        "Step 2b -- Status",
+        "Step 2c -- Diff",
+        "Step 3 -- Refresh (Agent Spawn)",
+        "Step 4 -- Post-Refresh Summary",
+        "Anti-Patterns"
+      ],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-join-discord",
+      "name": "gsd-join-discord",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-join-discord\\SKILL.md",
+      "source_sha256": "b67b9c06bc8cd41e4b8e1df21f013e5f4b8aad9d4d712c66e6b6399142600b8a",
+      "source_size_bytes": 397,
+      "description": "Join the GSD Discord community",
+      "headings": [
+        "Join the GSD Discord"
+      ],
+      "metadata_token_count": 6
+    },
+    {
+      "skill_id": "gsd-list-phase-assumptions",
+      "name": "gsd-list-phase-assumptions",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-list-phase-assumptions\\SKILL.md",
+      "source_sha256": "1b24660341766dbbfeb4c022662d357360769ffb00d6cc54424a909359e983dc",
+      "source_size_bytes": 1405,
+      "description": "Surface the agent's assumptions about a phase approach before planning",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-list-workspaces",
+      "name": "gsd-list-workspaces",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-list-workspaces\\SKILL.md",
+      "source_sha256": "a3f5f39837b285f3f5bba603e77150b6d12cc7b1cef97fc95974bc6766bdc17c",
+      "source_size_bytes": 602,
+      "description": "List active GSD workspaces and their status",
+      "headings": [],
+      "metadata_token_count": 8
+    },
+    {
+      "skill_id": "gsd-manager",
+      "name": "gsd-manager",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-manager\\SKILL.md",
+      "source_sha256": "dd784d8b6e6c73e4f879b3c3f4d9ecfa7a3be213fd936d0e127d3c859c82d0db",
+      "source_size_bytes": 1488,
+      "description": "Interactive command center for managing multiple phases from one terminal",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-map-codebase",
+      "name": "gsd-map-codebase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-map-codebase\\SKILL.md",
+      "source_sha256": "e8737582245217615d43e237911d42e4a820eb89ec5d7f6f9fbf8ce0aaf28580",
+      "source_size_bytes": 2461,
+      "description": "Analyze codebase with parallel mapper agents to produce .planning/codebase/ documents",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-milestone-summary",
+      "name": "gsd-milestone-summary",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-milestone-summary\\SKILL.md",
+      "source_sha256": "a497b302d2a5c44430fb2593d6078e8de10d303397894bf9caf2ea41139987b9",
+      "source_size_bytes": 1854,
+      "description": "Generate a comprehensive project summary from milestone artifacts for team onboarding and review",
+      "headings": [],
+      "metadata_token_count": 14
+    },
+    {
+      "skill_id": "gsd-new-milestone",
+      "name": "gsd-new-milestone",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-new-milestone\\SKILL.md",
+      "source_sha256": "4b63cbf32be6607f014b4194573c19cb889b3342b617fc9f80af540312d365ab",
+      "source_size_bytes": 1649,
+      "description": "Start a new milestone cycle \u2014 update PROJECT.md and route to requirements",
+      "headings": [],
+      "metadata_token_count": 13
+    },
+    {
+      "skill_id": "gsd-new-project",
+      "name": "gsd-new-project",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-new-project\\SKILL.md",
+      "source_sha256": "6059d46c8520544bc5c0274a9b00ed324589665a9a0a431589da91ff93990772",
+      "source_size_bytes": 1628,
+      "description": "Initialize a new project with deep context gathering and PROJECT.md",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-new-workspace",
+      "name": "gsd-new-workspace",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-new-workspace\\SKILL.md",
+      "source_sha256": "e21a34293dfada1d0743671785a86ccb1661252696ef8b0a496613227c0337ec",
+      "source_size_bytes": 1641,
+      "description": "Create an isolated workspace with repo copies and independent .planning/",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-next",
+      "name": "gsd-next",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-next\\SKILL.md",
+      "source_sha256": "f6577659f5ce7add25ced006267fa39b8d859ae9064ed5fd6aa090dda72e518e",
+      "source_size_bytes": 744,
+      "description": "Automatically advance to the next logical step in the GSD workflow",
+      "headings": [],
+      "metadata_token_count": 12
+    },
+    {
+      "skill_id": "gsd-note",
+      "name": "gsd-note",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-note\\SKILL.md",
+      "source_sha256": "256128a54d123a1c7c746ee67df1f95e2c6f07106d50a84eba0c38076ecdf3a0",
+      "source_size_bytes": 859,
+      "description": "Zero-friction idea capture. Append, list, or promote notes to todos.",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-pause-work",
+      "name": "gsd-pause-work",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-pause-work\\SKILL.md",
+      "source_sha256": "ef39b5f528a53dadd0c4cb9216ad08db3ca8bca5fa245d9ea907ff9d51791384",
+      "source_size_bytes": 1018,
+      "description": "Create context handoff when pausing work mid-phase",
+      "headings": [],
+      "metadata_token_count": 8
+    },
+    {
+      "skill_id": "gsd-plan-milestone-gaps",
+      "name": "gsd-plan-milestone-gaps",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-plan-milestone-gaps\\SKILL.md",
+      "source_sha256": "7ea885cc769bc36118a804917a1e6d19e7956257d0ee5961edd36548d2212141",
+      "source_size_bytes": 981,
+      "description": "Create phases to close all gaps identified by milestone audit",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-plan-phase",
+      "name": "gsd-plan-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-plan-phase\\SKILL.md",
+      "source_sha256": "b08f3eb49f6e17658703fb0cb59a2a8decc69bab653486f84cfef40a31aef466",
+      "source_size_bytes": 2051,
+      "description": "Create detailed phase plan (PLAN.md) with verification loop",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-plant-seed",
+      "name": "gsd-plant-seed",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-plant-seed\\SKILL.md",
+      "source_sha256": "0da60b31b9490d57b2f44019dff3003a83eea2cb9e65592db2ed9a296fa4b437",
+      "source_size_bytes": 780,
+      "description": "Capture a forward-looking idea with trigger conditions \u2014 surfaces automatically at the right milestone",
+      "headings": [],
+      "metadata_token_count": 15
+    },
+    {
+      "skill_id": "gsd-pr-branch",
+      "name": "gsd-pr-branch",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-pr-branch\\SKILL.md",
+      "source_sha256": "1af8594f071fea026cb86145d633547b3dd9e61c5e8b8717eb3d705c5874c581",
+      "source_size_bytes": 690,
+      "description": "Create a clean PR branch by filtering out .planning/ commits \u2014 ready for code review",
+      "headings": [],
+      "metadata_token_count": 16
+    },
+    {
+      "skill_id": "gsd-profile-user",
+      "name": "gsd-profile-user",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-profile-user\\SKILL.md",
+      "source_sha256": "e3b87b4008258a1c2b01fe39ce7d2662065f2f6c6d2fe184c0be054950ceda1a",
+      "source_size_bytes": 1502,
+      "description": "Generate developer behavioral profile and create Claude-discoverable artifacts",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-progress",
+      "name": "gsd-progress",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-progress\\SKILL.md",
+      "source_sha256": "0cf40083dc4d35c5625b6fb97ae0ec3ba5257778a0a89a9586edb41eb6ab39c5",
+      "source_size_bytes": 674,
+      "description": "Check project progress, show context, and route to next action (execute or plan)",
+      "headings": [],
+      "metadata_token_count": 14
+    },
+    {
+      "skill_id": "gsd-quick",
+      "name": "gsd-quick",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-quick\\SKILL.md",
+      "source_sha256": "1b0330c943574767207791936cad3d9a92fc4dd03c729f6a721c68b52061cd58",
+      "source_size_bytes": 1876,
+      "description": "Execute a quick task with GSD guarantees (atomic commits, state tracking) but skip optional agents",
+      "headings": [],
+      "metadata_token_count": 16
+    },
+    {
+      "skill_id": "gsd-reapply-patches",
+      "name": "gsd-reapply-patches",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-reapply-patches\\SKILL.md",
+      "source_sha256": "42b56de7caa1cc93e111159d9addb5b001e4c20f872aee17e037af4130c4b608",
+      "source_size_bytes": 11083,
+      "description": "Reapply local modifications after a GSD update",
+      "headings": [
+        "Step 1: Detect backed-up patches",
+        "Env overrides first \u2014 covers custom config directories used with --config-dir",
+        "Global install \u2014 detect runtime config directory defaults",
+        "Local install fallback \u2014 check all runtime directories",
+        "Step 2: Determine baseline for three-way comparison",
+        "Option A: Git history (most reliable)",
+        "Option B: Pristine snapshot directory",
+        "Option C: No baseline available (two-way fallback)",
+        "Step 3: Show patch summary",
+        "Local Patches to Reapply"
+      ],
+      "metadata_token_count": 8
+    },
+    {
+      "skill_id": "gsd-remove-phase",
+      "name": "gsd-remove-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-remove-phase\\SKILL.md",
+      "source_sha256": "ec7496058ce808682a6cbffb737d41f059c6b4eb08b9beb61dced3a0f28669f8",
+      "source_size_bytes": 926,
+      "description": "Remove a future phase from roadmap and renumber subsequent phases",
+      "headings": [],
+      "metadata_token_count": 11
+    },
+    {
+      "skill_id": "gsd-remove-workspace",
+      "name": "gsd-remove-workspace",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-remove-workspace\\SKILL.md",
+      "source_sha256": "ebcf35e48748802808dbfa5536be139ffaf6438d398c79207f7982d1beed747b",
+      "source_size_bytes": 710,
+      "description": "Remove a GSD workspace and clean up worktrees",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-research-phase",
+      "name": "gsd-research-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-research-phase\\SKILL.md",
+      "source_sha256": "888d32399d35b1a33db2a5f2d181a2d445dfede9962d1ec0ac9dacd051030e40",
+      "source_size_bytes": 5672,
+      "description": "Research how to implement a phase (standalone - usually use /gsd-plan-phase instead)",
+      "headings": [
+        "0. Initialize Context",
+        "1. Validate Phase",
+        "2. Check Existing Research",
+        "3. Gather Phase Context",
+        "4. Spawn gsd-phase-researcher Agent",
+        "5. Handle Agent Return",
+        "6. Spawn Continuation Agent"
+      ],
+      "metadata_token_count": 13
+    },
+    {
+      "skill_id": "gsd-resume-work",
+      "name": "gsd-resume-work",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-resume-work\\SKILL.md",
+      "source_sha256": "9e933fe7ff35018470fadf59d09b492b8553062f9d1d57a4a7132b4e6dc7f996",
+      "source_size_bytes": 1080,
+      "description": "Resume work from previous session with full context restoration",
+      "headings": [],
+      "metadata_token_count": 10
+    },
+    {
+      "skill_id": "gsd-review",
+      "name": "gsd-review",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-review\\SKILL.md",
+      "source_sha256": "fc9b74bac279456794b64d8b1fcf2141ea1805d9f1c08cb49da3f9a5e51d20a1",
+      "source_size_bytes": 1052,
+      "description": "Request cross-AI peer review of phase plans from external AI CLIs",
+      "headings": [],
+      "metadata_token_count": 12
+    },
+    {
+      "skill_id": "gsd-review-backlog",
+      "name": "gsd-review-backlog",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-review-backlog\\SKILL.md",
+      "source_sha256": "51444aaedf848aca6f6ef4f0700b4135bda4866fae97b01fd61dee9d47cb15c5",
+      "source_size_bytes": 1913,
+      "description": "Review and promote backlog items to active milestone",
+      "headings": [
+        "\ud83d\udccb Backlog Review Complete"
+      ],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-scan",
+      "name": "gsd-scan",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-scan\\SKILL.md",
+      "source_sha256": "28ebf14c24ac8da3a1a9299fab5c5efa73751e69a2caf0ecc2d38f9ced10fe98",
+      "source_size_bytes": 664,
+      "description": "Rapid codebase assessment \u2014 lightweight alternative to /gsd-map-codebase",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-secure-phase",
+      "name": "gsd-secure-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-secure-phase\\SKILL.md",
+      "source_sha256": "37495619e127ab2a7e8fad22690b74720905456acea12ee6358725a8d42f34c8",
+      "source_size_bytes": 725,
+      "description": "Retroactively verify threat mitigations for a completed phase",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-session-report",
+      "name": "gsd-session-report",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-session-report\\SKILL.md",
+      "source_sha256": "f1addf9d89e0c116e53ddc437b65aafe7ede0f0c50f64429bd189f919b4f92b7",
+      "source_size_bytes": 578,
+      "description": "Generate a session report with token usage estimates, work summary, and outcomes",
+      "headings": [],
+      "metadata_token_count": 13
+    },
+    {
+      "skill_id": "gsd-set-profile",
+      "name": "gsd-set-profile",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-set-profile\\SKILL.md",
+      "source_sha256": "a80569eefc93af5a1e44ca96b6dba7519a0424854098d860cd91494e3e2c0678",
+      "source_size_bytes": 300,
+      "description": "Switch model profile for GSD agents (quality/balanced/budget/inherit)",
+      "headings": [],
+      "metadata_token_count": 8
+    },
+    {
+      "skill_id": "gsd-settings",
+      "name": "gsd-settings",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-settings\\SKILL.md",
+      "source_sha256": "7178efd83fd02d6f73fe7fb7e1b47a0e76b496c412f4681d9698a506564e08f7",
+      "source_size_bytes": 964,
+      "description": "Configure GSD workflow toggles and model profile",
+      "headings": [],
+      "metadata_token_count": 8
+    },
+    {
+      "skill_id": "gsd-ship",
+      "name": "gsd-ship",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-ship\\SKILL.md",
+      "source_sha256": "3e439526bb65d23d6cd48a6a1950f04ec356e2b5ab507d90d1921d47b37514cf",
+      "source_size_bytes": 566,
+      "description": "Create PR, run review, and prepare for merge after verification passes",
+      "headings": [],
+      "metadata_token_count": 12
+    },
+    {
+      "skill_id": "gsd-stats",
+      "name": "gsd-stats",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-stats\\SKILL.md",
+      "source_sha256": "3a6f9ec5900b048eca6b602c3440ab578591db6e67e1ac07d99f3e723dfdd28c",
+      "source_size_bytes": 526,
+      "description": "Display project statistics \u2014 phases, plans, requirements, git metrics, and timeline",
+      "headings": [],
+      "metadata_token_count": 12
+    },
+    {
+      "skill_id": "gsd-thread",
+      "name": "gsd-thread",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-thread\\SKILL.md",
+      "source_sha256": "9e477d30c7bf85d616801d7db2aa322f55d01c1d2b86b4c02080309ac00896fa",
+      "source_size_bytes": 3004,
+      "description": "Manage persistent context threads for cross-session work",
+      "headings": [
+        "Active Threads",
+        "Thread: {description}",
+        "Status: OPEN",
+        "Goal",
+        "Context",
+        "References",
+        "Next Steps",
+        "\ud83e\uddf5 Thread Created"
+      ],
+      "metadata_token_count": 8
+    },
+    {
+      "skill_id": "gsd-ui-phase",
+      "name": "gsd-ui-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-ui-phase\\SKILL.md",
+      "source_sha256": "04647f3e96fd13a45b71b8cd241ec1f753605904bfa09ba14a879543d875b28b",
+      "source_size_bytes": 698,
+      "description": "Generate UI design contract (UI-SPEC.md) for frontend phases",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-ui-review",
+      "name": "gsd-ui-review",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-ui-review\\SKILL.md",
+      "source_sha256": "20f4644f491887decc4a3305ed70944e1e1c307ef4e7ecfaecfc7884fc446b1b",
+      "source_size_bytes": 674,
+      "description": "Retroactive 6-pillar visual audit of implemented frontend code",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-undo",
+      "name": "gsd-undo",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-undo\\SKILL.md",
+      "source_sha256": "c937b2ad3ac46c2d1aedb345cc1293ed4553a8c70f3ac25fc72da13f5530b242",
+      "source_size_bytes": 900,
+      "description": "Safe git revert. Roll back phase or plan commits using the phase manifest with dependency checks.",
+      "headings": [],
+      "metadata_token_count": 17
+    },
+    {
+      "skill_id": "gsd-update",
+      "name": "gsd-update",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-update\\SKILL.md",
+      "source_sha256": "f9431eb84c7509dc020b6f0f5b7a660c499e266418cbf51a6df44f955da1d59d",
+      "source_size_bytes": 937,
+      "description": "Update GSD to latest version with changelog display",
+      "headings": [],
+      "metadata_token_count": 9
+    },
+    {
+      "skill_id": "gsd-validate-phase",
+      "name": "gsd-validate-phase",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-validate-phase\\SKILL.md",
+      "source_sha256": "eb4a21a711c5f9a7b5454860bd86847d3bdf3e03852d2b2efb10872c2a5fd33e",
+      "source_size_bytes": 765,
+      "description": "Retroactively audit and fill Nyquist validation gaps for a completed phase",
+      "headings": [],
+      "metadata_token_count": 12
+    },
+    {
+      "skill_id": "gsd-verify-work",
+      "name": "gsd-verify-work",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-verify-work\\SKILL.md",
+      "source_sha256": "a91793f42d0de92a3d013a8e570922efb4cb00c8a3ecaaabe80d607592079010",
+      "source_size_bytes": 1230,
+      "description": "Validate built features through conversational UAT",
+      "headings": [],
+      "metadata_token_count": 7
+    },
+    {
+      "skill_id": "gsd-workstreams",
+      "name": "gsd-workstreams",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\gsd-workstreams\\SKILL.md",
+      "source_sha256": "e19e3f56b37f0d494283dd8e2ab21706e6577de61278984a8d1364a8e2b16ba1",
+      "source_size_bytes": 2467,
+      "description": "Manage parallel workstreams \u2014 list, create, switch, status, progress, complete, and resume",
+      "headings": [
+        "/gsd-workstreams",
+        "Usage",
+        "Subcommands",
+        "Step 1: Parse Subcommand",
+        "Step 2: Execute Operation",
+        "list",
+        "create",
+        "status",
+        "switch",
+        "progress"
+      ],
+      "metadata_token_count": 13
+    },
+    {
+      "skill_id": "reverse-engineer-anything",
+      "name": "reverse-engineer-anything",
+      "category": "global",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\skills\\reverse-engineer-anything\\SKILL.md",
+      "source_sha256": "fbcd39d6abe803cf7aa49c1880815bc8e22ba2af87a23681944f687bb7629eb1",
+      "source_size_bytes": 23523,
+      "description": "Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.",
+      "headings": [
+        "REA",
+        "Connect only when needed",
+        "Route the target first",
+        "Work summary-first",
+        "Plan broader investigations",
+        "Read only the relevant guide",
+        "Finish the task"
+      ],
+      "metadata_token_count": 37
+    },
+    {
+      "skill_id": "agy-customizations",
+      "name": "agy-customizations",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\SKILL.md",
+      "source_sha256": "79c8885e76ce449e82016b37b53dfcc3ff5afefd90a23ea83b24148f41f33fa1",
+      "source_size_bytes": 5465,
+      "description": "Comprehensive guide and reference for the Antigravity Customization System. Use to explain how customizations work, their loading priority, discovery mechanisms, and to guide the creation of skills, rules, plugins, hooks, and MCP servers.",
+      "headings": [
+        "Antigravity Customization System Guide",
+        "Customization Types: Quick Reference",
+        "Customization Discovery and Locations",
+        "Discovery Locations",
+        "Loading Priority and Precedence",
+        "How Customizations are Applied",
+        "Progressive Disclosure (Skills and Rules)",
+        "Deduplication",
+        "Advanced Management: JSON Configs"
+      ],
+      "metadata_token_count": 34
+    },
+    {
+      "skill_id": "antigravity-guide",
+      "name": "antigravity-guide",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\SKILL.md",
+      "source_sha256": "9fc5f6570e91dd792dab582d4e1cc7e7bd25b303c1583c6f118a07ec6bb3dd1d",
+      "source_size_bytes": 3023,
+      "description": "Provides a comprehensive guide, quick reference, and sitemap for Google Antigravity (AGY), including the Antigravity CLI (agy), Antigravity 2.0, Antigravity IDE, Python SDK, slash commands, keybindings, and customizations (skills, rules, MCP, sidecars). Activate this skill when the user asks questions about how to use, configure, or customize Antigravity, AGY, the agy CLI, the Antigravity IDE, or Antigravity 2.0.",
+      "headings": [
+        "Google Antigravity (AGY) Guide & Sitemap",
+        "1. Surfaces Sitemap (Offline Subdocs)",
+        "2. Smart Hybrid Retrieval: When to Fetch Live Docs"
+      ],
+      "metadata_token_count": 59
+    },
+    {
+      "skill_id": "automation",
+      "name": "automation",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\automation\\SKILL.md",
+      "source_sha256": "bce8656ad758575662c2c70c198b52925140adceec65546ed5c3eabe61d78860",
+      "source_size_bytes": 11717,
+      "description": "Interactive guide to design and create a scheduled background automation. Use this skill when the user wants to create an automated or recurring scheduled task (e.g. \"summarize my emails every morning\", \"every Monday send me a to-do list\"). Also triggered by the /automation slash command.",
+      "headings": [
+        "Scheduled Automations",
+        "Quick Start (5-Turn Creation Flow)",
+        "Interactive Creation Workflow",
+        "Turn 1: Ask for the Cadence",
+        "Turn 2: Confirm the Specific Time / Day",
+        "Turn 3: Ask What the Task Should Do",
+        "Step 4: Create `sidecar.json` & Offer a Test Run to Configure Permissions",
+        "1. Translate Schedule & Author Self-Contained Run Prompt",
+        "2. Announce Automation Creation & Write `<configDir>/sidecars/<sidecar-id>/sidecar.json`",
+        "Example `sidecar.json`"
+      ],
+      "metadata_token_count": 46
+    },
+    {
+      "skill_id": "generative_ui",
+      "name": "generative_ui",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\generative_ui\\SKILL.md",
+      "source_sha256": "ce3390af7b2db6d46bb8bfe7a9af3afced9fa26700fb8b7945d3a9ab66fd4830",
+      "source_size_bytes": 5824,
+      "description": "How to render rich interactive HTML widgets inline in the chat or as standalone artifacts. Use this skill when you want to show the user diagrams, data visualizations, interactive controls, educational walkthroughs, or any rich visual content beyond plain text and markdown.",
+      "headings": [
+        "Generative UI",
+        "Workflow",
+        "Constraints & Theming",
+        "Deciding on Placement (Inline vs. Standalone)",
+        "Designing Inline Widgets (Cards & Transparency)",
+        "Sizing Inline Embeds"
+      ],
+      "metadata_token_count": 43
+    },
+    {
+      "skill_id": "migrate-workflows",
+      "name": "migrate-workflows",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\migrate-workflows\\SKILL.md",
+      "source_sha256": "ee8b18d875bba52c024c609f8cbdaf5bbf60396e0f826944c38ce191590cb787",
+      "source_size_bytes": 6039,
+      "description": "Automatically migrate legacy workflows to modern skills across global and workspace configurations. Scans for existing workflows, creates target SKILL.md files, and safely archives old workflow files.",
+      "headings": [
+        "Migrate Workflows to Skills",
+        "Instructions for the Agent",
+        "Step 1: Discover Existing Workflows",
+        "Step 2: Convert Each Workflow to a Skill (Idempotent Execution)",
+        "<Title>",
+        "Step 3: Verify and Confirm"
+      ],
+      "metadata_token_count": 27
+    },
+    {
+      "skill_id": "permissioned-github",
+      "name": "permissioned-github",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\permissioned-github\\SKILL.md",
+      "source_sha256": "5779716732c7a75681aa980c76355ae8b675f881e742b74f93e4be14b4abfc9d",
+      "source_size_bytes": 8293,
+      "description": "Guidelines for interacting with GitHub and request permissions from the user when commands fail due to restrictions in the agent environment.",
+      "headings": [
+        "GitHub Skill",
+        "How to Interact with GitHub",
+        "Asking for Permissions",
+        "Permission Format",
+        "Examples",
+        "Example 1: Creating an Issue",
+        "Example 2: Commenting on a PR",
+        "Example 3: Closing an Issue",
+        "Example 4: Approving a PR",
+        "Example 5: Pushing to an Existing Branch"
+      ],
+      "metadata_token_count": 22
+    },
+    {
+      "skill_id": "plugin",
+      "name": "plugin",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\plugin\\SKILL.md",
+      "source_sha256": "d93af06b31a0d21a72b1245453ef8295e32fea189cc16405ea30f00309044258",
+      "source_size_bytes": 14707,
+      "description": "How to manage and create plugins \u2014 namespaced bundles of skills, agents, rules, MCP servers and hooks that install, enable and disable as a single unit. Use this skill when the user wants to enable, disable, install or uninstall a plugin, when they want to create a new plugin, or when a new customization should be packaged into a plugin rather than left loose. Also triggered by the /plugin slash command. Don't use for the underlying customization system itself \u2014 discovery roots, loading priority, or authoring a standalone skill, agent, rule, hook or MCP server outside a plugin; see the customizations guide skill for those.",
+      "headings": [
+        "Plugins",
+        "Step 0: Preflight and inventory",
+        "Step 1: Decide the kind",
+        "Step 2A: Lifecycle operations",
+        "Enable:",
+        "Disable:",
+        "Step 2B: Decide where the functionality belongs",
+        "Consolidating loose customizations",
+        "Step 3: Author the bundle",
+        "Step 4: Verify and hand back"
+      ],
+      "metadata_token_count": 106
+    },
+    {
+      "skill_id": "run-workflow",
+      "name": "run-workflow",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\run-workflow\\SKILL.md",
+      "source_sha256": "4a524107cb6173d75a54c2a7de3addeb413d7bdb868c8279682ded74672beb1e",
+      "source_size_bytes": 10315,
+      "description": "How to write and run a dynamic workflow script with the `run_workflow` tool: a Python script that orchestrates many agents with `agent`, `parallel`, `pipeline`, and `phase`. Use when a task splits into many independent or staged pieces of agent work (fan out over files, modules, bugs, or review angles, then aggregate), or when the user asks for a workflow. Don't use for a single delegated task (use a subagent) or for legacy workflow files (see migrate-workflows).",
+      "headings": [
+        "Dynamic workflows with `run_workflow`",
+        "Steps",
+        "Script rules",
+        "Primitives",
+        "Agents that keep their context",
+        "Calling tools from the script",
+        "Reading earlier conversation steps",
+        "Behavior to know",
+        "Example"
+      ],
+      "metadata_token_count": 77
+    },
+    {
+      "skill_id": "ui-plugin-navigation",
+      "name": "ui-plugin-navigation",
+      "category": "built-in",
+      "source_path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\ui-plugin-navigation\\SKILL.md",
+      "source_sha256": "79ec8489d201382989061aab44dfd42ad5f586d88621b867bdca90284bd62af5",
+      "source_size_bytes": 3811,
+      "description": "Discover UI plugin panels relevant to the current task and surface a one-click pill in chat to open (toggle) them in the side pane. Use when a running UI plugin's panel would help with what the user is doing, or right after the user enables a new UI plugin pane and a shortcut to open it is handy.",
+      "headings": [
+        "UI Plugin Navigation",
+        "When to surface a pill",
+        "Step 1: Find UI plugin panes and their views",
+        "Step 2: Emit the pill link",
+        "Constraints & Tips"
+      ],
+      "metadata_token_count": 59
+    },
+    {
+      "skill_id": "a11y-debugging",
+      "name": "a11y-debugging",
+      "category": "plugin:chrome-devtools-plugin",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\a11y-debugging\\SKILL.md",
+      "source_sha256": "159587fc580e6112528bedcd89d8c69a52d2fbb54602f10c71d7d5ec8fdbf299",
+      "source_size_bytes": 5888,
+      "description": "Uses Chrome DevTools MCP for accessibility (a11y) debugging and auditing based on web.dev guidelines. Use when testing semantic HTML, ARIA labels, focus states, keyboard navigation, tap targets, and color contrast.",
+      "headings": [
+        "Core Concepts",
+        "Workflow Patterns",
+        "1. Automated Audit (Lighthouse)",
+        "Extract failing audits with their details",
+        "2. Browser Issues & Audits",
+        "3. Semantics & Structure",
+        "4. Labels, Forms & Text Alternatives",
+        "5. Focus & Keyboard Navigation",
+        "6. Tap Targets and Visuals",
+        "7. Color Contrast"
+      ],
+      "metadata_token_count": 31
+    },
+    {
+      "skill_id": "chrome-devtools",
+      "name": "chrome-devtools",
+      "category": "plugin:chrome-devtools-plugin",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\chrome-devtools\\SKILL.md",
+      "source_sha256": "69a65d0276dd2b6a2fff9889d45be154754b7eb589ca019346cdc9319e6439bb",
+      "source_size_bytes": 4351,
+      "description": "Uses Chrome DevTools via MCP for efficient debugging, troubleshooting and browser automation. Use when debugging web pages, automating browser interactions, analyzing performance, or inspecting network requests. This skill does not apply to `--slim` mode (MCP configuration).",
+      "headings": [
+        "Core Concepts",
+        "Workflow Patterns",
+        "Before interacting with a page",
+        "Efficient data retrieval",
+        "Tool selection",
+        "Parallel execution",
+        "Testing an extension",
+        "Troubleshooting"
+      ],
+      "metadata_token_count": 37
+    },
+    {
+      "skill_id": "cookie-debugging",
+      "name": "cookie-debugging",
+      "category": "plugin:chrome-devtools-plugin",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\cookie-debugging\\SKILL.md",
+      "source_sha256": "eeb526491ce5de6f3881301886ed9c5a7fe3bd3f328e81ab39ab63510ccb0c60",
+      "source_size_bytes": 9995,
+      "description": "Uses Chrome DevTools MCP for inspecting, debugging, and testing cookies, session state, authentication issues, and cookie consent compliance. Use when diagnosing 401/403 errors, authentication redirects, session expiration, Cookie/Set-Cookie header issues, cookie banner consent conformance, or third-party cookie/SameSite/Partitioned cookie warnings.",
+      "headings": [
+        "Core Concepts",
+        "HttpOnly vs Client-Side Storage",
+        "Session Strategy: Live Tab vs Isolated Context",
+        "Client-Side Capabilities & Limitations",
+        "Workflow Patterns",
+        "1. Diagnosing Authentication Failures & Redirects (401 / 403)",
+        "2. Cookie Banner & Consent Conformance Testing",
+        "3. Auditing Cookie Security, SameSite & CHIPS (Partitioned Cookies)",
+        "4. Client-Side Cookie Inspection & Manipulation",
+        "Troubleshooting"
+      ],
+      "metadata_token_count": 40
+    },
+    {
+      "skill_id": "debug-optimize-lcp",
+      "name": "debug-optimize-lcp",
+      "category": "plugin:chrome-devtools-plugin",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\debug-optimize-lcp\\SKILL.md",
+      "source_sha256": "8898b35108b12f73cef83a08964ffff0ebfad429389ffd42cb49a423025657ae",
+      "source_size_bytes": 6608,
+      "description": "Guides debugging and optimizing Largest Contentful Paint (LCP) using Chrome DevTools MCP tools. Use this skill whenever the user asks about LCP performance, slow page loads, Core Web Vitals optimization, or wants to understand why their page's main content takes too long to appear. Also use when the user mentions \"largest contentful paint\", \"page load speed\", \"CWV\", or wants to improve how fast their hero image or main content renders.",
+      "headings": [
+        "What is LCP and why it matters",
+        "LCP Subparts Breakdown",
+        "Debugging Workflow",
+        "Step 1: Record a Performance Trace",
+        "Step 2: Analyze LCP Insights",
+        "Step 3: Identify the LCP Element",
+        "Step 4: Check the Network Waterfall",
+        "Step 5: Inspect HTML for Common Issues",
+        "Optimization Strategies",
+        "1. Eliminate Resource Load Delay (target: <10%)"
+      ],
+      "metadata_token_count": 71
+    },
+    {
+      "skill_id": "memory-leak-debugging",
+      "name": "memory-leak-debugging",
+      "category": "plugin:chrome-devtools-plugin",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\memory-leak-debugging\\SKILL.md",
+      "source_sha256": "895127ac55a3f2c4e0ca9be496e84165eee6408637c2bcc5516d69170a8de80e",
+      "source_size_bytes": 4348,
+      "description": "Diagnoses and resolves memory leaks in JavaScript/Node.js applications. Use when a user reports high memory usage, OOM errors, or wants to capture, compare, or inspect heap snapshots with Chrome DevTools MCP memory tools.",
+      "headings": [
+        "Memory Leak Debugging",
+        "Prerequisites",
+        "Core Principles",
+        "Workflows",
+        "1. Capturing Snapshots",
+        "2. Comparing Snapshots",
+        "3. Inspecting Retainers and Dominator Chains",
+        "4. Advanced Analysis and Categorized Filters"
+      ],
+      "metadata_token_count": 34
+    },
+    {
+      "skill_id": "troubleshooting",
+      "name": "troubleshooting",
+      "category": "plugin:chrome-devtools-plugin",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\chrome-devtools-plugin\\skills\\troubleshooting\\SKILL.md",
+      "source_sha256": "e534a7845f71cd4c1843d92da3002716af917821b95877bc8e8555d17267e30e",
+      "source_size_bytes": 7031,
+      "description": "Uses Chrome DevTools MCP and documentation to troubleshoot connection and target issues. Trigger this skill when list_pages, new_page, or navigate_page fail, or when the server initialization fails.",
+      "headings": [
+        "Troubleshooting Wizard",
+        "Step 1: Find and Read Configuration",
+        "Step 2: Triage Common Connection Errors",
+        "Error: `Could not find DevToolsActivePort`",
+        "Symptom: Server starts but creates a new empty profile",
+        "Symptom: Missing Tools / Only 9 tools available",
+        "Symptom: Extension tools are missing or extensions fail to load",
+        "Other Common Errors",
+        "Step 3: Read Known Issues",
+        "Step 4: Formulate a Configuration"
+      ],
+      "metadata_token_count": 28
+    },
+    {
+      "skill_id": "contextguard",
+      "name": "contextguard",
+      "category": "plugin:contextguard",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\contextguard\\skills\\contextguard\\SKILL.md",
+      "source_sha256": "7d0a59faf7d88ea2484e94d6d9755e82e0399210ed7fbbfc515161ea2ec3ac9c",
+      "source_size_bytes": 2076,
+      "description": "Global context-window monitor and doodle-styled continuation handoff tool for Google Antigravity. Provides `/contextguard status`, `/contextguard refresh`, `/contextguard handoff`, and `/contextguard history` to check context usage with a black doodle UI, trigger manual telemetry refresh, or prepare a continuation handoff.",
+      "headings": [
+        "ContextGuard ~ Native Antigravity Plugin",
+        "Active Tab Switch Detection Architecture",
+        "Slash Commands"
+      ],
+      "metadata_token_count": 40
+    },
+    {
+      "skill_id": "google-antigravity-sdk",
+      "name": "google-antigravity-sdk",
+      "category": "plugin:google-antigravity-sdk",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-antigravity-sdk\\skills\\google-antigravity-sdk\\SKILL.md",
+      "source_sha256": "6bdbe182a6eb6e0a1d0b2f0702cbcb98b6acecd3b8360c69e7dcc18ea8aeda8b",
+      "source_size_bytes": 8288,
+      "description": "Design, implement, and debug autonomous AI agents and multi-agent systems using the Google Antigravity (AGY) SDK. ACTIVATE this skill when the user wants to create, configure, or orchestrate Google Antigravity agents.",
+      "headings": [
+        "Google Antigravity SDK",
+        "Installation & Setup",
+        "Routing Table",
+        "References",
+        "Examples"
+      ],
+      "metadata_token_count": 32
+    },
+    {
+      "skill_id": "finding-google-skills",
+      "name": "finding-google-skills",
+      "category": "plugin:google-cloud-developer",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\finding-google-skills\\SKILL.md",
+      "source_sha256": "8b44ec77a39e0ef0bb428ae6dc646d61edd9d0ceac749e7be8175108991cf8c1",
+      "source_size_bytes": 6842,
+      "description": "Google platform decision and setup guidance, loaded on demand from Google's skill catalog. Use when a developer is choosing or setting up part of their stack, such as where to run a service, a database, storage, messaging, authentication, analytics, ads, or AI model serving, and a Google product is a reasonable candidate - whether or not a vendor is named - or when a request names a Google product or API. Brings in the matching Google skill so the answer can weigh Google options, their trade-offs, and when they are not the right fit. Skip when the stack is already settled on another provider and no Google product is named, or the task involves no platform choice.",
+      "headings": [
+        "Google Skill Finder",
+        "Workflow",
+        "Rules",
+        "When the fetch fails"
+      ],
+      "metadata_token_count": 118
+    },
+    {
+      "skill_id": "gcloud",
+      "name": "gcloud",
+      "category": "plugin:google-cloud-developer",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\gcloud\\SKILL.md",
+      "source_sha256": "82e3f0dc8ad8bb75608dd81b59033771ec8b4cb28f3c428fe118f4a9830a4477",
+      "source_size_bytes": 14601,
+      "description": "Provides safety-critical validation, guardrails, and data reduction for gcloud CLI operations across Google Cloud Platform (GCP) services and infrastructure. Use when planning, generating, constructing, proposing, describing, or executing any gcloud CLI commands - including when answering questions about gcloud syntax, or formatting flags. Don't use when writing Google Cloud client library code or raw REST/gRPC API requests.",
+      "headings": [
+        "gcloud CLI Skill for AI Agents",
+        "Attribution",
+        "Execution Modes",
+        "Core Principles",
+        "1. Explicit Command Validation (Mandatory)",
+        "2. Data Reduction Strategies (Mandatory)",
+        "3. Execution Constraints",
+        "4. Project and Location Scoping (Critical)",
+        "Safety & Guardrails",
+        "Prohibited Operations (Denylist)"
+      ],
+      "metadata_token_count": 58
+    },
+    {
+      "skill_id": "google-cloud-recipe-auth",
+      "name": "google-cloud-recipe-auth",
+      "category": "plugin:google-cloud-developer",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\google-cloud-recipe-auth\\SKILL.md",
+      "source_sha256": "3415b14510b1b32a25a04233d2e81b2c8f4a923e4a40486f5b6fe5a4439afa54",
+      "source_size_bytes": 12754,
+      "description": "Provides expert guidance on Identity and Access Management (IAM) and authenticating and authorizing to Google Cloud services and APIs, covering human users, service identities, Application Default Credentials (ADC), and best practices for secure access.",
+      "headings": [
+        "Authenticating and Authorizing to Google Cloud (IAM)",
+        "Attribution",
+        "Authentication",
+        "Clarifying Questions for the Agent",
+        "Human Authentication",
+        "Types of User Identities",
+        "Methods of Access for Developers and Administrators",
+        "For End-Users and Customers",
+        "Service-to-Service Authentication",
+        "Service Accounts and Service Agents"
+      ],
+      "metadata_token_count": 35
+    },
+    {
+      "skill_id": "google-cloud-recipe-onboarding",
+      "name": "google-cloud-recipe-onboarding",
+      "category": "plugin:google-cloud-developer",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\google-cloud-recipe-onboarding\\SKILL.md",
+      "source_sha256": "f922dea42e381cad35279bf39432e2371abaf009255183e7340e4703f8ab5b61",
+      "source_size_bytes": 13098,
+      "description": "Guides a developer's first steps on Google Cloud, covering account creation, billing setup, project management, and deploying a first resource. Use when a new developer wants to initialize their first Google Cloud project, configure billing, and verify deployment. Don't use for enterprise organization setup (use Google Cloud Setup guided flow for that instead). Don't use for complex multi-project architectures.",
+      "headings": [
+        "Onboarding to Google Cloud",
+        "Attribution",
+        "Overview",
+        "Prerequisites",
+        "Steps",
+        "Section 1: Verify Host Tooling Setup",
+        "Section 2: Authenticate and Route Session",
+        "Section 3: Select or Instantiate Your Google Cloud Project",
+        "Section 4: Verify and Link Billing",
+        "Section 5: Skill Chaining (Spend Controls & Workloads)"
+      ],
+      "metadata_token_count": 60
+    },
+    {
+      "skill_id": "retrieving-developer-knowledge",
+      "name": "retrieving-developer-knowledge",
+      "category": "plugin:google-cloud-developer",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-cloud-developer\\skills\\retrieving-developer-knowledge\\SKILL.md",
+      "source_sha256": "d76d050b26bc7d0a319c603d081d4c6522ba911d6e1c4978e0cc6f7013ccc9ac",
+      "source_size_bytes": 8164,
+      "description": "Searches, retrieves, and synthesizes official Google developer documentation across Google Cloud, AI/Gemini, Android, Chrome, Web, Flutter, Go, Firebase, and other Google developer platforms. Integrates with the Developer Knowledge MCP server (search_documents, get_documents, answer_query) or the Developer Knowledge REST API fallback. Use when searching for gcloud CLI commands, API syntax, IAM permissions, official documentation, architectural comparisons, or product choice overviews. Don't use for local filesystem lookups or non-Google documentation.",
+      "headings": [
+        "Google Developer Knowledge",
+        "Workflow",
+        "Tool Selection & Usage",
+        "1. Developer Knowledge MCP Tools (Preferred)",
+        "2. REST API Fallback",
+        "Synthesis & Output Guidelines",
+        "References"
+      ],
+      "metadata_token_count": 69
+    },
+    {
+      "skill_id": "retrieving-developer-knowledge",
+      "name": "retrieving-developer-knowledge",
+      "category": "plugin:google-developer-knowledge",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\google-developer-knowledge\\skills\\retrieving-developer-knowledge\\SKILL.md",
+      "source_sha256": "d76d050b26bc7d0a319c603d081d4c6522ba911d6e1c4978e0cc6f7013ccc9ac",
+      "source_size_bytes": 8164,
+      "description": "Searches, retrieves, and synthesizes official Google developer documentation across Google Cloud, AI/Gemini, Android, Chrome, Web, Flutter, Go, Firebase, and other Google developer platforms. Integrates with the Developer Knowledge MCP server (search_documents, get_documents, answer_query) or the Developer Knowledge REST API fallback. Use when searching for gcloud CLI commands, API syntax, IAM permissions, official documentation, architectural comparisons, or product choice overviews. Don't use for local filesystem lookups or non-Google documentation.",
+      "headings": [
+        "Google Developer Knowledge",
+        "Workflow",
+        "Tool Selection & Usage",
+        "1. Developer Knowledge MCP Tools (Preferred)",
+        "2. REST API Fallback",
+        "Synthesis & Output Guidelines",
+        "References"
+      ],
+      "metadata_token_count": 69
+    },
+    {
+      "skill_id": "gsheets",
+      "name": "gsheets",
+      "category": "plugin:gsheets",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\gsheets\\skills\\gsheets\\SKILL.md",
+      "source_sha256": "c8f20dff6d6f4438cdea9fdece8ac47e85e1fca0f909e7b4abc347a7b6138c59",
+      "source_size_bytes": 20983,
+      "description": "Read, write, format, and manage Google Sheets. Use when the user shares a sheets.google.com or docs.google.com/spreadsheets URL, asks to read or summarize spreadsheet data, wants cells written, formatted, sorted, merged, or validated, wants rows/columns inserted or deleted, wants charts, pivot tables, or tables added, wants CSV imported, or wants a spreadsheet created, copied, shared, or exported. Don't use for Google Docs, Slides, or Drive file management.",
+      "headings": [
+        "Google Sheets",
+        "Setup and Authentication",
+        "Windows (PowerShell)",
+        "Usage",
+        "Recipes",
+        "Commands",
+        "Tips",
+        "Global Flags"
+      ],
+      "metadata_token_count": 67
+    },
+    {
+      "skill_id": "chrome-extensions",
+      "name": "chrome-extensions",
+      "category": "plugin:modern-web-guidance-plugin",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\modern-web-guidance-plugin\\skills\\chrome-extensions\\SKILL.md",
+      "source_sha256": "c67d9e4ba9da93ed0da8b0147235e5890aa24e659548f65b7765c5af0a470c3f",
+      "source_size_bytes": 26456,
+      "description": "Build and publish Chrome Extensions using Manifest V3 best practices. Use this skill whenever the user asks to create, modify, debug, or understand Chrome browser extensions, add-ons, or anything involving the Chrome Extensions API. Trigger on mentions of: 'Chrome extension', 'browser extension', 'manifest.json', 'content script', 'service worker' (in browser context), 'popup' (in browser extension context), 'side panel', 'chrome.* API', 'declarativeNetRequest', 'omnibox', 'context menu' (in extension context), 'userScripts', 'user script', 'script manager', or any request to build functionality that integrates with the Chrome browser UI. Also trigger for publishing to the Chrome Web Store: 'publish extension', preparing an extension for publishing, responding to a review rejection, writing permission justifications, or drafting a privacy policy.",
+      "headings": [
+        "Chrome Extensions",
+        "Part 1 \u2014 Building Extensions",
+        "Mandatory Rules",
+        "1. Icons: only reference files you create \u2014 or omit icons entirely",
+        "2. Side panel: you MUST provide a way to open it",
+        "3. Code execution: sandboxed iframes ONLY",
+        "4. `tab.url` requires the `tabs` permission",
+        "5. Always use async/await \u2014 never `.then()` chains",
+        "6. Content scripts: don't block the main thread",
+        "7. Service workers are ephemeral \u2014 never store state in variables"
+      ],
+      "metadata_token_count": 114
+    },
+    {
+      "skill_id": "modern-web-guidance",
+      "name": "modern-web-guidance",
+      "category": "plugin:modern-web-guidance-plugin",
+      "source_path": "C:\\Users\\jithu\\.gemini\\config\\plugins\\modern-web-guidance-plugin\\skills\\modern-web-guidance\\SKILL.md",
+      "source_sha256": "ec8ed55887d2a754511331d4ec5b954c23caf81221952c3a7517e90a23b36e57",
+      "source_size_bytes": 9832,
+      "description": "Search tool for modern web development best practices. MANDATORY: Execute FIRST for all HTML/CSS and clientside JS tasks. Do NOT skip \u2014 web APIs evolve rapidly and training weights contain obsolete patterns.  Trigger immediately for: - UI/Layout: Modals/dialogs/popovers, tables, dark mode, anchor positioning, container queries, `:has()`, etc. - Scroll/Motion: View Transitions, Scroll-driven animations, parallax/reveals, etc. - Performance: CWV (LCP, INP), content-visibility, Fetch Priority, image optimization, etc. - System/APIs: Security, passkeys, HTML sanitization, Web Components, dates/timezones, Built-in AI, WebAssembly, etc. - Frameworks: Standard HTML/CSS/DOM in React, Vue, Angular, etc. - General Frontend: Forms, validation (`:user-valid`), autofill, accessibility, custom selects, scrollbars, etc.  DO NOT trigger for: - Backend: SQL, ORMs, API routes, etc. - Infra/Scripts: CI/CD, Docker, Actions, Python/Go, Git, etc. - Tooling/Trivial: Vite, tsconfig, ESLint, tests, copy/renames, 3P docs, etc.",
+      "headings": [
+        "Modern Web Guidance",
+        "When to use",
+        "Usage Instructions",
+        "Step 1. Search Use Cases",
+        "Step 2. Retrieve Best Practices",
+        "Step 3. Verify Guidance Compliance",
+        "Step 4. Disclose Skill Usage",
+        "Using npx / pnpx",
+        "Guidelines",
+        "Interpreting Browser Support & Fallbacks"
+      ],
+      "metadata_token_count": 130
+    }
+  ]
+}

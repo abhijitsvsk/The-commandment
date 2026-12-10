@@ -1,0 +1,37 @@
+{
+  "schema_version": "track_b_dev_v1_dataset_manifest_v1",
+  "dataset_name": "TRACK_B_DEV_V1",
+  "status": "TEMPLATE_UNSEALED",
+  "canonical_catalog_sha256": "6204ea03008ba2eafeb6cac2d321c4dfe07a75e7e3e459e4df74b8c9fcc3fa4e",
+  "prompts_file": {
+    "path": "commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_prompts.template.jsonl",
+    "bytes": 0,
+    "sha256": "PENDING_AUTHORING",
+    "record_count": 0
+  },
+  "labels_file": {
+    "path": "commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_labels.template.jsonl",
+    "bytes": 0,
+    "sha256": "PENDING_AUTHORING",
+    "record_count": 0
+  },
+  "expected_counts": {
+    "total": 400,
+    "negative_ordinary": 60,
+    "negative_hard_technical": 60,
+    "required_single": 100,
+    "required_multi": 100,
+    "required_multi_three_plus_tasks_min": 40,
+    "capability_gap": 50,
+    "cross_provider_edge": 30
+  },
+  "duplicate_policy": {
+    "exact_normalized_allowed": false,
+    "trigram_jaccard_review_threshold": 0.8
+  },
+  "quarantine_attestation": {
+    "dev_extension_v1_accessed": false,
+    "confirmation_suites_accessed": false,
+    "historical_dev_only_allowlist": true
+  }
+}

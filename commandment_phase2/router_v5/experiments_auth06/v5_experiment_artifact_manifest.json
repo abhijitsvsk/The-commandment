@@ -1,0 +1,139 @@
+{
+  "manifest_id": "router_v5_auth06_experiment_artifact_manifest_v1",
+  "created_at": "2026-12-09T21:31:30+05:30",
+  "authorization_basis": "AUTH-06 (Decision Log v59, Manifest v61)",
+  "dev_pool_dataset_hashes": {
+    "phase2_tuning_prompts_frozen_v1.jsonl": "1a8f8239c18d8e7a2c4fda7871e3260ba685865e5eb6ba78f037121441b62a70",
+    "phase2_tuning_labels_final_v1.jsonl": "46db81fa3b198839f0cf64daa3158f6b14082abd57aa2b9dea350d3ac3f7ed2c",
+    "development_diagnostic_prompts_v1.jsonl": "4e48b02b4aa985c4d76c57eb4531bf6749d1750b335087b6f97df9a22169f530",
+    "development_diagnostic_labels_v1.jsonl": "baab8dfc376aad7b014894ebf0f4e4e9b107443f438f6e78da29742a8ec1575f",
+    "development_diagnostic_prompts_v2.jsonl": "155b57baef408a20344b5d5d6eed547bddf338f11c62dffd5a79c3ce0f472b12",
+    "development_diagnostic_labels_v2.jsonl": "42e9e5a281813d8158f2c457eec074f968f26905ba3db7a031199822442c9741",
+    "development_validation_prompts_v1.jsonl": "91cbe0d4d32a56aba3bc137a335f02d55dd6c7352d80c4820875cde8754b6481",
+    "development_validation_labels_v1.jsonl": "0cb8addf25395bfc25af33b15db00711c75e6469f0b5b5f7ef05d28fbf023724"
+  },
+  "reports_and_runner": {
+    "run_router_v5_dev_experiments.py": {
+      "path": "commandment_phase2/router_v5/run_router_v5_dev_experiments.py",
+      "size_bytes": 22190,
+      "sha256": "657358069ca8a23ac8b108162d011e1effe785f6b7233b9e285211bbecb1bd3f"
+    },
+    "candidate_freeze_manifest_v5.json": {
+      "path": "commandment_phase2/router_v5/candidate_freeze_manifest_v5.json",
+      "size_bytes": 3427,
+      "sha256": "4ed04983698e14b5ae6e42a130713fbdcbe2c829204a2de827b99ed2a4c53743"
+    },
+    "ROUTER_V5_E0_BASELINE_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_E0_BASELINE_REPORT.md",
+      "size_bytes": 4146,
+      "sha256": "0f5ffa407093fd77b77a89140f0fabbab7575a1c67f6e02c0dd7b3c612e18b7a"
+    },
+    "ROUTER_V5_E1_E4_ABLATION_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_E1_E4_ABLATION_REPORT.md",
+      "size_bytes": 6047,
+      "sha256": "b48ef24c54f377b806c2dae76dcf4ebf49a9a05f7ece84fdecad0b5715ec474c"
+    },
+    "ROUTER_V5_E5_COMPOSITE_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_E5_COMPOSITE_REPORT.md",
+      "size_bytes": 2870,
+      "sha256": "4134d0c75476700476eabcfd4bcee198f260e80a7be5943b919f93a5233d1021"
+    },
+    "ROUTER_V5_E6_GATE_CALIBRATION_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_E6_GATE_CALIBRATION_REPORT.md",
+      "size_bytes": 3594,
+      "sha256": "a08ec303cdefab5c0a5f55d26b2826069deb839cb35355a1355c9c76101bb809"
+    },
+    "ROUTER_V5_DEVELOPMENT_EXPERIMENT_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_DEVELOPMENT_EXPERIMENT_REPORT.md",
+      "size_bytes": 6557,
+      "sha256": "bf71cc078d78a0e7075f000ccbb30bf2a8bf3ec2a42f8ffcbbae3ade790e6d38"
+    },
+    "ROUTER_V5_AUTH07_READINESS_REPORT.md": {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_AUTH07_READINESS_REPORT.md",
+      "size_bytes": 3029,
+      "sha256": "0c64941da4cc07db2bf16daf0f755f37e1c609412022ed50f63cb7ee72312b3b"
+    }
+  },
+  "experiment_outputs_and_telemetry": {
+    "router_v5_auth06_experiment_results.json": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/router_v5_auth06_experiment_results.json",
+      "size_bytes": 189332,
+      "sha256": "568a296e6481ff2b3d619c2e2e5bf558c9800127699a636c65f725f8a76461f8"
+    },
+    "run_auth06_execution_log.txt": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/run_auth06_execution_log.txt",
+      "size_bytes": 2075,
+      "sha256": "bef600becff903fe26d94b2826ea47f86425063a321c5da0e45cab9726cbb3e4"
+    },
+    "telemetry_E0_baseline.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E0_baseline.jsonl",
+      "size_bytes": 1087980,
+      "sha256": "ecdc00c83375ed4bb4d5e0d6adf6e4bb04fc1f26b0b570688050828672ac7cf8"
+    },
+    "telemetry_E1_metadata.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E1_metadata.jsonl",
+      "size_bytes": 1129229,
+      "sha256": "d2f549e0c2e1c57e92b0e29e7703403ea57962f530b850537d39c83fc1129967"
+    },
+    "telemetry_E2_synonyms.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E2_synonyms.jsonl",
+      "size_bytes": 1117706,
+      "sha256": "7c1048a334ca9bef014cb062351993421b1b5ba4100728f3da673e99fff2b41f"
+    },
+    "telemetry_E3_nmarrf_w_0_5.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_0_5.jsonl",
+      "size_bytes": 1085783,
+      "sha256": "64fc481fc30b5dab01670ae924a1bcea642cbb6ae254853dee6eeeb68c1870c0"
+    },
+    "telemetry_E3_nmarrf_w_0_8.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_0_8.jsonl",
+      "size_bytes": 1085799,
+      "sha256": "722bf88ae673e7229efd02a416131e1b91b76241d1df45a48137594de575776d"
+    },
+    "telemetry_E3_nmarrf_w_1_0.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E3_nmarrf_w_1_0.jsonl",
+      "size_bytes": 1085747,
+      "sha256": "2ec19cf530afdfa2abda891edd9ea1873cd8e639c6e8ebb8af2d37d5dc0d25e8"
+    },
+    "telemetry_E4_hierarchy.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E4_hierarchy.jsonl",
+      "size_bytes": 816125,
+      "sha256": "cb2314d5af9b5feac40d19237967c65c7d836023205a177a47ba18cf99ac1ff1"
+    },
+    "telemetry_E5_step_E-1.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E5_step_E-1.jsonl",
+      "size_bytes": 1129229,
+      "sha256": "d2f549e0c2e1c57e92b0e29e7703403ea57962f530b850537d39c83fc1129967"
+    },
+    "telemetry_E6_tau_7_5_full_12_0.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_7_5_full_12_0.jsonl",
+      "size_bytes": 1132540,
+      "sha256": "277e60de17883dccf3b4f5b53412dd0a5a748f79a8abc502a466d9044d923431"
+    },
+    "telemetry_E6_tau_7_5_full_8_0.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_7_5_full_8_0.jsonl",
+      "size_bytes": 1135977,
+      "sha256": "874bb501688a7eb5c591e0763965f9f7199b333a4dfd806f273c080d768d922f"
+    },
+    "telemetry_E6_tau_8_0_full_12_0.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_8_0_full_12_0.jsonl",
+      "size_bytes": 1131035,
+      "sha256": "3ca21923953118cc35c9d9549acc6663e08f12a0bb901306d7ad3f78558b7ef2"
+    },
+    "telemetry_E6_tau_8_0_full_8_0.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_8_0_full_8_0.jsonl",
+      "size_bytes": 1134472,
+      "sha256": "0cab1aa10108bea114ab3a0f1ff25af6815ba35cba11bce0c4b003fbd1817f4d"
+    },
+    "telemetry_E6_tau_9_0_full_12_0.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_9_0_full_12_0.jsonl",
+      "size_bytes": 1129229,
+      "sha256": "d2f549e0c2e1c57e92b0e29e7703403ea57962f530b850537d39c83fc1129967"
+    },
+    "telemetry_E6_tau_9_0_full_8_0.jsonl": {
+      "path": "commandment_phase2/router_v5/experiments_auth06/telemetry_E6_tau_9_0_full_8_0.jsonl",
+      "size_bytes": 1133616,
+      "sha256": "9ca57537d8f589a1a69e1e3ababb985c108704c327ac86ddc4c0f8b60657535c"
+    }
+  }
+}

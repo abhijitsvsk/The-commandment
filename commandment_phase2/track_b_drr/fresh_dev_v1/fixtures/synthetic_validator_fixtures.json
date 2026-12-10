@@ -1,0 +1,41 @@
+{
+  "_purpose": "Purely synthetic dummy schema fixtures for unit-testing validate_track_b_dev_v1.py. Zero real tasks or historical/restricted data.",
+  "valid_pair": {
+    "prompt": {
+      "id": "TBDEV1-MLT-001",
+      "dataset": "TRACK_B_DEV_V1",
+      "primary_partition": "REQUIRED_MULTI",
+      "negative_subtype": "NONE",
+      "task_count": 3,
+      "scenario_group": "synth_fixture_group_01",
+      "author_id": "synth_author_01",
+      "source_provenance": "synthetic unit test fixture alpha",
+      "author_rationale": "synthetic 3-task placeholder fixture",
+      "prompt": "synthetic alpha workflow first step second step third step case 001"
+    },
+    "label": {
+      "id": "TBDEV1-MLT-001",
+      "dataset": "TRACK_B_DEV_V1",
+      "primary_partition": "REQUIRED_MULTI",
+      "negative_subtype": "NONE",
+      "task_count": 3,
+      "required_skill_ids": ["a11y-debugging", "automation"],
+      "acceptable_alternatives": ["chrome-devtools"],
+      "annotator_a": {
+        "annotator_id": "synth_ann_a",
+        "primary_partition": "REQUIRED_MULTI",
+        "required_skill_ids": ["a11y-debugging", "automation"],
+        "ambiguity_flag": false
+      },
+      "annotator_b": {
+        "annotator_id": "synth_ann_b",
+        "primary_partition": "REQUIRED_MULTI",
+        "required_skill_ids": ["a11y-debugging", "automation"],
+        "ambiguity_flag": false
+      },
+      "adjudicator_status": "AGREE_UNANIMOUS",
+      "ambiguity_flag": false,
+      "rationale": "synthetic agreement fixture for validator unit test"
+    }
+  }
+}

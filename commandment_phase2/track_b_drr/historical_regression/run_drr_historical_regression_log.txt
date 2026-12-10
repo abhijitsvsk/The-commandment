@@ -1,0 +1,10 @@
+DRR_HISTORICAL_REGRESSION_START 2026-12-09T23:08:19.337031+05:30
+CHECKPOINTS_PASSED {"protocol_rev2_sha256": "aa0f0c285c927fde5e0da5281c4db90ab31b87ff4e41a87adc6b76cb9ab15669", "drr_impl_manifest_entries_verified": 10, "hooks_enabled": false, "python_version": "3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]"}
+DEV_POOL_LOADED N=370 counts={'Frozen_Phase2': 80, 'Diagnostic_v1': 30, 'Diagnostic_v2': 160, 'Validation_v1': 100}
+CONFIG=B0   | status=VALID | macro=0.961039 | multi=0.943396 | cmsr=0.905660 | fpr=1/152 | gap=0/42 | p50=0.5653 | p95=7.7268 | max=1882.4878
+CONFIG=B1   | status=VALID | macro=0.963203 | multi=0.949686 | cmsr=0.924528 | fpr=1/152 | gap=0/42 | p50=0.6450 | p95=6.2882 | max=660.5350
+CONFIG=B2-A | status=VALID | macro=0.966450 | multi=0.959119 | cmsr=0.943396 | fpr=1/152 | gap=0/42 | p50=0.5916 | p95=3.1305 | max=335.8971
+CONFIG=B2-B | status=VALID | macro=0.963203 | multi=0.949686 | cmsr=0.924528 | fpr=1/152 | gap=0/42 | p50=0.7261 | p95=9.6791 | max=492.6595
+CROSS_CELL_GATE_PARITY=370/370 | gate_reasons={'GATE_CLOSED': 163, 'EXTERNAL_PROVIDER_UNSUPPORTED': 37, 'RULE': 121, 'META': 10, 'CONSENSUS': 39}
+SAVED d:\Z_shared\Gravity needs\decide\commandment_phase2\track_b_drr\historical_regression\drr_historical_regression_results.json sha256=d2c09cc79c354c193322bcda41fedf52b2fbaff143679f7f5828794a1f99aaad
+DRR_HISTORICAL_REGRESSION_END 2026-12-09T23:09:57.149417+05:30

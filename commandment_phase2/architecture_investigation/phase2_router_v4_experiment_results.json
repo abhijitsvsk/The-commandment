@@ -1,0 +1,255 @@
+{
+  "experiment_metadata": {
+    "timestamp": "2026-10-30T01:07:25+0530",
+    "total_development_queries": 370,
+    "datasets": [
+      "Phase2",
+      "Diag1",
+      "Diag2",
+      "Val1"
+    ],
+    "router_candidate": "TheCommandmentRouterV4_CascadedHybrid",
+    "governing_protocol": "phase2_architecture_experiment_protocol_v5.md",
+    "protocol_amendment": "Amendment 1 (Mandatory 0% Capability Gap Injection)"
+  },
+  "architecture_evaluations": {
+    "Baseline_Router_v3": {
+      "Phase2": {
+        "dataset": "Phase2",
+        "n": 80,
+        "fpr": 2.5,
+        "macro_recall": 100.0,
+        "gap_inj": 0.0,
+        "cmsr": 100.0,
+        "cprr": 100.0
+      },
+      "Diag1": {
+        "dataset": "Diag1",
+        "n": 30,
+        "fpr": 0.0,
+        "macro_recall": 100.0,
+        "gap_inj": 0.0,
+        "cmsr": 100.0,
+        "cprr": 100.0
+      },
+      "Diag2": {
+        "dataset": "Diag2",
+        "n": 160,
+        "fpr": 0.0,
+        "macro_recall": 76.82926829268293,
+        "gap_inj": 5.555555555555555,
+        "cmsr": 75.0,
+        "cprr": 50.0
+      },
+      "Val1": {
+        "dataset": "Val1",
+        "n": 100,
+        "fpr": 0.0,
+        "macro_recall": 80.33333333333333,
+        "gap_inj": 10.0,
+        "cmsr": 66.66666666666666,
+        "cprr": 60.0
+      }
+    },
+    "TheCommandmentRouterV4": {
+      "Phase2": {
+        "dataset": "Phase2",
+        "n": 80,
+        "fpr": 0.0,
+        "macro_recall": 100.0,
+        "gap_inj": 0.0,
+        "cmsr": 100.0,
+        "cprr": 100.0
+      },
+      "Diag1": {
+        "dataset": "Diag1",
+        "n": 30,
+        "fpr": 0.0,
+        "macro_recall": 92.85714285714286,
+        "gap_inj": 0.0,
+        "cmsr": 75.0,
+        "cprr": 100.0
+      },
+      "Diag2": {
+        "dataset": "Diag2",
+        "n": 160,
+        "fpr": 0.0,
+        "macro_recall": 94.30894308943088,
+        "gap_inj": 0.0,
+        "cmsr": 87.5,
+        "cprr": 80.0
+      },
+      "Val1": {
+        "dataset": "Val1",
+        "n": 100,
+        "fpr": 2.5,
+        "macro_recall": 93.33333333333333,
+        "gap_inj": 0.0,
+        "cmsr": 93.33333333333333,
+        "cprr": 80.0
+      }
+    },
+    "Ablation_No_Intent_Rules": {
+      "Phase2": {
+        "dataset": "Phase2",
+        "n": 80,
+        "fpr": 7.5,
+        "macro_recall": 93.33333333333333,
+        "gap_inj": 0.0,
+        "cmsr": 100.0,
+        "cprr": 60.0
+      },
+      "Diag1": {
+        "dataset": "Diag1",
+        "n": 30,
+        "fpr": 0.0,
+        "macro_recall": 85.71428571428571,
+        "gap_inj": 0.0,
+        "cmsr": 50.0,
+        "cprr": 100.0
+      },
+      "Diag2": {
+        "dataset": "Diag2",
+        "n": 160,
+        "fpr": 0.0,
+        "macro_recall": 87.8048780487805,
+        "gap_inj": 0.0,
+        "cmsr": 83.33333333333334,
+        "cprr": 60.0
+      },
+      "Val1": {
+        "dataset": "Val1",
+        "n": 100,
+        "fpr": 5.0,
+        "macro_recall": 78.33333333333333,
+        "gap_inj": 0.0,
+        "cmsr": 53.333333333333336,
+        "cprr": 40.0
+      }
+    },
+    "Ablation_No_Consensus": {
+      "Phase2": {
+        "dataset": "Phase2",
+        "n": 80,
+        "fpr": 7.5,
+        "macro_recall": 93.33333333333333,
+        "gap_inj": 0.0,
+        "cmsr": 100.0,
+        "cprr": 60.0
+      },
+      "Diag1": {
+        "dataset": "Diag1",
+        "n": 30,
+        "fpr": 0.0,
+        "macro_recall": 92.85714285714286,
+        "gap_inj": 0.0,
+        "cmsr": 75.0,
+        "cprr": 100.0
+      },
+      "Diag2": {
+        "dataset": "Diag2",
+        "n": 160,
+        "fpr": 0.0,
+        "macro_recall": 89.43089430894308,
+        "gap_inj": 0.0,
+        "cmsr": 87.5,
+        "cprr": 50.0
+      },
+      "Val1": {
+        "dataset": "Val1",
+        "n": 100,
+        "fpr": 2.5,
+        "macro_recall": 87.33333333333333,
+        "gap_inj": 0.0,
+        "cmsr": 93.33333333333333,
+        "cprr": 40.0
+      }
+    },
+    "Ablation_No_Provider_Filter": {
+      "Phase2": {
+        "dataset": "Phase2",
+        "n": 80,
+        "fpr": 7.5,
+        "macro_recall": 93.33333333333333,
+        "gap_inj": 0.0,
+        "cmsr": 100.0,
+        "cprr": 60.0
+      },
+      "Diag1": {
+        "dataset": "Diag1",
+        "n": 30,
+        "fpr": 0.0,
+        "macro_recall": 92.85714285714286,
+        "gap_inj": 25.0,
+        "cmsr": 75.0,
+        "cprr": 100.0
+      },
+      "Diag2": {
+        "dataset": "Diag2",
+        "n": 160,
+        "fpr": 0.0,
+        "macro_recall": 93.08943089430893,
+        "gap_inj": 5.555555555555555,
+        "cmsr": 87.5,
+        "cprr": 70.0
+      },
+      "Val1": {
+        "dataset": "Val1",
+        "n": 100,
+        "fpr": 5.0,
+        "macro_recall": 91.33333333333333,
+        "gap_inj": 0.0,
+        "cmsr": 93.33333333333333,
+        "cprr": 60.0
+      }
+    }
+  },
+  "domain_cross_validation": {
+    "Fold_1_WebFrontend": {
+      "n": 85,
+      "n_neg": 17,
+      "fpr": 0.0,
+      "n_req": 64,
+      "recall": 96.875,
+      "n_gap": 4,
+      "gap_inj": 0.0
+    },
+    "Fold_2_CloudInfra": {
+      "n": 85,
+      "n_neg": 1,
+      "fpr": 0.0,
+      "n_req": 62,
+      "recall": 93.54838709677419,
+      "n_gap": 22,
+      "gap_inj": 0.0
+    },
+    "Fold_3_SystemsAutomation": {
+      "n": 169,
+      "n_neg": 132,
+      "fpr": 0.7575757575757576,
+      "n_req": 21,
+      "recall": 95.23809523809523,
+      "n_gap": 16,
+      "gap_inj": 0.0
+    },
+    "Fold_4_PlanningAgent": {
+      "n": 31,
+      "n_neg": 2,
+      "fpr": 0.0,
+      "n_req": 29,
+      "recall": 93.10344827586206,
+      "n_gap": 0,
+      "gap_inj": 0.0
+    }
+  },
+  "latency_benchmark": {
+    "invocations": 8000,
+    "mean_ms": 0.3135,
+    "p50_ms": 0.2968,
+    "p90_ms": 0.4416,
+    "p95_ms": 0.6009,
+    "p99_ms": 1.2536,
+    "max_ms": 46.8461,
+    "throughput_qps": 3185.6
+  }
+}

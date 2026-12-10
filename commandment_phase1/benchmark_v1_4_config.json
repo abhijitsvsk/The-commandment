@@ -1,0 +1,76 @@
+{
+  "benchmark_phase": "Phase 1.4 Metadata-Weighted Retrieval Experiment",
+  "timestamp": "2026-10-25T01:05:00+05:30",
+  "dataset_version": "v1.0.0",
+  "input_hashes": {
+    "labels_dev_gold_v1.jsonl": "c1a7f72cdd0ccbf16e8c7ec9ec95a50afd7b9cc0d519921b16b8ffd2198a2282",
+    "labels_holdout_exploratory_v1.jsonl": "6c9df2b07487bb5eafe4769644ea980f040480de74870b3e84e2a591ae19b79a",
+    "skill_inventory.json": "6722fedf3388695fe079d2ec5450bc9a168244ff86e30d98c769440e2a284107",
+    "profiles.json": "fd1001c1177741bc74e9bc61d3a38627ad03ce2b17c42645cac6fcd5ea198c1f"
+  },
+  "method_parameters": {
+    "BM25F": {
+      "ratios_evaluated": [
+        "2:1",
+        "3:1",
+        "4:1"
+      ],
+      "k1": 1.2,
+      "field_b": {
+        "name": 0.5,
+        "description": 0.75,
+        "metadata": 0.75,
+        "body": 0.75
+      },
+      "fields": [
+        "name",
+        "description",
+        "metadata",
+        "body"
+      ]
+    },
+    "Reciprocal_Rank_Fusion": {
+      "k_rrf": 60,
+      "components": [
+        "Method B: BM25 Metadata Only",
+        "Method C: BM25 Metadata + Body"
+      ],
+      "tie_breaking": [
+        "score_rrf DESC",
+        "rank_b ASC",
+        "doc_id ASC"
+      ],
+      "threshold_rule": "Gated by max(Method B, Method C) >= 10.0"
+    }
+  },
+  "latencies": {
+    "Method A: Exact Term Match": {
+      "median_ms": 1.353,
+      "p95_ms": 2.142
+    },
+    "Method B: BM25 Metadata Only": {
+      "median_ms": 0.116,
+      "p95_ms": 0.2
+    },
+    "Method C: BM25 Metadata + Body": {
+      "median_ms": 0.146,
+      "p95_ms": 0.277
+    },
+    "Method E1: BM25F (Metadata:Body = 2:1)": {
+      "median_ms": 0.387,
+      "p95_ms": 0.847
+    },
+    "Method E2: BM25F (Metadata:Body = 3:1)": {
+      "median_ms": 0.383,
+      "p95_ms": 0.628
+    },
+    "Method E3: BM25F (Metadata:Body = 4:1)": {
+      "median_ms": 0.39,
+      "p95_ms": 0.729
+    },
+    "Method F: Reciprocal Rank Fusion (B+C, k=60)": {
+      "median_ms": 0.423,
+      "p95_ms": 0.99
+    }
+  }
+}

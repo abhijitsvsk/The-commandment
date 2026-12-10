@@ -1,0 +1,32 @@
+{
+  "malformed_input": {
+    "pass": true,
+    "exit_code": 0,
+    "stdout": "{}",
+    "stderr_logged": true
+  },
+  "missing_transcript": {
+    "pass": true,
+    "exit_code": 0,
+    "stdout": "{}"
+  },
+  "inaccessible_transcript": {
+    "pass": true,
+    "exit_code": 0,
+    "stdout": "{}"
+  },
+  "unexpected_types": {
+    "pass": true,
+    "exit_code": 0,
+    "stdout": "{}"
+  },
+  "timeout_handling": {
+    "pass": true,
+    "description": "Host subprocess timeout kills process cleanly"
+  },
+  "malformed_stdout": {
+    "pass": true,
+    "stdout_produced": "INVALID PROTOJSON OUTPUT",
+    "behavior": "Language server unmarshal fails: PreInvocation fails open, PreToolUse fails closed"
+  }
+}

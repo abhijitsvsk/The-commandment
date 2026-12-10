@@ -1,0 +1,66 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TRACK_B_DEV_V1 Prompt Record Schema",
+  "type": "object",
+  "additionalProperties": false,
+  "required": [
+    "id",
+    "dataset",
+    "primary_partition",
+    "negative_subtype",
+    "task_count",
+    "scenario_group",
+    "author_id",
+    "source_provenance",
+    "author_rationale",
+    "prompt"
+  ],
+  "properties": {
+    "id": {
+      "type": "string",
+      "pattern": "^TBDEV1-(NEG-ORD|NEG-HARD|SGL|MLT|GAP|XPR)-[0-9]{3}$"
+    },
+    "dataset": {
+      "type": "string",
+      "const": "TRACK_B_DEV_V1"
+    },
+    "primary_partition": {
+      "type": "string",
+      "enum": [
+        "NEGATIVE_CONTROL",
+        "REQUIRED_SINGLE",
+        "REQUIRED_MULTI",
+        "CAPABILITY_GAP",
+        "CROSS_PROVIDER_EDGE"
+      ]
+    },
+    "negative_subtype": {
+      "type": "string",
+      "enum": ["ORDINARY", "HARD_TECHNICAL", "NONE"]
+    },
+    "task_count": {
+      "type": "integer",
+      "minimum": 0
+    },
+    "scenario_group": {
+      "type": "string",
+      "pattern": "^[a-z0-9][a-z0-9_]{2,63}$"
+    },
+    "author_id": {
+      "type": "string",
+      "minLength": 3
+    },
+    "source_provenance": {
+      "type": "string",
+      "minLength": 5
+    },
+    "author_rationale": {
+      "type": "string",
+      "minLength": 5
+    },
+    "prompt": {
+      "type": "string",
+      "minLength": 5
+    }
+  }
+}

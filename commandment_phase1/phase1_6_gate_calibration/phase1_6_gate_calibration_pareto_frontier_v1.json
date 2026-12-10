@@ -1,0 +1,220 @@
+{
+  "experiment_status": "FEASIBILITY_FAILURE: NO_CANDIDATE_MET_DUAL_TARGETS",
+  "total_candidates_evaluated": 314,
+  "pareto_frontier_count": 13,
+  "pareto_frontier": [
+    {
+      "configuration_id": "GateC3_tauA_8.0_tauB_18.0",
+      "gate_family": "GateC3",
+      "parameters": {
+        "tau_meta": 8.0,
+        "tau_body": 18.0
+      },
+      "metrics": {
+        "fpr_no_skill": 0.0,
+        "fpr_percentage": 0.0,
+        "capability_gap_injection_rate": 0.0,
+        "macro_recall_at_8": 0.725806,
+        "macro_recall_percentage": 72.58,
+        "coverage_rate": 0.741935,
+        "coverage_percentage": 74.19
+      }
+    },
+    {
+      "configuration_id": "GateC3_tauA_8.0_tauB_20.0",
+      "gate_family": "GateC3",
+      "parameters": {
+        "tau_meta": 8.0,
+        "tau_body": 20.0
+      },
+      "metrics": {
+        "fpr_no_skill": 0.0,
+        "fpr_percentage": 0.0,
+        "capability_gap_injection_rate": 0.0,
+        "macro_recall_at_8": 0.725806,
+        "macro_recall_percentage": 72.58,
+        "coverage_rate": 0.741935,
+        "coverage_percentage": 74.19
+      }
+    },
+    {
+      "configuration_id": "GateC3_tauA_8.0_tauB_16.0",
+      "gate_family": "GateC3",
+      "parameters": {
+        "tau_meta": 8.0,
+        "tau_body": 16.0
+      },
+      "metrics": {
+        "fpr_no_skill": 0.016667,
+        "fpr_percentage": 1.67,
+        "capability_gap_injection_rate": 0.0,
+        "macro_recall_at_8": 0.758065,
+        "macro_recall_percentage": 75.81,
+        "coverage_rate": 0.774194,
+        "coverage_percentage": 77.42
+      }
+    },
+    {
+      "configuration_id": "GateA_tau_9.0",
+      "gate_family": "GateA",
+      "parameters": {
+        "tau_meta": 9.0
+      },
+      "metrics": {
+        "fpr_no_skill": 0.033333,
+        "fpr_percentage": 3.33,
+        "capability_gap_injection_rate": 0.15,
+        "macro_recall_at_8": 0.790323,
+        "macro_recall_percentage": 79.03,
+        "coverage_rate": 0.806452,
+        "coverage_percentage": 80.65
+      }
+    },
+    {
+      "configuration_id": "GateC3_tauA_8.0_tauB_12.0",
+      "gate_family": "GateC3",
+      "parameters": {
+        "tau_meta": 8.0,
+        "tau_body": 12.0
+      },
+      "metrics": {
+        "fpr_no_skill": 0.05,
+        "fpr_percentage": 5.0,
+        "capability_gap_injection_rate": 0.05,
+        "macro_recall_at_8": 0.806452,
+        "macro_recall_percentage": 80.65,
+        "coverage_rate": 0.83871,
+        "coverage_percentage": 83.87
+      }
+    },
+    {
+      "configuration_id": "GateC3_tauA_8.0_tauB_14.0",
+      "gate_family": "GateC3",
+      "parameters": {
+        "tau_meta": 8.0,
+        "tau_body": 14.0
+      },
+      "metrics": {
+        "fpr_no_skill": 0.05,
+        "fpr_percentage": 5.0,
+        "capability_gap_injection_rate": 0.0,
+        "macro_recall_at_8": 0.790323,
+        "macro_recall_percentage": 79.03,
+        "coverage_rate": 0.806452,
+        "coverage_percentage": 80.65
+      }
+    },
+    {
+      "configuration_id": "GateA_tau_8.0",
+      "gate_family": "GateA",
+      "parameters": {
+        "tau_meta": 8.0
+      },
+      "metrics": {
+        "fpr_no_skill": 0.083333,
+        "fpr_percentage": 8.33,
+        "capability_gap_injection_rate": 0.15,
+        "macro_recall_at_8": 0.83871,
+        "macro_recall_percentage": 83.87,
+        "coverage_rate": 0.870968,
+        "coverage_percentage": 87.1
+      }
+    },
+    {
+      "configuration_id": "GateE_idx_075_tauNorm_5.248729",
+      "gate_family": "GateE",
+      "parameters": {
+        "tau_norm": 5.248728672648036
+      },
+      "metrics": {
+        "fpr_no_skill": 0.2,
+        "fpr_percentage": 20.0,
+        "capability_gap_injection_rate": 0.25,
+        "macro_recall_at_8": 0.854839,
+        "macro_recall_percentage": 85.48,
+        "coverage_rate": 0.870968,
+        "coverage_percentage": 87.1
+      }
+    },
+    {
+      "configuration_id": "GateE_idx_070_tauNorm_4.980851",
+      "gate_family": "GateE",
+      "parameters": {
+        "tau_norm": 4.980850668729332
+      },
+      "metrics": {
+        "fpr_no_skill": 0.216667,
+        "fpr_percentage": 21.67,
+        "capability_gap_injection_rate": 0.35,
+        "macro_recall_at_8": 0.887097,
+        "macro_recall_percentage": 88.71,
+        "coverage_rate": 0.903226,
+        "coverage_percentage": 90.32
+      }
+    },
+    {
+      "configuration_id": "GateE_idx_068_tauNorm_4.804149",
+      "gate_family": "GateE",
+      "parameters": {
+        "tau_norm": 4.804149246154528
+      },
+      "metrics": {
+        "fpr_no_skill": 0.233333,
+        "fpr_percentage": 23.33,
+        "capability_gap_injection_rate": 0.35,
+        "macro_recall_at_8": 0.903226,
+        "macro_recall_percentage": 90.32,
+        "coverage_rate": 0.935484,
+        "coverage_percentage": 93.55
+      }
+    },
+    {
+      "configuration_id": "GateE_idx_065_tauNorm_4.742097",
+      "gate_family": "GateE",
+      "parameters": {
+        "tau_norm": 4.742096891540054
+      },
+      "metrics": {
+        "fpr_no_skill": 0.25,
+        "fpr_percentage": 25.0,
+        "capability_gap_injection_rate": 0.35,
+        "macro_recall_at_8": 0.919355,
+        "macro_recall_percentage": 91.94,
+        "coverage_rate": 0.967742,
+        "coverage_percentage": 96.77
+      }
+    },
+    {
+      "configuration_id": "GateE_idx_066_tauNorm_4.784443",
+      "gate_family": "GateE",
+      "parameters": {
+        "tau_norm": 4.784442741571521
+      },
+      "metrics": {
+        "fpr_no_skill": 0.25,
+        "fpr_percentage": 25.0,
+        "capability_gap_injection_rate": 0.35,
+        "macro_recall_at_8": 0.919355,
+        "macro_recall_percentage": 91.94,
+        "coverage_rate": 0.967742,
+        "coverage_percentage": 96.77
+      }
+    },
+    {
+      "configuration_id": "GateE_idx_027_tauNorm_3.273560",
+      "gate_family": "GateE",
+      "parameters": {
+        "tau_norm": 3.273560478312776
+      },
+      "metrics": {
+        "fpr_no_skill": 0.6,
+        "fpr_percentage": 60.0,
+        "capability_gap_injection_rate": 0.9,
+        "macro_recall_at_8": 0.951613,
+        "macro_recall_percentage": 95.16,
+        "coverage_rate": 1.0,
+        "coverage_percentage": 100.0
+      }
+    }
+  ]
+}
