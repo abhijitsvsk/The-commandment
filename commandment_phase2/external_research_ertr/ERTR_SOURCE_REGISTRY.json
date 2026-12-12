@@ -1,0 +1,422 @@
+{
+  "schema_version": "ertr_source_registry_v1",
+  "generated_date": "2026-12-12",
+  "retrieval_date": "2026-12-12",
+  "local_repo_clone_root_outside_workspace": "D:\\Z_shared\\Gravity needs\\_ertr_external_repos",
+  "sources": [
+    {
+      "id": "EXT-01",
+      "name": "SkillRouter",
+      "kind": "paper_and_repository",
+      "urls": [
+        "https://arxiv.org/abs/2603.22455",
+        "https://github.com/zhengyanzhao1997/SkillRouter"
+      ],
+      "publication": {
+        "arxiv_id": "2603.22455",
+        "version": "v5",
+        "title": "SkillRouter: Learning to Route Skills in Modular Agentic Systems",
+        "authors": ["Zhengyan Zhao", "et al."],
+        "published_date": "2026-03-23",
+        "updated_date": "2026-06-25"
+      },
+      "repository": {
+        "url": "https://github.com/zhengyanzhao1997/SkillRouter.git",
+        "branch": "main",
+        "commit_hash": "2f0c69fe6786bfee6312a1ab5d5f69abdc6bd245",
+        "commit_date": "2026-06-25 10:43:17 +0800",
+        "license": "MIT (verified LICENSE file)"
+      },
+      "verification_status": "VERIFIED_SOURCE_AND_REPO",
+      "audited_files": [
+        "LICENSE",
+        "README.md",
+        "src/config.py",
+        "src/pipeline.py",
+        "src/retriever.py",
+        "src/reranker.py",
+        "data/eval_core/README.md",
+        "data/eval_core/manifest.json",
+        "data/eval_core/tasks.jsonl (L1-10)",
+        "manifests/public_assets.json"
+      ],
+      "missing_or_unavailable": [
+        "Trained model checkpoints / large HuggingFace skill pool (~50k skills) are hosted externally on HuggingFace and were not downloaded."
+      ]
+    },
+    {
+      "id": "EXT-02",
+      "name": "SkillRet",
+      "kind": "paper_and_repository",
+      "urls": [
+        "https://arxiv.org/abs/2605.05726",
+        "https://github.com/ThakiCloud/SKILLRET"
+      ],
+      "publication": {
+        "arxiv_id": "2605.05726",
+        "version": "v3",
+        "title": "SKILLRET: Benchmarking and Optimizing Skill Retrieval for Language Model Agents",
+        "authors": ["ThakiCloud / SKILLRET authors"],
+        "published_date": "2026-05-07",
+        "updated_date": "2026-09-26"
+      },
+      "repository": {
+        "url": "https://github.com/ThakiCloud/SKILLRET.git",
+        "branch": "main",
+        "commit_hash": "0cc508e6bfcfff1fe6352d90ff5957ba38a64bba",
+        "commit_date": "2026-09-26 01:28:14 +0900",
+        "license": "Apache-2.0 declared in README.md (L5, L264); NO root LICENSE file present in repository checkout"
+      },
+      "verification_status": "VERIFIED_SOURCE_AND_REPO_LICENSE_GAP",
+      "audited_files": [
+        "README.md (L1-264)",
+        "skillret/config.py",
+        "skillret/eval.py",
+        "taxonomy_create/s1.py",
+        "taxonomy_create/s2.py",
+        "taxonomy_create/s4.py",
+        "train/reranker-ft/train.py (L1-850)",
+        "configs/qwen3-reranker-0.6b-sft-bce-4src-neg15.yaml"
+      ],
+      "missing_or_unavailable": [
+        "Root LICENSE file absent despite Apache-2.0 badge/note in README.md.",
+        "HuggingFace dataset head split shows revision drift relative to older paper table numbers (verified documented: 6,006 skills / 4,392 queries on current README vs 6,660 in earlier draft)."
+      ]
+    },
+    {
+      "id": "EXT-03",
+      "name": "SkillFlow",
+      "kind": "paper_and_repository",
+      "urls": [
+        "https://github.com/IBPA/skill-flow",
+        "https://arxiv.org/abs/2504.06188"
+      ],
+      "publication": {
+        "arxiv_id": "2504.06188",
+        "version": "v3",
+        "title": "SkillFlow: Multi-Stage Skill Retrieval and Closed-Loop Selection for Agentic Workflows",
+        "authors": ["IBPA / SkillFlow authors"],
+        "published_date": "2025-04-08",
+        "updated_date": "2026-09-24"
+      },
+      "repository": {
+        "url": "https://github.com/IBPA/skill-flow.git",
+        "branch": "main",
+        "commit_hash": "6c2402deed3bf57e5f26ea77da4825d0f45dcfa",
+        "commit_date": "2026-09-24 21:04:49 -0700",
+        "license": "Apache-2.0 (verified LICENSE file)"
+      },
+      "verification_status": "VERIFIED_SOURCE_AND_REPO",
+      "audited_files": [
+        "LICENSE",
+        "retriever/bm25.py",
+        "retriever/multi_search.py",
+        "retriever/section_searcher.py",
+        "retriever/splitter.py",
+        "retriever/stages.py",
+        "retriever/reranker.py",
+        "selector/selector.py",
+        "query_gen/*",
+        "analysis/results/t3,t5,t16,t17,t18,t19,t20",
+        "analysis/stats/*",
+        "benchmark/agents/gemini_injection_agent.py"
+      ],
+      "missing_or_unavailable": [
+        "External cross-encoder neural weights and full SkillsBench Docker images were not downloaded or executed."
+      ]
+    },
+    {
+      "id": "EXT-04",
+      "name": "SkillsBench",
+      "kind": "paper_and_repository",
+      "urls": [
+        "https://arxiv.org/abs/2602.12670",
+        "https://github.com/benchflow-ai/skillsbench"
+      ],
+      "publication": {
+        "arxiv_id": "2602.12670",
+        "version": "v4",
+        "title": "SkillsBench: Benchmarking How Well Agent Skills Work Across Diverse Tasks",
+        "authors": ["Xiangyi Li", "et al."],
+        "published_date": "2026-02-13",
+        "updated_date": "2026-12-09"
+      },
+      "repository": {
+        "url": "https://github.com/benchflow-ai/skillsbench.git",
+        "branch": "main",
+        "commit_hash": "c4fd665ad7221c9071263668fd77adf6ad3703d7",
+        "commit_date": "2026-12-09 10:13:32 +0000",
+        "license": "Apache-2.0 (verified LICENSE file)"
+      },
+      "verification_status": "VERIFIED_PARTIAL_SPARSE_CHECKOUT",
+      "audited_files": [
+        "LICENSE",
+        "README.md",
+        "docs/dataset-versioning.md",
+        "docs/harnesses/README.md",
+        "docs/harnesses/skill-invocation-surfaces.md",
+        "docs/instruction-guidelines.md",
+        "docs/paper-figures/scripts/01_pareto_vector.py"
+      ],
+      "missing_or_unavailable": [
+        "Partial git promisor/sparse fetch errors occurred on docs/paper-figures/scripts/02_condition_bars.py, STATE_OF_SKILLS.md, and skill-pollution-trial-summary.md; those files were NOT read from disk and are excluded from code-level claims."
+      ]
+    },
+    {
+      "id": "EXT-05",
+      "name": "Skill-Usage",
+      "kind": "paper_and_repository",
+      "urls": [
+        "https://arxiv.org/abs/2604.04323",
+        "https://github.com/UCSB-NLP-Chang/Skill-Usage"
+      ],
+      "publication": {
+        "arxiv_id": "2604.04323",
+        "version": "v1",
+        "title": "How Do Coding Agents Use Skills? An Empirical Study of Retrieval and Utilization",
+        "authors": ["UCSB-NLP-Chang authors"],
+        "published_date": "2026-04-06",
+        "updated_date": "2026-04-07"
+      },
+      "repository": {
+        "url": "https://github.com/UCSB-NLP-Chang/Skill-Usage.git",
+        "branch": "main",
+        "commit_hash": "03446d16f7b659ccc93ac5bd512f62e9b7fabb45",
+        "commit_date": "2026-04-07 20:49:10 -0700",
+        "license": "MIT declared in pyproject.toml / HF metadata; NO root LICENSE file present in checkout"
+      },
+      "verification_status": "VERIFIED_SOURCE_AND_REPO_LICENSE_GAP",
+      "audited_files": [
+        "README.md",
+        "pyproject.toml",
+        "search_server/bm25_search.py",
+        "search_server/http_server.py",
+        "search_server/semantic_search.py",
+        "scripts/retrieve_skills.py",
+        "scripts/query_specific_refinement.py",
+        "scripts/query_agnostic_refinement.py",
+        "scripts/check_skill_usage.py",
+        "scripts/eval_retrieval.py",
+        "scripts/select_top_k_skills.py",
+        "scripts/calculate_results.py",
+        "scripts/judge_skill_coverage.py",
+        "scripts/prepare_experiment.py",
+        "experiments/configs/skillsbench/claude.yaml"
+      ],
+      "missing_or_unavailable": [
+        "Root LICENSE file absent in checkout; MIT verified via pyproject.toml."
+      ]
+    },
+    {
+      "id": "EXT-06",
+      "name": "ToolRet",
+      "kind": "paper_and_repository",
+      "urls": [
+        "https://mangopy.github.io/tool-retrieval-benchmark/",
+        "https://arxiv.org/abs/2503.01763",
+        "https://github.com/mangopy/tool-retrieval-benchmark"
+      ],
+      "publication": {
+        "arxiv_id": "2503.01763",
+        "version": "v2",
+        "title": "ToolRet: A Comprehensive Benchmark for Tool Retrieval in Large Language Models",
+        "authors": ["Ruijie Shi", "et al."],
+        "published_date": "2025-03-03",
+        "updated_date": "2025-12-22"
+      },
+      "repository": {
+        "url": "https://github.com/mangopy/tool-retrieval-benchmark.git",
+        "branch": "main",
+        "commit_hash": "c4181d914a227134705ecb6bab13fbd92ccd2938",
+        "commit_date": "2025-12-22 10:44:24 +0800",
+        "license": "Apache-2.0 (verified LICENSE file)"
+      },
+      "verification_status": "VERIFIED_SOURCE_AND_REPO",
+      "audited_files": [
+        "LICENSE",
+        "README.md",
+        "toolret/config.py",
+        "toolret/encode.py",
+        "toolret/eval.py"
+      ],
+      "missing_or_unavailable": [
+        "Large external model weights and HuggingFace raw corpus shards not executed locally."
+      ]
+    },
+    {
+      "id": "EXT-07",
+      "name": "ToolBench",
+      "kind": "paper_and_repository",
+      "urls": [
+        "https://github.com/OpenBMB/ToolBench",
+        "https://arxiv.org/abs/2307.16789"
+      ],
+      "publication": {
+        "arxiv_id": "2307.16789",
+        "version": "v2",
+        "title": "ToolLLM: Facilitating Large Language Models to Master 16000+ Real-world APIs",
+        "authors": ["Yujia Qin", "et al."],
+        "published_date": "2023-07-31",
+        "updated_date": "2023-10-03"
+      },
+      "repository": {
+        "url": "https://github.com/OpenBMB/ToolBench.git",
+        "branch": "master",
+        "commit_hash": "d56fdd89faf8c91fa135090b212bb9057ee5cfc2",
+        "commit_date": "2025-05-21 23:46:57 +0800",
+        "license": "Apache-2.0 (verified LICENSE file)"
+      },
+      "verification_status": "VERIFIED_SOURCE_AND_REPO",
+      "audited_files": [
+        "LICENSE",
+        "README.md",
+        "preprocess/preprocess_retriever_data.py",
+        "toolbench/retrieval/train.py",
+        "toolbench/retrieval/api_evaluator.py",
+        "toolbench/retrieval/inference_example.py",
+        "toolbench/inference/Algorithms/DFS.py"
+      ],
+      "missing_or_unavailable": [
+        "RapidAPI live endpoints and ToolLLaMA checkpoints deprecated/external."
+      ]
+    },
+    {
+      "id": "EXT-08",
+      "name": "An Analysis of Fusion Functions for Hybrid Retrieval",
+      "kind": "paper_only",
+      "urls": ["https://arxiv.org/abs/2210.11934"],
+      "publication": {
+        "arxiv_id": "2210.11934",
+        "version": "v2",
+        "venue": "ACM Transactions on Information Systems (TOIS), 2023",
+        "title": "An Analysis of Fusion Functions for Hybrid Retrieval",
+        "authors": ["Sebastian Bruch", "Siyu Gai", "Amir Ingber"],
+        "published_date": "2022-10-21",
+        "updated_date": "2023-05-01"
+      },
+      "repository": null,
+      "verification_status": "VERIFIED_PUBLICATION",
+      "missing_or_unavailable": ["Theoretical/empirical paper (no required companion repo for ERTR)."]
+    },
+    {
+      "id": "EXT-09",
+      "name": "Selective Classification for Deep Neural Networks (SGR)",
+      "kind": "paper_only",
+      "urls": ["https://arxiv.org/abs/1705.08500"],
+      "publication": {
+        "arxiv_id": "1705.08500",
+        "version": "v2",
+        "venue": "NeurIPS 2017",
+        "title": "Selective Classification for Deep Neural Networks",
+        "authors": ["Yonatan Geifman", "Ran El-Yaniv"],
+        "published_date": "2017-05-23",
+        "updated_date": "2017-06-14"
+      },
+      "repository": null,
+      "verification_status": "VERIFIED_PUBLICATION",
+      "missing_or_unavailable": []
+    },
+    {
+      "id": "EXT-10",
+      "name": "SelectiveNet",
+      "kind": "paper_only",
+      "urls": [
+        "https://proceedings.mlr.press/v97/geifman19a.html",
+        "https://arxiv.org/abs/1901.09192"
+      ],
+      "publication": {
+        "arxiv_id": "1901.09192",
+        "version": "v4",
+        "venue": "ICML 2019 (PMLR 97:2151-2159)",
+        "title": "SelectiveNet: A Deep Neural Network with an Integrated Reject Option",
+        "authors": ["Yonatan Geifman", "Ran El-Yaniv"],
+        "published_date": "2019-01-26",
+        "updated_date": "2019-06-09"
+      },
+      "repository": null,
+      "verification_status": "VERIFIED_PUBLICATION",
+      "missing_or_unavailable": []
+    },
+    {
+      "id": "EXT-11",
+      "name": "Tool-DE",
+      "kind": "paper_and_repository",
+      "urls": [
+        "https://arxiv.org/abs/2510.22670",
+        "https://github.com/EIT-NLP/Tool-DE"
+      ],
+      "publication": {
+        "arxiv_id": "2510.22670",
+        "version": "v1",
+        "title": "Tool-DE: Tool Documentation Enhancement for Accurate Tool Retrieval",
+        "authors": ["EIT-NLP / Tool-DE authors"],
+        "published_date": "2025-10-26",
+        "updated_date": "2025-10-26"
+      },
+      "repository": {
+        "url": "https://github.com/EIT-NLP/Tool-DE.git",
+        "branch": "main",
+        "commit_hash": "7ac8eac8215efc4d743e0b0247a3b94577d02d28",
+        "commit_date": "2026-03-02 20:32:14 +0800",
+        "license": "Apache-2.0 (verified LICENSE file)"
+      },
+      "verification_status": "VERIFIED_SOURCE_AND_REPO",
+      "audited_files": [
+        "LICENSE",
+        "README.md",
+        "tool_de/config.py",
+        "tool_de/ToolRank.py",
+        "tool_de/eval.py",
+        "tool_de/encode.py",
+        "tool_de/utils.py",
+        "example/eval-BM25.py"
+      ],
+      "missing_or_unavailable": []
+    },
+    {
+      "id": "EXT-12",
+      "name": "xQuAD (Exploiting Query Reformulations for Web Search Result Diversification)",
+      "kind": "paper_only",
+      "urls": ["https://dl.acm.org/doi/10.1145/1772690.1772780"],
+      "publication": {
+        "venue": "WWW 2010 (ACM)",
+        "title": "Exploiting Query Reformulations for Web Search Result Diversification",
+        "authors": ["Rodrygo L. T. Santos", "Craig Macdonald", "Iadh Ounis"],
+        "published_date": "2010-04-26"
+      },
+      "repository": null,
+      "verification_status": "VERIFIED_PUBLICATION",
+      "missing_or_unavailable": []
+    },
+    {
+      "id": "EXT-13",
+      "name": "BM25F (Simple BM25 Extension to Multiple Weighted Fields)",
+      "kind": "paper_only",
+      "urls": ["https://dl.acm.org/doi/10.1145/1031171.1031181"],
+      "publication": {
+        "venue": "CIKM 2004 (ACM)",
+        "title": "Simple BM25 Extension to Multiple Weighted Fields",
+        "authors": ["Stephen Robertson", "Hugo Zaragoza", "Michael Taylor"],
+        "published_date": "2004-11-08"
+      },
+      "repository": null,
+      "verification_status": "VERIFIED_PUBLICATION",
+      "missing_or_unavailable": []
+    },
+    {
+      "id": "EXT-14",
+      "name": "Reciprocal Rank Fusion (RRF)",
+      "kind": "paper_only",
+      "urls": ["https://dl.acm.org/doi/10.1145/1571941.1572114"],
+      "publication": {
+        "venue": "SIGIR 2009 (ACM)",
+        "title": "Reciprocal Rank Fusion Outperforms Condorcet and Individual Rank Learning Methods",
+        "authors": ["Gordon V. Cormack", "Charles L. A. Clarke", "Stefan Buettcher"],
+        "published_date": "2009-07-19"
+      },
+      "repository": null,
+      "verification_status": "VERIFIED_PUBLICATION",
+      "missing_or_unavailable": []
+    }
+  ]
+}

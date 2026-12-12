@@ -1,0 +1,24 @@
+FDEV REV2 CLOSURE ADVERSARIAL TEST EVIDENCE
+=============================================
+Date: 2026-12-12
+Python Runtime: Python 3.13.5 (stdlib only, zero corpus/dataset reads)
+Preserved Base Rev2 Export SHA-256: 5863973839A3A660CDC0F301F4B16E42D6608E373C3AA2CB5B8842C3678E52AF
+
+Command:
+$env:PYTHONPATH="D:\Z_shared\Gravity needs\decide\commandment_phase2\track_b_drr\fresh_dev_v1_rev2_closure"; python -V; python -m unittest discover -s "D:\Z_shared\Gravity needs\decide\commandment_phase2\track_b_drr\fresh_dev_v1_rev2_closure" -p "test_*.py" -v
+
+Exit Code: 0
+
+Verbatim Output:
+Python 3.13.5
+test_altered_dataset_hashes_and_replayed_nonce_rejected (test_validate_track_b_dev_v1_closure.TestTrustBoundaryClosure.test_altered_dataset_hashes_and_replayed_nonce_rejected) ... ok
+test_disposition_recomputed_similarity_precision_and_eval_config_binding (test_validate_track_b_dev_v1_closure.TestTrustBoundaryClosure.test_disposition_recomputed_similarity_precision_and_eval_config_binding) ... ok
+test_incomplete_historical_screening_fails_unless_trusted_human_waiver (test_validate_track_b_dev_v1_closure.TestTrustBoundaryClosure.test_incomplete_historical_screening_fails_unless_trusted_human_waiver) ... ok
+test_seal_verified_does_not_confer_evaluation_authorized (test_validate_track_b_dev_v1_closure.TestTrustBoundaryClosure.test_seal_verified_does_not_confer_evaluation_authorized) ... ok
+test_synthetic_approvals_cannot_confer_real_authorization (test_validate_track_b_dev_v1_closure.TestTrustBoundaryClosure.test_synthetic_approvals_cannot_confer_real_authorization) ... ok
+test_untrusted_candidate_resident_receipt_rejected (test_validate_track_b_dev_v1_closure.TestTrustBoundaryClosure.test_untrusted_candidate_resident_receipt_rejected) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.111s
+
+OK

@@ -1,0 +1,59 @@
+{
+  "schema_version": "track_b_dev_v1_dataset_manifest_rev2",
+  "dataset_name": "TRACK_B_DEV_V1",
+  "status": "TEMPLATE_UNSEALED",
+  "canonical_catalog_sha256": "6204ea03008ba2eafeb6cac2d321c4dfe07a75e7e3e459e4df74b8c9fcc3fa4e",
+  "protocol_revision": "TRACK_B_DEV_V1_PROPOSED_PROTOCOL_REV2",
+  "protocol_sha256": "8f96d6fe584349a762e8ef91afd8e2e5774275c98d5efe50c6e02d641f6b2eb6",
+  "prompts_file": {
+    "path": "templates/track_b_dev_v1_prompts.template.jsonl",
+    "bytes": 0,
+    "sha256": "PENDING_AUTHORING",
+    "record_count": 0
+  },
+  "labels_file": {
+    "path": "templates/track_b_dev_v1_labels.template.jsonl",
+    "bytes": 0,
+    "sha256": "PENDING_AUTHORING",
+    "record_count": 0
+  },
+  "dispositions_file": {
+    "path": "templates/track_b_dev_v1_dispositions.template.json",
+    "bytes": 153,
+    "sha256": "PENDING_AUTHORING",
+    "disposition_count": 0
+  },
+  "expected_counts": {
+    "total": 400,
+    "negative_ordinary": 60,
+    "negative_hard_technical": 60,
+    "required_single": 100,
+    "required_multi": 100,
+    "required_multi_three_plus_tasks_min": 40,
+    "capability_gap": 50,
+    "cross_provider_edge": 30
+  },
+  "duplicate_policy": {
+    "exact_normalized_allowed": false,
+    "trigram_jaccard_review_threshold": 0.8,
+    "disposition_required_for_flagged_pairs": true
+  },
+  "historical_overlap_screening": {
+    "executed": false,
+    "authorization_receipt_path": null,
+    "authorization_receipt_sha256": null,
+    "allowlist_mode": "PRODUCTION_CANONICAL_ONLY"
+  },
+  "authorization_records": {
+    "authoring_approval_ref": "PENDING_HUMAN_APPROVAL",
+    "annotation_approval_ref": "PENDING_HUMAN_APPROVAL",
+    "seal_approval_ref": "PENDING_HUMAN_APPROVAL",
+    "seal_authorization_receipt_path": null,
+    "seal_authorization_receipt_sha256": null
+  },
+  "quarantine_attestation": {
+    "dev_extension_v1_accessed": false,
+    "confirmation_suites_accessed": false,
+    "historical_dev_only_allowlist": true
+  }
+}

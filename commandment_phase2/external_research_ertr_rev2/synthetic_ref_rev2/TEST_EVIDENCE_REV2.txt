@@ -1,0 +1,69 @@
+ERTR REVISION 2 — SYNTHETIC TEST & COUNTEREXAMPLE EXECUTION EVIDENCE
+=====================================================================
+Generated: 2026-12-12
+Python Runtime: Python 3.13.5 (stdlib only, zero production imports, zero corpus reads)
+
+1. REV1 DEFECT REPRODUCTIONS (VERBATIM)
+---------------------------------------
+A) Section 9 Aspect Extraction Check:
+  PROMPT: 'Do not deploy; only review the changes'
+    v5_decompose (v5_decomposition.py): {'mode': 'UNSPLIT', 'M': 0, 'aspects': [], 'reason': 'REJECT_NEGATION'}
+    v4_tokenize  (v5_decomposition.py): ['deploy', 'review', 'changes']
+    rev1_soft    (xquad_aspect_ref.py): (('do', 'not', 'deploy'), ('only', 'review', 'changes'))
+  PROMPT: 'Use Python, pandas, and NumPy'
+    v5_decompose (v5_decomposition.py): {'mode': 'UNSPLIT', 'M': 0, 'aspects': [], 'reason': 'INVALID_CLAUSE'}
+    v4_tokenize  (v5_decomposition.py): ['use', 'python', 'pandas', 'numpy']
+    rev1_soft    (xquad_aspect_ref.py): (('use', 'python'),)
+
+B) ERTR-F01 Empty-Channel Static Denominator Bug:
+  Rev1 fusion_ref.tmm_exact_integer_fuse([[('skill-a', 100000)], []], [Fraction(1,1), Fraction(1,1)])
+  -> [('skill-a', '1/2', 0.5)] (denom=100000)
+
+C) ERTR-F02 Conditional Selective Risk vs Canonical Negative FPR:
+  Rev1 risk_coverage_curve at kappa>=0.80 (10 pos clean, 5 neg FP, 115 neg below threshold):
+    Pooled selective_risk = 5 / 15 = 0.333333; Neg-only selective_risk = 5 / 5 = 1.0
+    Canonical Negative FPR = 5 / 120 = 0.041667
+
+D) ERTR-F03 Non-Monotone Gate Contract Inconsistency:
+  Rev1 estimate_selective_confidence(top1_meta=30, top1_full=40, spec=4.9/10.0=0.49)
+  -> GateConfidenceResult(kappa=1.0, activate=False, margin_meta=25.0, margin_full=35.0, specificity_ratio=0.49, consensus=True)
+
+E) ERTR-F04 Token Budget Bypass:
+  Rev1 xquad_select_shortlist([100-token candidate], max_k=8, max_tokens=10)
+  -> [('S100', 0.9)] on BOTH 1-aspect and no-aspect paths.
+
+2. REV2 CORRECTIVE SUITE EXECUTION
+----------------------------------
+Command:
+$env:PYTHONPATH="D:\Z_shared\Gravity needs\decide\commandment_phase2\external_research_ertr_rev2\synthetic_ref_rev2"; python -V; python -m unittest discover -s "D:\Z_shared\Gravity needs\decide\commandment_phase2\external_research_ertr_rev2\synthetic_ref_rev2" -p "test_*.py" -v
+
+Exit Code: 0
+
+Verbatim Output:
+Python 3.13.5
+test_empty_channel_uses_active_weight_sum_not_static (test_ertr_rev2.TestERTRF01FusionMathematics.test_empty_channel_uses_active_weight_sum_not_static) ... ok
+test_within_query_ranking_strictly_invariant_across_denominators (test_ertr_rev2.TestERTRF01FusionMathematics.test_within_query_ranking_strictly_invariant_across_denominators) ... ok
+test_five_separated_estimators_and_negative_fpr_vs_selective_risk (test_ertr_rev2.TestERTRF02StatisticalCalibration.test_five_separated_estimators_and_negative_fpr_vs_selective_risk) ... ok
+test_sample_size_feasibility_and_cluster_correlation_anti_coverage (test_ertr_rev2.TestERTRF02StatisticalCalibration.test_sample_size_feasibility_and_cluster_correlation_anti_coverage) ... ok
+test_ineligible_specificity_forces_effective_confidence_zero (test_ertr_rev2.TestERTRF03ActivationContract.test_ineligible_specificity_forces_effective_confidence_zero) ... ok
+test_three_activation_hypotheses_are_non_equivalent (test_ertr_rev2.TestERTRF03ActivationContract.test_three_activation_hypotheses_are_non_equivalent) ... ok
+test_budget_enforced_across_every_path (test_ertr_rev2.TestERTRF04AndF05BudgetAndRuleLocks.test_budget_enforced_across_every_path) ... ok
+test_knapsack_counterexample_where_unweighted_greedy_suboptimal (test_ertr_rev2.TestERTRF04AndF05BudgetAndRuleLocks.test_knapsack_counterexample_where_unweighted_greedy_suboptimal) ... ok
+test_rule_locks_coverage_budget_and_infeasibility (test_ertr_rev2.TestERTRF04AndF05BudgetAndRuleLocks.test_rule_locks_coverage_budget_and_infeasibility) ... ok
+test_balanced_adversarial_suite_no_cherry_picking (test_ertr_rev2.TestERTRF07SharedEvidenceMatrix.test_balanced_adversarial_suite_no_cherry_picking) ... ok
+test_duplicate_id_rejected_and_matched_pre_vs_post_saturation (test_ertr_rev2.TestERTRF08BM25FIsolationAndSection9Aspects.test_duplicate_id_rejected_and_matched_pre_vs_post_saturation) ... ok
+test_section9_negation_coordinated_lists_quotes_code_and_five_plus_reqs (test_ertr_rev2.TestERTRF08BM25FIsolationAndSection9Aspects.test_section9_negation_coordinated_lists_quotes_code_and_five_plus_reqs) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.440s
+
+OK
+
+3. CLOPPER-PEARSON SAMPLE SIZE FEASIBILITY SNAPSHOT (ALPHA=0.05)
+----------------------------------------------------------------
+N=50,  errors=0, m=1  : UCB = 0.05815508 (> 5% cap! Minimum clean N for <=5% at m=1 is 59)
+N=120, errors=0, m=1  : UCB = 0.02465540
+N=120, errors=1, m=1  : UCB = 0.03892085
+N=120, errors=2, m=1  : UCB = 0.05153371 (> 5% cap)
+N=120, errors=0, m=20 : UCB = 0.04870291 (Bonferroni delta/20; min N = 117)
+N=120, errors=1, m=20 : UCB = 0.06641349 (> 5% cap)

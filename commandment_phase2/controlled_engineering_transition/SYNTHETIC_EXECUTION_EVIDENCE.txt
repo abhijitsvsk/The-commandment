@@ -1,0 +1,33 @@
+CONTROLLED ENGINEERING TRANSITION — SYNTHETIC EXECUTION EVIDENCE
+==================================================================
+Date: 2026-12-12
+Python Runtime: Python 3.13.5 (stdlib only, zero production imports, zero dataset/corpus reads)
+Notice: Synthetic tests ONLY; zero empirical retrieval superiority claimed on Commandment corpora.
+
+1. COMBINED WORKSTREAM A + WORKSTREAM B TEST SUITE
+--------------------------------------------------
+Command:
+$env:PYTHONPATH="D:\Z_shared\Gravity needs\decide\commandment_phase2\controlled_engineering_transition"; python -V; python -m unittest discover -s "D:\Z_shared\Gravity needs\decide\commandment_phase2\controlled_engineering_transition" -p "test_*.py" -v
+
+Exit Code: 0
+
+Verbatim Output:
+Python 3.13.5
+test_1_duplicate_canonical_ids_rejected (test_r1_r2_isolated_research.TestR1R2IsolatedResearch.test_1_duplicate_canonical_ids_rejected) ... ok
+test_2_and_7_deterministic_canonical_construction_and_tie_breaking (test_r1_r2_isolated_research.TestR1R2IsolatedResearch.test_2_and_7_deterministic_canonical_construction_and_tie_breaking) ... ok
+test_3_empty_fields_handled_without_division_error (test_r1_r2_isolated_research.TestR1R2IsolatedResearch.test_3_empty_fields_handled_without_division_error) ... ok
+test_4_global_vs_channel_specific_idf_difference (test_r1_r2_isolated_research.TestR1R2IsolatedResearch.test_4_global_vs_channel_specific_idf_difference) ... ok
+test_5_and_6_pre_vs_post_saturation_repeated_cross_field_evidence (test_r1_r2_isolated_research.TestR1R2IsolatedResearch.test_5_and_6_pre_vs_post_saturation_repeated_cross_field_evidence) ... ok
+test_8_frozen_gate_and_rule_priority_preserved_across_all_4_configs (test_r1_r2_isolated_research.TestR1R2IsolatedResearch.test_8_frozen_gate_and_rule_priority_preserved_across_all_4_configs) ... ok
+test_9_stdlib_only_and_zero_production_imports (test_r1_r2_isolated_research.TestR1R2IsolatedResearch.test_9_stdlib_only_and_zero_production_imports) ... ok
+test_closure_a01_prompt_byte_mutation_invalidates_seal_and_eval (test_trusted_eval_preflight.TestTrustedEvaluationPreflight.test_closure_a01_prompt_byte_mutation_invalidates_seal_and_eval) ... ok
+test_closure_a02_mandatory_eval_config_hash_enforcement (test_trusted_eval_preflight.TestTrustedEvaluationPreflight.test_closure_a02_mandatory_eval_config_hash_enforcement) ... ok
+test_closure_a03_reusable_seal_vs_atomic_single_use_permission_replay (test_trusted_eval_preflight.TestTrustedEvaluationPreflight.test_closure_a03_reusable_seal_vs_atomic_single_use_permission_replay) ... ok
+test_closure_a04_empty_governance_allowlist_and_incomplete_screening_rejected (test_trusted_eval_preflight.TestTrustedEvaluationPreflight.test_closure_a04_empty_governance_allowlist_and_incomplete_screening_rejected) ... ok
+test_duplicate_json_keys_and_quarantined_path_blocked (test_trusted_eval_preflight.TestTrustedEvaluationPreflight.test_duplicate_json_keys_and_quarantined_path_blocked) ... ok
+test_synthetic_trust_domain_never_confers_real_evaluation_authorized (test_trusted_eval_preflight.TestTrustedEvaluationPreflight.test_synthetic_trust_domain_never_confers_real_evaluation_authorized) ... ok
+
+----------------------------------------------------------------------
+Ran 13 tests in 0.391s
+
+OK

@@ -1,0 +1,40 @@
+ERTR REVISION 2 — MULTI-SCALE SYNTHETIC RESEARCH PIPELINE BENCHMARK EVIDENCE
+===============================================================================
+Label: SYNTHETIC_RESEARCH_PIPELINE_BENCHMARK_NOT_PRODUCTION
+Generated: 2026-12-12
+Script: commandment_phase2/external_research_ertr_rev2/synthetic_ref_rev2/research_pipeline_benchmark_rev2.py
+Python Interpreter: 3.13.5
+Platform: Windows-11-10.0.26300-SP0
+Processor: Intel64 Family 6 Model 170 Stepping 4, GenuineIntel (cpu_count=22)
+GC Policy: gc.disable() during timed loop, restored in finally
+Timing Method: time.perf_counter_ns(), nearest-rank ceil(p*N)-1
+Notice: Measures isolated synthetic catalogs ONLY. NOT production latency.
+
+Note on Rev1 Relabeling:
+  Original Rev1 timing (`test_synthetic_end_to_end_latency_budget`, 100 docs, p95=1.599ms) is
+  formally reclassified as PARTIAL_SYNTHETIC_MICROBENCHMARK because it duplicated one BM25F
+  channel across all 3 fusion channels and derived aspect probabilities from global scores.
+
+Included Pipeline Stages (9):
+  1. Query tokenization + hard-provider/rule check
+  2. Real aspect extraction (extract_aspects_ler_rev2)
+  3. Global 4-field pre-saturation BM25FRev2 (inverted postings)
+  4. Two independent single-field BM25FRev2 channels (core_action, name)
+  5. Exact integer TMM fusion (active weight denominator)
+  6. Independent per-aspect BM25F scoring on Top-24 candidates
+  7. Quantized selective gate evaluation (query-level + candidate-conditioned)
+  8. Strict token-budgeted rule-locked xQuAD shortlist selection (max_k=8)
+  9. Output dict materialization
+
+Excluded Stages:
+  - Production file I/O / profiles.json parsing (corpus indexed once upfront)
+  - Any external network call, neural encoder, or third-party library
+  - Production Commandment corpora / restricted datasets
+
+Observed Timing Results (80 warmup calls, 80 sorted synthetic queries x 5 reps = 400 timed calls per size):
+  N =    95 skills: P50 = 0.2913 ms | P95 =  0.5348 ms | P99 =   0.7310 ms | Max =   1.5372 ms
+  N =   250 skills: P50 = 0.5523 ms | P95 =  0.8440 ms | P99 =   1.2610 ms | Max =   2.3300 ms
+  N =   500 skills: P50 = 0.8148 ms | P95 =  1.3539 ms | P99 =   2.0308 ms | Max =   3.3514 ms
+  N = 1,000 skills: P50 = 1.3863 ms | P95 =  3.2171 ms | P99 =   6.4928 ms | Max =  11.5184 ms
+  N = 5,000 skills (exploratory stress test):
+                    P50 = 9.7640 ms | P95 = 39.0652 ms | P99 = 148.7886 ms | Max = 252.4691 ms

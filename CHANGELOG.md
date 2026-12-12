@@ -1,8 +1,27 @@
 # CHANGELOG — The Commandment Skill Router
 
-All notable architectural specifications, mathematical engines, sealed implementations, controlled experiments, failed interventions, dataset infrastructure, and governance milestones are recorded in this repository checkpoint (`2026-12-10`).
+All notable architectural specifications, mathematical engines, sealed implementations, controlled experiments, failed interventions, dataset infrastructure, and governance milestones are recorded in this repository checkpoint (`2026-12-12`).
 
-> **Data-Governance & Quarantine Notice:** This public GitHub checkpoint preserves approved specifications, stdlib Python 3.14.2 router/validator implementations, authored skill metadata/synonyms, synthetic test suites, aggregate metrics, manifests, and closure/audit reports. All raw historical prompt/label JSONL files, local prompt telemetry (`telemetry_*.jsonl`, `telemetry_drr_*.jsonl`), `Dev-Extension v1`, `WRITEX` batches, quarantined Confirmation Suites (`v1`–`v4`), local hook/session files (`.agents/`, `.agent-context/`), binary `.zip` archives, and credentials/secrets are strictly excluded via `.gitignore`.
+> **Data-Governance & Quarantine Notice:** This public GitHub checkpoint preserves approved specifications, stdlib Python 3.14.2 router/validator implementations, authored skill metadata/synonyms, isolated research/preflight references, synthetic test suites, aggregate metrics, manifests, audit records, and canonical master documentation. All raw historical prompt/label JSONL files, local prompt telemetry (`telemetry_*.jsonl`, `telemetry_drr_*.jsonl`), `Dev-Extension v1`, `WRITEX` batches, quarantined Confirmation Suites (`v1`–`v4`), third-party external repositories, local hook/session files (`.agents/`, `.agent-context/`), binary `.zip` archives, bytecode/caches (`__pycache__/`, `*.pyc`), and credentials/secrets are strictly excluded via `.gitignore`.
+
+---
+
+## [`MP-P0-01` / `MP-P0-02` — Master Project Reconciliation & Preserved Research] — 2026-12-12
+
+### Added & Reconciled (`commandment_master/`, `commandment_project_state_audit/`, & Pre-P1 Artifacts)
+- **Canonical Master Documentation System (`commandment_master/`):** Reconciled original Antigravity lexical firewall vision (`MASTER_PROJECT_CONTEXT.md`), separated Original vs. Current vs. 5-Layer Proposed Target architecture (`MASTER_ARCHITECTURE.md`), established proposed `P0`–`P9` master engineering roadmap (`MASTER_ENGINEERING_ROADMAP.md`, with `P2` and `P5` independently schedulable after `P1`), and compiled component/evidence/decision/blocker registers (`MASTER_COMPONENT_REGISTER.json`, `MASTER_EVIDENCE_INDEX.json`, `MASTER_DECISION_INDEX.md`, `MASTER_BLOCKER_REGISTER.md`).
+- **Independent Audit & Final Reconciliation (`P0_RECONCILIATION_REPORT.md`, `P0_FINAL_CORRECTIONS_REPORT.md`):**
+  - Preserved strict `P95 < 50.0 ms` (`AMD-D8-C` / `TRACK_B_DEV_V1`) while separating internal `route()` latency, process startup latency, e2e integration latency, and population-specific benchmark schedules (`8,000` vs `8,100` calls).
+  - Reconciled Frozen Router v5 (`E6_tau_9_0_full_12_0`) verified historical `0/42` CapGap (`AUTH-06`) vs. 5 rejected relaxed `E-6` configurations, retained `E1` historical eligibility and `B1`/`B2-B` as active fresh-dev comparators, and preserved `R1`–`R7` / `ERTR-07` / `Route 6.1` nomenclature.
+- **Preserved Research & Infrastructure Packages:**
+  - `commandment_phase2/track_b_drr/fresh_dev_v1_rev2/` & `fresh_dev_v1_rev2_closure/`: `TRACK_B_DEV_V1` Rev2 readiness protocol (`N=400`, zero authored prompts), empty `0 B` JSONL schema templates (narrow `.gitignore` exceptions applied), and `trust_boundary_closure.py`.
+  - `commandment_phase2/external_research_ertr/`, `external_research_ertr_rev2/`, & `external_research_ertr_rev2_closure/`: Closed external literature/repository research syntheses and isolated synthetic references (`BM25F`, fusion, budget/rule-locked `xQuAD`, LER aspect extraction, selective/candidate gates).
+  - `commandment_phase2/controlled_engineering_transition/`: Isolated Workstream A `trusted_eval_preflight.py` (`CLOSURE-A01..A04` synthetic checks, recording 5 open end-to-end enforcement limitations) and Workstream B `r1_r2_isolated_research.py` (`R1`/`R2` synthetic controls; empirical retrieval deltas untested).
+  - `commandment_project_state_audit/`: Preserved read-only state audit baseline.
+
+### Unresolved Blockers & Non-Claims Notice
+- **No Production Integration or Independent Qualification Claimed:** `.agents/hooks.json` remains strictly disabled (`"enabled": false`, targeting disposable `phase0_spike/spike_hook.py` only); Antigravity skill-filtering capabilities (`P2`) and non-CLI low-latency integration (`P4`) remain `UNVERIFIED`; `TRACK_B_DEV_V1` remains empty (`0` prompts) pending `D-DEV-AUTH-01`–`D-DEV-EVAL-01` & preflight hardening (`P5`); and zero candidate (`Router v4`, `Frozen Router v5`, or `DRR B2-A`) has passed fresh independent blind confirmation (`P7`).
+- **Pending Human Closures & Next Phase:** `P0_CLOSURE_PROPOSAL.md` and `P1_TASK_PROPOSAL.md` await formal human review prior to starting Phase `P1`.
 
 ---
 

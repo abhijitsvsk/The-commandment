@@ -1,0 +1,440 @@
+{
+  "schema_version": "commandment_component_inventory_v1",
+  "audit_date": "2026-12-12",
+  "git_head_commit": "f9f76e8e96d23d6962eaddcb0d8676a8e37dc2a1",
+  "repository_file_totals": {
+    "tracked": 414,
+    "untracked_standard": 85,
+    "ignored_on_disk": 468
+  },
+  "quarantine_compliance": "Zero quarantined/restricted dataset files were opened, read, or hashed.",
+  "components": [
+    {
+      "path": ".agents/hooks.json",
+      "category": "hooks_and_integration",
+      "status": "BLOCKED",
+      "operational_note": "Hook registration present with phase0-spike-hook.enabled=false; points to spike_hook.py, NOT production router.",
+      "bytes": 1077,
+      "git_state": "IGNORED",
+      "sha256": "14928F5D5965299C5C78E879A97AECD61AFDFA04CB9906F0EC9A14D52EE8CCAE"
+    },
+    {
+      "path": "phase0_spike/spike_hook.py",
+      "category": "integration_mechanism",
+      "status": "DEPRECATED",
+      "operational_note": "Disposable Phase 0 probe; does NOT import Router v4/v5/DRR. E2E spawn p95=406.793 ms exceeds 50 ms budget.",
+      "bytes": 11793,
+      "git_state": "TRACKED",
+      "sha256": "56FA4424E62273E4695CE254751F68BF2C4DD1AB325C8700F6293A35CF87F96F"
+    },
+    {
+      "path": "phase0_spike/test_fail_open.py",
+      "category": "test",
+      "status": "IMPLEMENTED",
+      "operational_note": "Verified fail-open PreInvocation behavior vs fail-closed malformed PreToolUse host behavior.",
+      "bytes": 3954,
+      "git_state": "TRACKED",
+      "sha256": "289377165354C6C0E38BB5E9DAE9F4B7672AF9631E0B71824FCBF417F997CE29"
+    },
+    {
+      "path": "commandment_phase1/build_inventory.py",
+      "category": "skill_management_utility",
+      "status": "IMPLEMENTED",
+      "operational_note": "Manual stdlib SKILL.md discovery across workspace, global, builtin, and plugin roots (static snapshot generator).",
+      "bytes": 9565,
+      "git_state": "TRACKED",
+      "sha256": "00B2C0881295AD4FD6664951A469E07213072F1256B78F862B5688E97AF8F34D"
+    },
+    {
+      "path": "commandment_phase1/skill_inventory.json",
+      "category": "skill_registry",
+      "status": "FROZEN",
+      "operational_note": "Static 97-entry inventory spanning 95 canonical skill IDs.",
+      "bytes": 568210,
+      "git_state": "TRACKED",
+      "sha256": "6722FEDF3388695FE079D2EC5450BC9A168244FF86E30D98C769440E2A284107"
+    },
+    {
+      "path": "commandment_phase1/profiles.json",
+      "category": "skill_registry",
+      "status": "FROZEN",
+      "operational_note": "97 profile texts containing 2 duplicate plugin entries (contextguard idx 0/86, retrieving-developer-knowledge idx 92/93).",
+      "bytes": 314049,
+      "git_state": "TRACKED",
+      "sha256": "FD1001C1177741BC74E9BC61D3A38627AD03CE2B17C42645CAC6FCD5EA198C1F"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/indexes/skill_metadata_router_v4.json",
+      "category": "skill_index",
+      "status": "FROZEN",
+      "operational_note": "Canonical 95-skill metadata index (avg 17.87 tokens).",
+      "bytes": 48245,
+      "git_state": "TRACKED",
+      "sha256": "6204EA03008BA2EAFEB6CAC2D321C4DFE07A75E7E3E459E4DF74B8C9FCC3FA4E"
+    },
+    {
+      "path": "commandment_phase2/router_v5/skill_metadata_router_v5.json",
+      "category": "skill_index",
+      "status": "FROZEN",
+      "operational_note": "Track A enriched 95-skill metadata (avg 50.83 tokens); caused +14 NegFPs under E-1 unisolated gate & regressed DEV-DIAG-022 in DRR.",
+      "bytes": 305842,
+      "git_state": "TRACKED",
+      "sha256": "D1831B347EB0E7406391925E27EFCDFBEFEADF2D4ADEF46E480C3225EF3026C6"
+    },
+    {
+      "path": "commandment_phase2/router_v5/v5_synonyms.json",
+      "category": "configuration",
+      "status": "FROZEN",
+      "operational_note": "30 domain-anchored synonym rules; E-2 delivered 0.0000 recall lift on N=370.",
+      "bytes": 23905,
+      "git_state": "TRACKED",
+      "sha256": "F5966FA5A8DA04E540AC1FD6E889AC72FF2FEB8A2A2EB006AF0C56523257219F"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/the_commandment_router.py",
+      "category": "router_implementation",
+      "status": "SUPERSEDED",
+      "operational_note": "Router v1 baseline (70% FPR / 80% CapGap in Suite v1).",
+      "bytes": 13589,
+      "git_state": "TRACKED",
+      "sha256": "1D171EEA4E04D1C8115B3EC7332D435E05182F595B6160B723A0A299868BACE2"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/the_commandment_router_v2.py",
+      "category": "router_implementation",
+      "status": "SUPERSEDED",
+      "operational_note": "Router v2 rejected on Confirmation Suite v2 (87.50% Macro Recall@8 < 90%).",
+      "bytes": 14619,
+      "git_state": "TRACKED",
+      "sha256": "33B00FBF4518C08DE36E23AED9F5AE6A207CE420160C1DDF13DD14B7D68C4F84"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/the_commandment_router_v3.py",
+      "category": "router_implementation",
+      "status": "SUPERSEDED",
+      "operational_note": "Router v3 rejected on Confirmation Suite v3 (82.81% Macro Recall@8 < 90%).",
+      "bytes": 16374,
+      "git_state": "TRACKED",
+      "sha256": "57F17E567CA75BA78B6910A6FBBA090B9C8D34133227281E8DC015A30D40F4CA"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/the_commandment_router_v4.py",
+      "category": "router_implementation",
+      "status": "FROZEN",
+      "operational_note": "Latest baseline implementation; rejected for prod on Suite v4 (85.07% Macro Recall@8 < 90%), 5.33% FPR, 0% CapGap, 2.966 ms in-process P95.",
+      "bytes": 20760,
+      "git_state": "TRACKED",
+      "sha256": "71503B3E22805FFFBBC22DFA4558F23D50AB178CA7BE58BC4257020B65C65F51"
+    },
+    {
+      "path": "route6_math_engine/math_engine.py",
+      "category": "experimental_infrastructure",
+      "status": "EXPERIMENTAL",
+      "operational_note": "Route 6.1 Milestone 1 Bernoulli/Poisson LLR optimizer (53/53 synthetic tests); unintegrated into PreInvocation routing; Milestone 2 unstarted.",
+      "bytes": 55956,
+      "git_state": "TRACKED",
+      "sha256": "D0FEAB4461B7F583AF038F58DFE69D40AC31028B89555BF6FBE908C454B1C410"
+    },
+    {
+      "path": "commandment_phase2/router_v5/the_commandment_router_v5.py",
+      "category": "router_implementation",
+      "status": "FROZEN",
+      "operational_note": "Track A candidate frozen as E6_tau_9_0_full_12_0 (reduces to E-1 metadata only; 9.87% FPR dev marginal headroom; AUTH-07 blocked).",
+      "bytes": 32481,
+      "git_state": "TRACKED",
+      "sha256": "979A8FB7B98BF8916A3CF960918267D3DC6B0A00715F3E72A3ED6A198A40CE4F"
+    },
+    {
+      "path": "commandment_phase2/router_v5/score_router_v5.py",
+      "category": "experimental_infrastructure",
+      "status": "ACTIVE",
+      "operational_note": "Canonical Track A / DRR scorer implementing activation(p) = gate_active OR len(top8)>0.",
+      "bytes": 12338,
+      "git_state": "TRACKED",
+      "sha256": "778BA57CFC3C0BABE220005B61B7F4FDA3CADCA6C89467EFA43C741EE2E935DC"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/drr_router.py",
+      "category": "router_implementation",
+      "status": "EXPERIMENTAL",
+      "operational_note": "Isolated Track B B0/B1/B2-A/B2-B router; B2-A achieved 96.65% Macro Recall, 0.66% FPR, 0/42 CapGap, 3.13 ms P95 on historical dev pool (unconfirmed on fresh/blind suites).",
+      "bytes": 7325,
+      "git_state": "TRACKED",
+      "sha256": "B04998F254B946535D09698F298BA9F3203331C9EC63DF13CB5AA41C93E938C6"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/drr_gate.py",
+      "category": "router_implementation",
+      "status": "EXPERIMENTAL",
+      "operational_note": "Immutable raw-Q0 frozen v4 gate wrapper.",
+      "bytes": 20317,
+      "git_state": "TRACKED",
+      "sha256": "551FCF2D5B0CAF8BB30933279E1C75816F42C471C686975C8AABEAB721A44BFC"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/drr_fusion.py",
+      "category": "router_implementation",
+      "status": "EXPERIMENTAL",
+      "operational_note": "Exact integer observed-max weighted fusion (1, 4/5, 6/5) & legacy RRF.",
+      "bytes": 8786,
+      "git_state": "TRACKED",
+      "sha256": "2D0A514875474EADFFFD07D0F6B9D6088E58700BED3CEA45FB3C5B20A5015651"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/drr_config.json",
+      "category": "configuration",
+      "status": "FROZEN",
+      "operational_note": "Pinned B0-B2 factorial config & SHA-256 inputs.",
+      "bytes": 2460,
+      "git_state": "TRACKED",
+      "sha256": "18C4FB6D47B044895F02B713D90CAFFD434FE5127AA629221D4FB30D0449D032"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1/",
+      "category": "experimental_infrastructure",
+      "status": "SUPERSEDED",
+      "operational_note": "Rev1 TRACK_B_DEV_V1 readiness templates superseded by fresh_dev_v1_rev2 after FDEV-01..06 audit.",
+      "file_count_excluding_pycache": 16,
+      "git_tracked_count": 16,
+      "git_untracked_count": 0,
+      "git_ignored_count": 1
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/validate_track_b_dev_v1.py",
+      "category": "experimental_infrastructure",
+      "status": "IMPLEMENTED",
+      "operational_note": "Rev2 N=400 validator (9/9 synthetic tests OK); awaiting D-DEV-AUTH-01/ANNOT-01/EVAL-01 and Rev2-closure trust fixes.",
+      "bytes": 59597,
+      "git_state": "UNTRACKED",
+      "sha256": "FB4AA017300C268218B3BE70B4519C0B2A07D9699F7E13A87C3634C1B71175C6"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2_closure/trust_boundary_closure.py",
+      "category": "experimental_infrastructure",
+      "status": "PROPOSED",
+      "operational_note": "Targeted FDEV-R2-01..03 trust-boundary closure prototype (6/6 synthetic tests OK).",
+      "bytes": 15927,
+      "git_state": "UNTRACKED",
+      "sha256": "CF389A7360878E6CF6671DCB0D0C764AD67A4E05D769FB2278CA74B899A9D5CB"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/trusted_eval_preflight.py",
+      "category": "experimental_infrastructure",
+      "status": "PROPOSED",
+      "operational_note": "Workstream A fail-closed evaluation preflight integrating CLOSURE-A01..A04 (6/6 tests OK).",
+      "bytes": 27615,
+      "git_state": "UNTRACKED",
+      "sha256": "16394A227AD64CE8D25DF984618441851C98E87B91CA128CEE9AFF188485D064"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/r1_r2_isolated_research.py",
+      "category": "research_artifact",
+      "status": "PROPOSED",
+      "operational_note": "Workstream B isolated B2-A / R1 / R2-Control / R2-Treatment synthetic engine (7/7 tests OK).",
+      "bytes": 18695,
+      "git_state": "UNTRACKED",
+      "sha256": "DB0C695D5FF22274C9BCCC5F2551EBEC3067179E90AD47CCECCE0EB9D4AB1BFA"
+    },
+    {
+      "path": "THE_COMMANDMENT_PROJECT_CONTEXT.md",
+      "category": "documentation",
+      "status": "SUPERSEDED",
+      "operational_note": "Phase 1.6A context overview (2026-10-25); superseded in current phase state by CHANGELOG.md and AUTH-01..06 logs.",
+      "bytes": 11758,
+      "git_state": "TRACKED",
+      "sha256": "6E90192CD8149C3FA298E48AC40833C0C66F198711FD1011819726B124BA2B16"
+    },
+    {
+      "path": "PROJECT_DECISIONS_AND_GUARDRAILS.md",
+      "category": "specification",
+      "status": "ACTIVE",
+      "operational_note": "Durable product gates (>=90% Recall@8, <=10% FPR, 0% CapGap, <=50ms), fail-open, zero-leakage rules.",
+      "bytes": 8519,
+      "git_state": "TRACKED",
+      "sha256": "61B39D3459B030C2000FB49AF4DCF36BD52FD2F065F510DB6ED39D040E839B0A"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "category": "documentation",
+      "status": "ACTIVE",
+      "operational_note": "Repository milestone synthesis up to 2026-12-10 checkpoint.",
+      "bytes": 11446,
+      "git_state": "TRACKED",
+      "sha256": "58B7321CE21F4E8C1730D783C33575AA665E0C720B98D2B348CB508030023B66"
+    },
+    {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log_v59.md",
+      "category": "authorization_record",
+      "status": "ACTIVE",
+      "operational_note": "Canonical ledger recording AUTH-01..AUTH-06 approvals and AUTH-07..11 prohibitions.",
+      "bytes": 428584,
+      "git_state": "TRACKED",
+      "sha256": "B24A55C9E910D9D6E103E84B5EE91A7A9BC8F7E9D1898D28AC8ED6FBB782E267"
+    },
+    {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_manifest_v61.json",
+      "category": "authorization_record",
+      "status": "ACTIVE",
+      "operational_note": "SHA-256 governance manifest accompanying Decision Log v59.",
+      "bytes": 107062,
+      "git_state": "TRACKED",
+      "sha256": "EC3CC8AAC435A5E96517B693DE1F359912D7C0F72A26B075C1D540AB9A04571E"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/track_b_authorization_receipt.json",
+      "category": "authorization_record",
+      "status": "ACTIVE",
+      "operational_note": "TRACK-B-AUTH-B0-B2-2026-12-09 authorization receipt.",
+      "bytes": 2676,
+      "git_state": "TRACKED",
+      "sha256": "93D55BC142914D4E058CB5332D7B3ED85675754CD0FCC5B574436D936CCF4E5C"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/track_b_historical_regression_auth_receipt.json",
+      "category": "authorization_record",
+      "status": "ACTIVE",
+      "operational_note": "TRACK-B-AUTH-HIST-REG-2026-12-09 historical N=370 regression authorization receipt.",
+      "bytes": 2152,
+      "git_state": "TRACKED",
+      "sha256": "E84EC3842471738E1048B2003AF19C2BD97B843CA740AD46068CA64F43D1C613"
+    },
+    {
+      "path": "commandment_phase2/external_research_ertr/",
+      "category": "research_artifact",
+      "status": "FROZEN",
+      "operational_note": "ERTR Rev1 research reports & synthetic refs (14 sources, 8 repos, 10/10 synthetic tests).",
+      "file_count_excluding_pycache": 22,
+      "git_tracked_count": 0,
+      "git_untracked_count": 22,
+      "git_ignored_count": 3
+    },
+    {
+      "path": "commandment_phase2/external_research_ertr_rev2/",
+      "category": "research_artifact",
+      "status": "FROZEN",
+      "operational_note": "ERTR Rev2 mathematical corrections, 5-scale synthetic benchmarks, 12/12 tests.",
+      "file_count_excluding_pycache": 18,
+      "git_tracked_count": 0,
+      "git_untracked_count": 18,
+      "git_ignored_count": 2
+    },
+    {
+      "path": "commandment_phase2/external_research_ertr_rev2_closure/",
+      "category": "research_artifact",
+      "status": "FROZEN",
+      "operational_note": "ERTR Rev2 closure addressing candidate coherence, LER counterexamples, benchmark disclosure, R1/R2 control chain (4/4 tests).",
+      "file_count_excluding_pycache": 6,
+      "git_tracked_count": 0,
+      "git_untracked_count": 6,
+      "git_ignored_count": 0
+    },
+    {
+      "path": "commandment_phase1/phase1_7_confirmation/",
+      "category": "quarantined_dataset",
+      "status": "BLOCKED",
+      "operational_note": "PERMANENTLY QUARANTINED consumed confirmation suites v1-v4 (AUTH-02 / Rule 3.1). Contents NOT opened.",
+      "file_count_excluding_pycache": 40,
+      "git_tracked_count": 0,
+      "git_untracked_count": 0,
+      "git_ignored_count": 40
+    },
+    {
+      "path": "commandment_phase1/blind_confirmation_prompts_v1.jsonl",
+      "category": "quarantined_dataset",
+      "status": "BLOCKED",
+      "operational_note": "PERMANENTLY QUARANTINED historical blind confirmation fixture. Contents NOT opened.",
+      "bytes": 12520,
+      "git_state": "IGNORED"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/dev_extension_handoff/",
+      "category": "quarantined_dataset",
+      "status": "BLOCKED",
+      "operational_note": "Dev-Extension v1 external commissioning area (AUTH-03 / AUTH-07 blocked). Contents NOT opened.",
+      "file_count_excluding_pycache": 6,
+      "git_tracked_count": 0,
+      "git_untracked_count": 0,
+      "git_ignored_count": 6
+    }
+  ],
+  "export_archives": [
+    {
+      "filename": "COMMANDMENT_CONTROLLED_ENGINEERING_TRANSITION_EXPORT.zip",
+      "bytes": 31831,
+      "sha256": "FE0695144884C067D97FCD98677C7420BEB5379F783EBF666F707C9978AAD847",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_DRR_B0_B2_IMPLEMENTATION_EXPORT.zip",
+      "bytes": 343178,
+      "sha256": "04BEC59ADB3029237A25DB73782514F55C93425E7A55F3540B6A4C4642B86813",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_DRR_HISTORICAL_REGRESSION_EXPORT.zip",
+      "bytes": 286684,
+      "sha256": "4948F483A710272A416C3942F1B29E62576E74BBDBF73D8604A5CC9522CA50F6",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_DRR_TRACK_B_ENGINEERING.zip",
+      "bytes": 11149,
+      "sha256": "2BC313FD34332A03DB2CF3E0C9290D9AAA00AB073583DAF35A940CABE5742E1D",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_ERTR_COMPREHENSIVE_RESEARCH_EXPORT.zip",
+      "bytes": 75730,
+      "sha256": "AD1E626C9830AED7F0CF71FA3E128FA1E2D8A7B5A56F87E35C655FD0A01E1F20",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_ERTR_RESEARCH_REV2_EXPORT.zip",
+      "bytes": 52197,
+      "sha256": "322A05B16B389E2C794D63AC08CB8E13D4F5F895D1D9619516087CA8AD0CFB21",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_ERTR_REV2_CLOSURE_EXPORT.zip",
+      "bytes": 15129,
+      "sha256": "03336743D6EB8FE2888EA8A266D99738829D473948BA4CD66318BA0C65EDA25B",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_ROUTER_V5_AUTH06_RESEARCH_EXPORT.zip",
+      "bytes": 543546,
+      "sha256": "A6D908CF81B4AE7626E77B4EBE7E3E7F17510B24B9F97FD031C5C6387A94C997",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_ROUTER_V5_RESEARCH_EXPORT.zip",
+      "bytes": 1133482,
+      "sha256": "48BB7C6D5D18AAA29FD1496F46962F21F89E7CF3D0FEBB4C8D204D992B67AE4F",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_ROUTER_V5_RESEARCH_HANDOFF.zip",
+      "bytes": 17947,
+      "sha256": "42682BC446D27B0698D9D035D8F446102E5B9266E4EFA6386AB984E1A995854A",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_TRACK_B_DEV_V1_READINESS_EXPORT.zip",
+      "bytes": 112343,
+      "sha256": "BB2EC1E51439042262211C81D40BE7B8CE29275CDD40F6A67410B3142D151E2D",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_TRACK_B_DEV_V1_READINESS_REV2_EXPORT.zip",
+      "bytes": 70537,
+      "sha256": "5863973839A3A660CDC0F301F4B16E42D6608E373C3AA2CB5B8842C3678E52AF",
+      "git_state": "IGNORED"
+    },
+    {
+      "filename": "COMMANDMENT_TRACK_B_DEV_V1_REV2_CLOSURE_EXPORT.zip",
+      "bytes": 11664,
+      "sha256": "5AFBD1F2961155DF96E44F9FE5F6B7399617D186CECABBC4D9B13427DA48A79C",
+      "git_state": "IGNORED"
+    }
+  ]
+}

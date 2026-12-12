@@ -1,0 +1,258 @@
+{
+  "schema_version": "commandment_master_component_register_v1",
+  "task_id": "MP-P0-01",
+  "generated_date": "2026-12-12",
+  "status_legend": [
+    "ACTIVE",
+    "IMPLEMENTED",
+    "EXPERIMENTAL",
+    "FROZEN",
+    "SUPERSEDED",
+    "PROPOSED",
+    "BLOCKED",
+    "QUARANTINED",
+    "UNVERIFIED"
+  ],
+  "components": [
+    {
+      "component_id": "CORE-GUARDRAILS",
+      "name": "Durable Project Decisions & Guardrails",
+      "layer": "Governance",
+      "source_path": "PROJECT_DECISIONS_AND_GUARDRAILS.md",
+      "version": "2026-10-25",
+      "implementation_status": "ACTIVE",
+      "authorization_status": "ENACTED",
+      "evidence": "Defines Recall@8 >= 90%, FPR <= 10%, fail-open > 50 ms semantics, zero post-hoc relaxation, phase separation, and stop triggers.",
+      "dependencies": [],
+      "known_limitations": [
+        "Predates Protocol v5 Amendment 1 (CapGap == 0%), AMD-D8-C (P95 < 50.0 ms strict), and DRR Track B."
+      ]
+    },
+    {
+      "component_id": "CORE-CONTEXT-CHARTER",
+      "name": "Original Project Context & Phase 1.6A Overview",
+      "layer": "Governance",
+      "source_path": "THE_COMMANDMENT_PROJECT_CONTEXT.md",
+      "version": "2026-10-25",
+      "implementation_status": "SUPERSEDED",
+      "authorization_status": "ENACTED_HISTORICAL",
+      "evidence": "Documents original Antigravity lexical firewall problem statement and Phase 0-2 vision.",
+      "dependencies": [],
+      "known_limitations": [
+        "Narrative claims Phase 1.6A is active and BM25+RRF is sole architecture; superseded operationally by CHANGELOG.md (2026-12-10) and DRR Track B."
+      ]
+    },
+    {
+      "component_id": "PHASE0-HOOK-CONFIG",
+      "name": "Antigravity Workspace Hooks Configuration",
+      "layer": "Platform Integration (L5)",
+      "source_path": ".agents/hooks.json",
+      "version": "phase0-spike-hook",
+      "implementation_status": "FROZEN",
+      "authorization_status": "DISABLED_PROHIBITED (AUTH-11 blocked)",
+      "sha256": "14928F5D5965299C5C78E879A97AECD61AFDFA04CB9906F0EC9A14D52EE8CCAE",
+      "evidence": "Line 3 verifies '\"enabled\": false'. Points solely to phase0_spike/spike_hook.py (PreInvocation 15s, PreToolUse/PostToolUse 10s).",
+      "dependencies": [
+        "PHASE0-SPIKE-HOOK"
+      ],
+      "known_limitations": [
+        "Gitignored (.agents/); does not connect to any Commandment router; enabling requires AUTH-11 and latency compliance."
+      ]
+    },
+    {
+      "component_id": "PHASE0-SPIKE-HOOK",
+      "name": "Phase 0 Integration Spike & Benchmarks",
+      "layer": "Platform Integration (L5)",
+      "source_path": "phase0_spike/spike_hook.py",
+      "version": "0.1-spike",
+      "implementation_status": "IMPLEMENTED",
+      "authorization_status": "DISPOSABLE_SPIKE_ONLY",
+      "evidence": "Verifies python_e2e_rec warm median 145.401 ms, p95 406.793 ms (benchmark_results.json L93-102); PreInvocation fails open while PreToolUse unmarshal failure fails closed (fail_open_results.json L27-31). Does not import routers.",
+      "dependencies": [
+        "PHASE0-HOOK-CONFIG"
+      ],
+      "known_limitations": [
+        "PreToolUse always allows read_file/view_file; python.exe CLI spawn violates < 50 ms budget by >8x."
+      ]
+    },
+    {
+      "component_id": "PHASE1-INVENTORY",
+      "name": "Local Skill Inventory Scanner & Profiles",
+      "layer": "Skill Infrastructure (L1) / Knowledge (L2)",
+      "source_path": "commandment_phase1/build_inventory.py",
+      "version": "phase1",
+      "implementation_status": "IMPLEMENTED",
+      "authorization_status": "ENACTED",
+      "evidence": "Produces profiles.json (97 records representing 95 unique skills) across workspace, global, built-in, and plugin SKILL.md files.",
+      "dependencies": [],
+      "known_limitations": [
+        "Manual execution only; includes 2 duplicate IDs (contextguard indices [0,86] where index 0 path is missing on disk; retrieving-developer-knowledge indices [92,93] v1.0.2 vs v1.0.3)."
+      ]
+    },
+    {
+      "component_id": "ROUTER-V4",
+      "name": "The Commandment Router v4 (Frozen Baseline)",
+      "layer": "Skill Intelligence (L3)",
+      "source_path": "commandment_phase2/architecture_investigation/the_commandment_router_v4.py",
+      "version": "v4",
+      "implementation_status": "FROZEN",
+      "authorization_status": "IMMUTABLE_BASELINE",
+      "sha256": "71503B3E22805FFFBBC22DFA4558F23D50AB178CA7BE58BC4257020B65C65F51",
+      "evidence": "Stdlib BM25 + RRF k=60 + raw Q0 gate (9.0, 6.0, 12.0). N=370 dev: 96.1039% Macro, 0.6579% FPR; Suite v4 (N=150): 85.07% Macro Recall@8 (< 90% target).",
+      "dependencies": [
+        "commandment_phase1/profiles.json",
+        "commandment_phase2/architecture_investigation/indexes/skill_metadata_router_v4.json"
+      ],
+      "known_limitations": [
+        "Missed 90% Recall@8 on Confirmation Suite v4 due to sparse metadata (17.87 mean tokens) and RRF rank compression."
+      ]
+    },
+    {
+      "component_id": "ROUTE-6-1",
+      "name": "Route 6.1 Mathematical Engine",
+      "layer": "Skill Intelligence (L3 - Historical Research)",
+      "source_path": "route6_math_engine/math_engine.py",
+      "version": "1.1.0 (Milestone 1)",
+      "implementation_status": "EXPERIMENTAL",
+      "authorization_status": "APPROVED_MILESTONE_1_ONLY",
+      "sha256": "D0FEAB4461B7F583AF038F58DFE69D40AC31028B89555BF6FBE908C454B1C410",
+      "evidence": "Bernoulli presence LLR + Coordinate Descent + PDN cross-check + Support(B)>=2 + matrix rank check; 53/53 math unit tests passing; 3.89 ms joint solve / 32-46 ms math benchmark.",
+      "dependencies": [],
+      "known_limitations": [
+        "Milestone 2 (NL evidence extractor) never built; cannot score raw prompts end-to-end (DEC-R6-11). Retained as separate historical mathematical architecture per P0-F08."
+      ]
+    },
+    {
+      "component_id": "ROUTER-V5-TRACK-A",
+      "name": "Frozen Router v5 Track A Candidate (E6_tau_9_0_full_12_0)",
+      "layer": "Skill Intelligence (L3 - Frozen Non-Active)",
+      "source_path": "commandment_phase2/router_v5/the_commandment_router_v5.py",
+      "version": "v5-track-a-E6-freeze",
+      "implementation_status": "FROZEN",
+      "authorization_status": "AUTH-06_CLOSED_AUTH-07_BLOCKED",
+      "sha256": "979A8FB7B98BF8916A3CF960918267D3DC6B0A00715F3E72A3ED6A198A40CE4F",
+      "evidence": "Frozen E6_tau_9_0_full_12_0 (candidate_freeze_manifest_v5.json 4ED04983...) passed ALL 4 N=370 dev targets: 96.9697% Macro, 9.8684% NegFPR (15/152), 0.0000% CapGap (0/42), 1.2807 ms P95. Only the 5 rejected relaxed E-6 thresholds failed CapGap (PH2-075) & FPR.",
+      "dependencies": [
+        "commandment_phase2/router_v5/skill_metadata_router_v5.json",
+        "commandment_phase2/router_v5/score_router_v5.py"
+      ],
+      "known_limitations": [
+        "Track A closed without AUTH-07 authorization because E-1 metadata enrichment added +14 negative FPs, leaving only 0.1316 pp headroom below 10% FPR; E-2/E-3 null effect; E-4 regressed GSD -11.11 pp."
+      ]
+    },
+    {
+      "component_id": "CANONICAL-SCORER-V5",
+      "name": "Canonical Scorer (score_router_v5.py)",
+      "layer": "Evaluation Infrastructure",
+      "source_path": "commandment_phase2/router_v5/score_router_v5.py",
+      "version": "v5-Rev2 (AMD-D8-A/C)",
+      "implementation_status": "FROZEN",
+      "authorization_status": "ENACTED_CANONICAL_SCORER",
+      "sha256": "778BA57CFC3C0BABE220005B61B7F4FDA3CADCA6C89467EFA43C741EE2E935DC",
+      "evidence": "Enforces activation(p) = gate_active(p) OR len(top8(p)) > 0 and FAIL_INVALID_RUN invariant across Track A, DRR, and TRACK_B_DEV_V1 Rev2.",
+      "dependencies": [],
+      "known_limitations": [
+        "Evaluates router output offline against labeled corpora; does not execute or score downstream agent tasks (ERTR-07)."
+      ]
+    },
+    {
+      "component_id": "DRR-TRACK-B-B0-B2",
+      "name": "DRR Track B Engine (B0, B1, B2-A, B2-B)",
+      "layer": "Skill Intelligence (L3 - Primary Research Candidate)",
+      "source_path": "commandment_phase2/track_b_drr/drr_router.py",
+      "version": "Track-B-B0-B2",
+      "implementation_status": "EXPERIMENTAL",
+      "authorization_status": "ENACTED_HIST_REG_ONLY (TRACK-B-AUTH-B0-B2 / HIST-REG)",
+      "sha256": "B04998F254B946535D09698F298BA9F3203331C9EC63DF13CB5AA41C93E938C6",
+      "evidence": "Decouples ImmutableGateEngine (drr_gate.py 551FCF2D...) from exact integer score_aware_fusion (drr_fusion.py 2D0A5148...). B2-A on N=370 dev: 96.6450% Macro Recall@8, 0.6579% FPR (1/152), 0/42 CapGap, 3.1305 ms internal P95.",
+      "dependencies": [
+        "commandment_phase2/track_b_drr/drr_config.json",
+        "commandment_phase1/profiles.json",
+        "skill_metadata_router_v4.json",
+        "skill_metadata_router_v5.json"
+      ],
+      "known_limitations": [
+        "Verified ONLY on historical N=370 dev pool (unconfirmed on fresh/blind datasets); inherits 97/95 last-positive duplicate handling in drr_fusion.py; zero Antigravity runtime hook adapter."
+      ]
+    },
+    {
+      "component_id": "TRACK-B-DEV-V1-REV2",
+      "name": "TRACK_B_DEV_V1 Readiness Validator Rev2 & Schemas",
+      "layer": "Evaluation Infrastructure (L1/P5)",
+      "source_path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/validate_track_b_dev_v1.py",
+      "version": "Rev2",
+      "implementation_status": "IMPLEMENTED",
+      "authorization_status": "ENACTED_INFRA_ONLY (D-DEV-PREP-02)",
+      "sha256": "FB4AA017300C268218B3BE70B4519C0B2A07D9699F7E13A87C3634C1B71175C6",
+      "evidence": "Enforces N=400 strata (60/60/100/100/50/30), bijection, role uniqueness, trigram >= 0.80 disposition check, and quarantine blocks; 9/9 synthetic tests passed.",
+      "dependencies": [
+        "TRACK_B_DEV_V1_PROPOSED_PROTOCOL_REV2.md"
+      ],
+      "known_limitations": [
+        "Dataset templates contain 0 authored prompts; L790-832/L1255-1299 trust-boundary weaknesses addressed separately in closure/preflight proposals (FDEV-R2-01..03); .gitignore omits ! exceptions for Rev2 empty JSONL templates."
+      ]
+    },
+    {
+      "component_id": "TRUSTED-EVAL-PREFLIGHT",
+      "name": "Workstream A Fail-Closed Trusted Evaluation Preflight",
+      "layer": "Evaluation Infrastructure (L1/P5)",
+      "source_path": "commandment_phase2/controlled_engineering_transition/trusted_eval_preflight.py",
+      "version": "Transition-v1",
+      "implementation_status": "PROPOSED",
+      "authorization_status": "SYNTHETIC_ONLY (D-DEV-PREFLIGHT-01 & FDEV-R2-02 unapproved)",
+      "sha256": "16394A227AD64CE8D25DF984618441851C98E87B91CA128CEE9AFF188485D064",
+      "evidence": "Single-read raw-byte hashing, external trust anchors, atomic ledger writes, and synthetic isolation (6/6 closure tests passed under Python 3.13.5).",
+      "dependencies": [
+        "trust_boundary_closure.py"
+      ],
+      "known_limitations": [
+        "Incomplete as end-to-end enforcement (P0-F06): external governance trust-root/HMAC custody out-of-band; misses per-stratum full schema checks of Rev2 validator; returns hashes rather than locking/feeding verified in-memory bytes directly to eval runner; no OS file-lock around ledger read-check-write concurrency; screened_historical_hashes not cryptographically bound to scan output; FDEV-R2-02 unapproved."
+      ]
+    },
+    {
+      "component_id": "R1-R2-ISOLATED-REF",
+      "name": "Workstream B Isolated R1/R2 Matched-Control Research Engine",
+      "layer": "Skill Intelligence (L3 - Research Hypothesis)",
+      "source_path": "commandment_phase2/controlled_engineering_transition/r1_r2_isolated_research.py",
+      "version": "Transition-v1",
+      "implementation_status": "PROPOSED",
+      "authorization_status": "SYNTHETIC_ONLY (P6 evaluation unapproved)",
+      "sha256": "DB0C695D5FF22274C9BCCC5F2551EBEC3067179E90AD47CCECCE0EB9D4AB1BFA",
+      "evidence": "Implements 4 matched synthetic comparators (B2-A, R1 canonical corpus, R2-Control global-IDF post-sat, R2-Treatment pre-sat BM25F); 7/7 synthetic tests passed under Python 3.13.5.",
+      "dependencies": [],
+      "known_limitations": [
+        "Synthetic catalog tests only; zero real-corpus delta measured; float64 prior to *10000 int quantization; R1 deduplication is unverified empirically on Commandment corpora (P0-F03)."
+      ]
+    },
+    {
+      "component_id": "ERTR-SYNTHETIC-REFS",
+      "name": "ERTR Research Reports & Synthetic Reference Prototypes (R3-R6)",
+      "layer": "Skill Knowledge/Intelligence (R3-R7 Research)",
+      "source_path": "commandment_phase2/external_research_ertr_rev2/synthetic_ref_rev2/",
+      "version": "ERTR Rev2 + Closure",
+      "implementation_status": "PROPOSED",
+      "authorization_status": "SYNTHETIC_ONLY (DEFERRED to R4/R6)",
+      "evidence": "14 external papers & 8 repositories audited; synthetic refs cover BM25F, active-weight fusion, strict-budgeted rule-locked xQuAD, LER aspect extraction, and candidate-conditioned gate.",
+      "dependencies": [
+        "commandment_phase2/external_research_ertr_rev2/ERTR_PROPOSED_EXPERIMENTAL_PROTOCOL_REV2.md"
+      ],
+      "known_limitations": [
+        "Zero real-corpus experiments permitted or executed; logged deferred issues DEF-R-01..06 (mixed negation, quadratic candidate margin, meta-only activation threshold edge, Rule-active target selection)."
+      ]
+    },
+    {
+      "component_id": "CONFIRMATION-QUARANTINE",
+      "name": "Quarantined Confirmation Suites (v1-v4) & Dev-Ext v1 / Annotation Batches",
+      "layer": "Restricted Data",
+      "source_path": "commandment_phase1/phase1_7_confirmation/",
+      "version": "Suites v1-v4",
+      "implementation_status": "QUARANTINED",
+      "authorization_status": "PERMANENT_QUARANTINE (AUTH-02 / AUTH-07+ blocked)",
+      "evidence": "Excluded via .gitignore and restricted path filters; Suite v4 (v4 router = 85.07%) permanently consumed and quarantined per AUTH-02 (decision_log_v59 §94).",
+      "dependencies": [],
+      "known_limitations": [
+        "Never read, hashed, or audited in MP-P0-01; access strictly prohibited."
+      ]
+    }
+  ]
+}

@@ -1,0 +1,118 @@
+{
+  "schema_version": "track_b_dev_v1_proposed_evaluation_matrix_rev2",
+  "status": "PROPOSED_PRE_AUTHORING_FREEZE — REQUIRES HUMAN APPROVAL BEFORE EXECUTION",
+  "protocol_revision": "TRACK_B_DEV_V1_PROPOSED_PROTOCOL_REV2",
+  "protocol_sha256": "8f96d6fe584349a762e8ef91afd8e2e5774275c98d5efe50c6e02d641f6b2eb6",
+  "target_dataset": "TRACK_B_DEV_V1 (N=400, N_req=200)",
+  "historical_preferred_research_candidate": "B2-A",
+  "no_new_algorithms_or_parameter_grids": true,
+  "frozen_runtime_inputs": {
+    "profiles_97_path": "commandment_phase1/profiles.json",
+    "profiles_97_sha256": "fd1001c1177741bc74e9bc61d3a38627ad03ce2b17c42645cac6fcd5ea198c1f",
+    "v4_metadata_path": "commandment_phase2/architecture_investigation/indexes/skill_metadata_router_v4.json",
+    "v4_metadata_sha256": "6204ea03008ba2eafeb6cac2d321c4dfe07a75e7e3e459e4df74b8c9fcc3fa4e",
+    "v5_enriched_metadata_path": "commandment_phase2/router_v5/skill_metadata_router_v5.json",
+    "v5_enriched_metadata_sha256": "d1831b347eb0e7406391925e27efcdfbefeadf2d4adef46e480c3225ef3026c6"
+  },
+  "frozen_candidate_configurations": {
+    "B0_and_Router_v4": {
+      "config_id": "B0",
+      "equivalent_reference": "Router v4 (verified 370/370 historical parity)",
+      "router_v4_sha256": "71503b3e22805fffbbc22dfa4558f23d50ab178ca7be58bc4257020b65c65f51",
+      "drr_config_sha256": "18c4fb6d47b044895f02b713d90caffd434fe5127aa629221d4fb30d0449d032",
+      "drr_gate_sha256": "551fcf2d5b0caf8bb30933279e1c75816f42c471c686975c8aabeab721a44bfc",
+      "drr_fusion_sha256": "2d0a514875474eadfffd07d0f6b9d6088e58700bed3cea45fb3c5b20a5015651",
+      "drr_router_sha256": "b04998f254b946535d09698f298ba9f3203331c9ec63df13cb5aa41c93e938c6",
+      "retrieval_metadata": "original",
+      "fusion_mode": "rrf",
+      "gate_mode": "frozen_v4_raw_q0 (9.0, 6.0, 12.0)"
+    },
+    "B1": {
+      "config_id": "B1",
+      "drr_config_sha256": "18c4fb6d47b044895f02b713d90caffd434fe5127aa629221d4fb30d0449d032",
+      "retrieval_metadata": "enriched",
+      "fusion_mode": "rrf",
+      "gate_mode": "frozen_v4_raw_q0 (9.0, 6.0, 12.0)"
+    },
+    "B2-A": {
+      "config_id": "B2-A",
+      "role": "Preferred historical research candidate from Track B historical regression",
+      "drr_config_sha256": "18c4fb6d47b044895f02b713d90caffd434fe5127aa629221d4fb30d0449d032",
+      "retrieval_metadata": "original",
+      "fusion_mode": "score_aware",
+      "gate_mode": "frozen_v4_raw_q0 (9.0, 6.0, 12.0)"
+    },
+    "B2-B": {
+      "config_id": "B2-B",
+      "drr_config_sha256": "18c4fb6d47b044895f02b713d90caffd434fe5127aa629221d4fb30d0449d032",
+      "retrieval_metadata": "enriched",
+      "fusion_mode": "score_aware",
+      "gate_mode": "frozen_v4_raw_q0 (9.0, 6.0, 12.0)"
+    },
+    "Frozen_Router_v5": {
+      "config_id": "E6_tau_9_0_full_12_0",
+      "candidate_freeze_manifest_sha256": "4ed04983698e14b5ae6e42a130713fbdcbe2c829204a2de827b99ed2a4c53743",
+      "the_commandment_router_v5_sha256": "979a8fb7b98bf8916a3cf960918267d3dc6b0a00715f3e72a3ed6a198a40ce4f",
+      "v5_experiment_config_sha256": "b4cc529aef812f9db73c1424b5b0c933ffede8307bdc66c3d7cc491530753df2",
+      "retrieval_metadata": "enriched (with unisolated enriched gate)",
+      "fusion_mode": "rrf",
+      "gate_mode": "v5 E6_tau_9_0_full_12_0 (9.0, 6.0, 12.0)"
+    }
+  },
+  "scorer_contract": {
+    "canonical_scorer_path": "commandment_phase2/router_v5/score_router_v5.py",
+    "canonical_scorer_sha256": "778ba57cfc3c0babe220005b61b7f4fda3cadca6c89467efa43c741ee2e935dc",
+    "acceptable_alternatives_in_canonical_recall": false,
+    "acceptable_alternatives_usage": "DIAGNOSTIC_ONLY",
+    "mandatory_metrics": [
+      "Macro Recall@8 (N=200)",
+      "Negative-Control FPR (N=120)",
+      "Capability-Gap Injection (N=50)",
+      "Strict P95 Latency < 50 ms (8000 calls)"
+    ],
+    "required_analyses": [
+      "Paired 2x2 factorial contrasts (B1-B0, B2-A-B0, B2-B-B1, B2-B-B2-A) and interaction (B2-B-B1)-(B2-A-B0)",
+      "Rule-triggered vs non-rule-triggered subgroup metrics",
+      "Gate-closed failure attribution vs Frozen Router v5",
+      "Multi-skill recovery and 3+-task completion (CMSR@8)",
+      "Hard-negative FPR (N=60) vs ordinary-negative FPR (N=60)",
+      "Cross-provider required recall (CPRR@8, N=30) & GCP bleed",
+      "Descriptive scenario-group paired bootstrap (10000 draws, seed=20261209, nearest-rank 2.5/97.5)"
+    ]
+  },
+  "proposed_selection_criteria": {
+    "mandatory_gates": {
+      "drr_exact_b0_gate_parity": true,
+      "hard_invariant_violations": 0,
+      "cap_gap_injections": 0,
+      "negative_fpr_max": 0.1,
+      "macro_recall_min": 0.9,
+      "p95_latency_lt_ms": 50.0
+    },
+    "comparative_gate_over_matched_control": {
+      "macro_recall_gain_min_pp": 0.5,
+      "single_recall_non_decrease": true,
+      "multi_recall_non_decrease": true,
+      "cmsr_non_decrease": true
+    },
+    "tie_break_order": [
+      "highest exact macro_recall",
+      "highest exact cmsr",
+      "lowest negative_fpr",
+      "fewer added components",
+      "lexical config_id"
+    ],
+    "aspirational_diagnostics_only": {
+      "negative_fpr": 0.03,
+      "p95_latency_ms": 10.0
+    },
+    "note": "Track B fresh-dev selection does not authorize production deployment or blind qualification (AUTH-07+)."
+  },
+  "latency_schedule": {
+    "python_version": "3.14.2",
+    "warmup": "400 prompts once (unrecorded)",
+    "timed_loop": "400 sorted prompts x 20 repetitions = 8000 timed calls",
+    "nearest_rank_p95_index": 7599,
+    "gc_policy": "gc.disable() in timed loop, restored in finally; record (prompt_id, rep_idx, elapsed_ns) in memory; retain all outliers"
+  }
+}

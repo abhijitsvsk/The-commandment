@@ -1,0 +1,92 @@
+{
+  "manifest_id": "router_v5_candidate_freeze_manifest_v1",
+  "created_at": "2026-12-09T21:31:30+05:30",
+  "authorization_basis": "AUTH-06 (Decision Log v59, Manifest v61)",
+  "qualification_status": "DEV_FEASIBLE_ONLY_NOT_INDEPENDENTLY_QUALIFIED_AUTH07_BLOCKED",
+  "selected_config_id": "E6_tau_9_0_full_12_0",
+  "selected_router_kwargs": {
+    "use_enriched_meta": true,
+    "use_synonyms": false,
+    "use_decomposition": false,
+    "use_hierarchy": false,
+    "tau_meta": 9.0,
+    "consensus_meta_min": 6.0,
+    "full_consensus_min": 12.0
+  },
+  "dev_pool_observed_metrics": {
+    "macro_recall_at_8": 0.9696969696969697,
+    "negative_fpr": 0.09868421052631579,
+    "negative_activations": 15,
+    "negative_total": 152,
+    "cap_gap_injections": 0,
+    "cap_gap_total": 42,
+    "p95_ms_nearest_rank_7599": 1.2807
+  },
+  "rejected_or_ineligible_configs": [
+    "E0_baseline",
+    "E1_metadata",
+    "E2_synonyms",
+    "E3_nmarrf_w_0_5",
+    "E3_nmarrf_w_0_8",
+    "E3_nmarrf_w_1_0",
+    "E4_hierarchy",
+    "E5_step_E-1",
+    "E6_tau_9_0_full_8_0",
+    "E6_tau_8_0_full_12_0",
+    "E6_tau_8_0_full_8_0",
+    "E6_tau_7_5_full_12_0",
+    "E6_tau_7_5_full_8_0"
+  ],
+  "frozen_artifacts": {
+    "the_commandment_router_v5.py": {
+      "path": "commandment_phase2/router_v5/the_commandment_router_v5.py",
+      "size_bytes": 32481,
+      "sha256": "979a8fb7b98bf8916a3cf960918267d3dc6b0a00715f3e72a3ed6a198a40ce4f"
+    },
+    "v5_decomposition.py": {
+      "path": "commandment_phase2/router_v5/v5_decomposition.py",
+      "size_bytes": 8033,
+      "sha256": "83fc7783bcd452d4eb0192bfcc281f910dd7e62223daeca93020c1bccc08c567"
+    },
+    "v5_retrieval.py": {
+      "path": "commandment_phase2/router_v5/v5_retrieval.py",
+      "size_bytes": 10502,
+      "sha256": "7b1c3e33be70a6a45cb5faf279eae02d44eae42874964036ac0e330fa7006699"
+    },
+    "v5_metadata.py": {
+      "path": "commandment_phase2/router_v5/v5_metadata.py",
+      "size_bytes": 15433,
+      "sha256": "e2ca9985b92880f3ef70815904a2d15f9b88d87a2e11fc0b3341aeca61cc0cf1"
+    },
+    "v5_synonyms.py": {
+      "path": "commandment_phase2/router_v5/v5_synonyms.py",
+      "size_bytes": 4067,
+      "sha256": "3dd68fa7e6ee6b16380cfca90da66c92703d784ba89b5c165d112599ee035001"
+    },
+    "skill_metadata_router_v5.json": {
+      "path": "commandment_phase2/router_v5/skill_metadata_router_v5.json",
+      "size_bytes": 305842,
+      "sha256": "d1831b347eb0e7406391925e27efcdfbefeadf2d4adef46e480c3225ef3026c6"
+    },
+    "v5_synonyms.json": {
+      "path": "commandment_phase2/router_v5/v5_synonyms.json",
+      "size_bytes": 23905,
+      "sha256": "f5966fa5a8da04e540ac1fd6e889ac72ff2feb8a2a2eb006af0c56523257219f"
+    },
+    "v5_experiment_config.json": {
+      "path": "commandment_phase2/router_v5/v5_experiment_config.json",
+      "size_bytes": 3746,
+      "sha256": "b4cc529aef812f9db73c1424b5b0c933ffede8307bdc66c3d7cc491530753df2"
+    },
+    "score_router_v5.py": {
+      "path": "commandment_phase2/router_v5/score_router_v5.py",
+      "size_bytes": 12338,
+      "sha256": "778ba57cfc3c0babe220005b61b7f4fda3cadca6c89467efa43c741ee2e935dc"
+    },
+    "benchmark_latency_v5.py": {
+      "path": "commandment_phase2/router_v5/benchmark_latency_v5.py",
+      "size_bytes": 6872,
+      "sha256": "ba3bd48c65be91f73f48d16d8e93e22b61acb4b32d0f60c0ded6ab85d807fffe"
+    }
+  }
+}

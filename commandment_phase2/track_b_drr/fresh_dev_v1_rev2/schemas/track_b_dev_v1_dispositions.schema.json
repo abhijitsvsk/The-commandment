@@ -1,0 +1,59 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "TRACK_B_DEV_V1 Near-Duplicate Disposition Schema (Revision 2)",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema_version", "dataset_name", "trigram_jaccard_threshold", "dispositions"],
+  "properties": {
+    "schema_version": {
+      "type": "string",
+      "const": "track_b_dev_v1_dispositions_rev2"
+    },
+    "dataset_name": {
+      "type": "string",
+      "const": "TRACK_B_DEV_V1"
+    },
+    "trigram_jaccard_threshold": {
+      "type": "number",
+      "const": 0.8
+    },
+    "dispositions": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": [
+          "scope",
+          "pair_id_a",
+          "pair_id_b",
+          "prompt_a_sha256",
+          "prompt_b_sha256",
+          "measured_trigram_jaccard",
+          "reviewer_id",
+          "decision",
+          "rationale"
+        ],
+        "properties": {
+          "scope": {
+            "type": "string",
+            "enum": ["INTRA_DATASET", "HISTORICAL_OVERLAP"]
+          },
+          "pair_id_a": {"type": "string", "minLength": 3},
+          "pair_id_b": {"type": "string", "minLength": 3},
+          "prompt_a_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "prompt_b_sha256": {"type": "string", "pattern": "^[0-9a-f]{64}$"},
+          "measured_trigram_jaccard": {"type": "number", "minimum": 0.8, "maximum": 1.0},
+          "reviewer_id": {
+            "type": "string",
+            "pattern": "^[A-Za-z0-9][A-Za-z0-9_.-]{2,63}$"
+          },
+          "decision": {
+            "type": "string",
+            "enum": ["KEEP_DISTINCT", "FALSE_POSITIVE_OVERLAP"]
+          },
+          "rationale": {"type": "string", "minLength": 10}
+        }
+      }
+    }
+  }
+}

@@ -28,6 +28,8 @@ phase0_spike/probe_transcript.py
 # Preserve ONLY the zero-byte empty TRACK_B_DEV_V1 schema templates
 !commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_prompts.template.jsonl
 !commandment_phase2/track_b_drr/fresh_dev_v1/templates/track_b_dev_v1_labels.template.jsonl
+!commandment_phase2/track_b_drr/fresh_dev_v1_rev2/templates/track_b_dev_v1_prompts.template.jsonl
+!commandment_phase2/track_b_drr/fresh_dev_v1_rev2/templates/track_b_dev_v1_labels.template.jsonl
 
 # Restricted, quarantined, blind, WRITEX, Dev-Extension v1, & internal authoring scratch
 commandment_phase1/phase1_7_confirmation/

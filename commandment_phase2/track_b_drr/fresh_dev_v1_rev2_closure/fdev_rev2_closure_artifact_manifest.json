@@ -1,0 +1,33 @@
+{
+  "schema_version": "closure_artifact_manifest_v1",
+  "generated_date": "2026-12-12",
+  "python_version_verified": "3.13.5",
+  "preserved_base_package": "fresh_dev_v1_rev2",
+  "preserved_base_manifest_relpath": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/track_b_dev_v1_rev2_artifact_manifest.json",
+  "preserved_base_manifest_sha256": "692C0B940D4A7323723AAF968E5A6DB1A2499CBDD063BA23612CC24DEAE801FF",
+  "preserved_base_export_zip": "COMMANDMENT_TRACK_B_DEV_V1_READINESS_REV2_EXPORT.zip",
+  "preserved_base_export_zip_sha256": "5863973839A3A660CDC0F301F4B16E42D6608E373C3AA2CB5B8842C3678E52AF",
+  "artifact_count": 4,
+  "artifacts": [
+    {
+      "relative_path": "FDEV_REV2_CLOSURE_REPORT.md",
+      "bytes": 4031,
+      "sha256": "0153DEF5B2A250063309D32B4D245A80A5DEB8CFEED171A58C0BF24150FE68B1"
+    },
+    {
+      "relative_path": "TEST_EVIDENCE_FDEV_CLOSURE.txt",
+      "bytes": 1852,
+      "sha256": "D0DED05579DED0591D4C1D606DE98A718AC46D9FA4807CF836337E93173684DF"
+    },
+    {
+      "relative_path": "test_validate_track_b_dev_v1_closure.py",
+      "bytes": 10694,
+      "sha256": "EE96A322EAA840FEA54B6706A61DABC86645219442EDCFBFD8534AA68E818048"
+    },
+    {
+      "relative_path": "trust_boundary_closure.py",
+      "bytes": 15927,
+      "sha256": "CF389A7360878E6CF6671DCB0D0C764AD67A4E05D769FB2278CA74B899A9D5CB"
+    }
+  ]
+}

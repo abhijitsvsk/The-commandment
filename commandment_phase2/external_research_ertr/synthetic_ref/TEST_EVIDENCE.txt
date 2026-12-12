@@ -1,0 +1,42 @@
+ERTR SYNTHETIC REFERENCE IMPLEMENTATION TEST & LATENCY EVIDENCE
+=================================================================
+Generated: 2026-12-12
+Python Runtime: Python 3.13.5 (stdlib only, zero third-party packages, zero production imports)
+Scope: Isolated synthetic math verification ONLY (zero Commandment corpora read, zero production router imports)
+
+1. UNIT TEST SUITE
+------------------
+Command:
+$env:PYTHONPATH="D:\Z_shared\Gravity needs\decide\commandment_phase2\external_research_ertr\synthetic_ref"; python -V; python -m unittest discover -s "D:\Z_shared\Gravity needs\decide\commandment_phase2\external_research_ertr\synthetic_ref" -p "test_*.py" -v
+
+Exit Code: 0
+
+Verbatim Output:
+Python 3.13.5
+test_pre_saturation_bounds_repetition_vs_linear_sum (test_ertr_synthetic.TestBM25FReference.test_pre_saturation_bounds_repetition_vs_linear_sum) ... ok
+test_unrelated_field_avgdl_isolation (test_ertr_synthetic.TestBM25FReference.test_unrelated_field_avgdl_isolation) ... ok
+test_mm_vs_tmm_outlier_sensitivity (test_ertr_synthetic.TestFusionComparators.test_mm_vs_tmm_outlier_sensitivity) ... ok
+test_tmm_preserves_magnitude_where_rrf_compresses (test_ertr_synthetic.TestFusionComparators.test_tmm_preserves_magnitude_where_rrf_compresses) ... ok
+test_zscore_singleton_degeneracy_vs_tmm (test_ertr_synthetic.TestFusionComparators.test_zscore_singleton_degeneracy_vs_tmm) ... ok
+test_clopper_pearson_and_sgr_threshold (test_ertr_synthetic.TestSelectiveGate.test_clopper_pearson_and_sgr_threshold) ... ok
+test_generic_vocabulary_negative_suppression_and_margin (test_ertr_synthetic.TestSelectiveGate.test_generic_vocabulary_negative_suppression_and_margin) ... ok
+test_open_vocabulary_extraction_without_verb_allowlist (test_ertr_synthetic.TestXQuADAspectSelection.test_open_vocabulary_extraction_without_verb_allowlist) ... ok
+test_synthetic_end_to_end_latency_budget (test_ertr_synthetic.TestXQuADAspectSelection.test_synthetic_end_to_end_latency_budget) ... ok
+test_xquad_beats_cumulative_nmarrf_on_3_intent_synthetic_pool (test_ertr_synthetic.TestXQuADAspectSelection.test_xquad_beats_cumulative_nmarrf_on_3_intent_synthetic_pool) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 0.147s
+
+OK
+
+2. SYNTHETIC END-TO-END LATENCY BENCHMARK
+-----------------------------------------
+Setup: N=100 synthetic 3-field profiles (3 name tokens, 18 meta tokens, 95 full tokens per profile) scored across 100 queries (after 10-query warmup, gc disabled during per-query timing with time.perf_counter_ns()).
+Pipeline exercised per query:
+  BM25FReference.score_query -> tmm_exact_integer_fuse (3 channels) -> estimate_selective_confidence -> extract_soft_aspects -> xquad_select_shortlist(max_k=8)
+
+Measured Synthetic Results (Python 3.13.5, Windows):
+  n=100 p50=1.126ms p95=1.599ms p99=1.840ms max=1.873ms
+
+Interpretation Note:
+  These latency figures apply strictly to the isolated 100-doc synthetic pipeline; real Commandment profile token counts (specifically body length if full SKILL.md bodies are indexed) must still be benchmarked under the phased Track B protocol before integration.

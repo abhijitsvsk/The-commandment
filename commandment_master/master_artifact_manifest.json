@@ -1,0 +1,103 @@
+{
+  "task_id": "MP-P0-02",
+  "generated_date": "2026-12-12",
+  "artifact_count": 16,
+  "artifacts": [
+    {
+      "filename": "MASTER_ARCHITECTURE.md",
+      "relative_path": "commandment_master/MASTER_ARCHITECTURE.md",
+      "bytes": 8578,
+      "sha256": "9052F4266D35FF9B53C410DB9FCEA3120735B06D9E056C6E149C22A9D6AA3CBF"
+    },
+    {
+      "filename": "MASTER_BLOCKER_REGISTER.md",
+      "relative_path": "commandment_master/MASTER_BLOCKER_REGISTER.md",
+      "bytes": 5792,
+      "sha256": "2447779927A4540AC4D1AEB4C631832CAE996926127FCF1D4C681A21EA9E7DC4"
+    },
+    {
+      "filename": "MASTER_COMPONENT_REGISTER.json",
+      "relative_path": "commandment_master/MASTER_COMPONENT_REGISTER.json",
+      "bytes": 14056,
+      "sha256": "26E382425442496DCF9A76D4BA0196AB34113751E906C3BDFB877195722AD9C2"
+    },
+    {
+      "filename": "MASTER_DECISION_INDEX.md",
+      "relative_path": "commandment_master/MASTER_DECISION_INDEX.md",
+      "bytes": 12028,
+      "sha256": "2D5410FDDF1AF8D646A3A8799E23C7D13B2A605EE745B3286042FBFE1F56DA7E"
+    },
+    {
+      "filename": "MASTER_ENGINEERING_ROADMAP.md",
+      "relative_path": "commandment_master/MASTER_ENGINEERING_ROADMAP.md",
+      "bytes": 6069,
+      "sha256": "AB139B7A1B69F053C61392145BFAA6A6CA292C19DAD14D434BD657664EBAFB6B"
+    },
+    {
+      "filename": "MASTER_EVIDENCE_INDEX.json",
+      "relative_path": "commandment_master/MASTER_EVIDENCE_INDEX.json",
+      "bytes": 10528,
+      "sha256": "3AECB13640471908976BE03AA32A2AB714E4883001663814D42061DC619B9CA7"
+    },
+    {
+      "filename": "MASTER_PROJECT_CONTEXT.md",
+      "relative_path": "commandment_master/MASTER_PROJECT_CONTEXT.md",
+      "bytes": 6717,
+      "sha256": "4C2980890C0010A156419A939F124D114A4339A60E5C2304AAC88D8F8A99556B"
+    },
+    {
+      "filename": "P0_CLOSURE_PROPOSAL.md",
+      "relative_path": "commandment_master/P0_CLOSURE_PROPOSAL.md",
+      "bytes": 3561,
+      "sha256": "90CAC09C3BB9C7C604DDF153C4CDF970290979372E14B2FE8436504721586018"
+    },
+    {
+      "filename": "P0_FINAL_CORRECTIONS_REPORT.md",
+      "relative_path": "commandment_master/P0_FINAL_CORRECTIONS_REPORT.md",
+      "bytes": 4876,
+      "sha256": "41A145105777FEE35FB885753350AABB80640E6CAA2B3ABDECFEBE56B4C2FF55"
+    },
+    {
+      "filename": "P0_RECONCILIATION_REPORT.md",
+      "relative_path": "commandment_master/P0_RECONCILIATION_REPORT.md",
+      "bytes": 13397,
+      "sha256": "F70E8C1F533FA4BCD790AC656DC2A9E43C4696FF512D52875A5B7B4801AC490F"
+    },
+    {
+      "filename": "P1_TASK_PROPOSAL.md",
+      "relative_path": "commandment_master/P1_TASK_PROPOSAL.md",
+      "bytes": 6676,
+      "sha256": "B3CFA53883A934F56134F9AC66DFA99CBEE2E22DE552992875C3B17A2557DED5"
+    },
+    {
+      "filename": "PROTECTED_BASELINE_VERIFICATION_REPORT.md",
+      "relative_path": "commandment_master/PROTECTED_BASELINE_VERIFICATION_REPORT.md",
+      "bytes": 4124,
+      "sha256": "5FDB3478761651EB99792E8212926480E5CEA9D4E2E5B72BEA9E472DA4D420B4"
+    },
+    {
+      "filename": "REPO_CHECKPOINT_PROPOSAL.md",
+      "relative_path": "commandment_master/REPO_CHECKPOINT_PROPOSAL.md",
+      "bytes": 5267,
+      "sha256": "DD8EBD842C368A587CAFAF609DD9C79852A2D16722DE5FCB3C4CD7B791F1C9FA"
+    },
+    {
+      "filename": "SOURCE_AND_EVIDENCE_REGISTER.json",
+      "relative_path": "commandment_master/SOURCE_AND_EVIDENCE_REGISTER.json",
+      "bytes": 7929,
+      "sha256": "22546DFFB31648D7550BD1318029F1E5F3C9BC5FC0D8F86200CE57C8CCB7ACE1"
+    },
+    {
+      "filename": "STAGED_FILE_INCLUSION_EXCLUSION_REGISTER.json",
+      "relative_path": "commandment_master/STAGED_FILE_INCLUSION_EXCLUSION_REGISTER.json",
+      "bytes": 33493,
+      "sha256": "47D7B8EEA777256EB6CF02A01A7ACD7E67DFA90C0F7D773A175A3F10A7428395"
+    },
+    {
+      "filename": "SYNTHETIC_TEST_EVIDENCE.txt",
+      "relative_path": "commandment_master/SYNTHETIC_TEST_EVIDENCE.txt",
+      "bytes": 12243,
+      "sha256": "FECC2D52C1A40AAB505E9375F0B7AAEA8385D763F5B42D3C7298D5788EDA604F"
+    }
+  ]
+}

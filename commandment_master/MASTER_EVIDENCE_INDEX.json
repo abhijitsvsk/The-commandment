@@ -1,0 +1,161 @@
+{
+  "schema_version": "commandment_master_evidence_index_v1",
+  "task_id": "MP-P0-01",
+  "generated_date": "2026-12-12",
+  "distinction_notice": "Evidence is strictly partitioned into FOUR non-equivalent tiers: (1) HISTORICAL_DEVELOPMENT (diagnostic only; reused pool, NOT independent confirmation), (2) FRESH_DEVELOPMENT (TRACK_B_DEV_V1 template/schema only; 0 prompts authored), (3) SYNTHETIC_VERIFICATION (unit/preflight/microbench invariants only; zero empirical claim on Commandment corpora), and (4) INDEPENDENT_CONFIRMATION (historical Suite v4 closed fail or future AUTH-07+/D-B6+ blocked).",
+  "evidence_records": [
+    {
+      "evidence_id": "EV-PHASE0-LATENCY-FAILOPEN",
+      "tier": "SYNTHETIC_VERIFICATION",
+      "population": "Phase 0 disposable spike harness (29/50/19 benchmark trials + 6 fail-open fault injections)",
+      "scope": "Antigravity CLI hook invocation timing & unmarshal fault handling",
+      "configuration": ".agents/hooks.json (disabled post-test) + phase0_spike/spike_hook.py",
+      "metrics": {
+        "python_startup_cold_ms": 82.636,
+        "python_startup_warm_p95_ms": 105.291,
+        "python_e2e_empty_warm_p95_ms": 235.8,
+        "python_e2e_rec_warm_median_ms": 145.401,
+        "python_e2e_rec_warm_p95_ms": 406.793,
+        "node_e2e_rec_warm_p95_ms": 193.505,
+        "in_process_index_lookup_p95_ms": 0.351,
+        "malformed_stdout_behavior": "PreInvocation fails open; PreToolUse fails closed"
+      },
+      "artifact_hashes": {
+        "phase0_spike/benchmark_results.json": "VERIFIED_ON_DISK",
+        "phase0_spike/fail_open_results.json": "VERIFIED_ON_DISK"
+      },
+      "verification_level": "VERIFIED",
+      "limitations": [
+        "spike_hook.py does not import any Commandment router; measurements establish CLI spawn overhead only."
+      ]
+    },
+    {
+      "evidence_id": "EV-CONF-V4-ROUTER-V4",
+      "tier": "INDEPENDENT_CONFIRMATION",
+      "population": "Phase 1.7 Confirmation Suite v4 (N=150; permanently quarantined per AUTH-02)",
+      "scope": "Independent blind confirmation of Router v4 (summarized via existing authorized reports ONLY; suite files NEVER read)",
+      "configuration": "commandment_phase2/architecture_investigation/the_commandment_router_v4.py",
+      "metrics": {
+        "macro_recall_at_8_pct": 85.07,
+        "single_recall_pct": 86.67,
+        "multi_recall_pct": 82.41,
+        "negative_fpr_pct": 5.33,
+        "cap_gap_pct": 0.0,
+        "p95_internal_ms": 2.966
+      },
+      "artifact_hashes": {
+        "commandment_phase2/architecture_investigation/the_commandment_router_v4.py": "71503B3E22805FFFBBC22DFA4558F23D50AB178CA7BE58BC4257020B65C65F51"
+      },
+      "verification_level": "VERIFIED_FROM_AUTHORIZED_SUMMARY",
+      "limitations": [
+        "Failed mandatory >= 90% Macro Recall@8 target; raw Suite v4 files remain permanently quarantined and uninspected."
+      ]
+    },
+    {
+      "evidence_id": "EV-ROUTE6-1-M1",
+      "tier": "SYNTHETIC_VERIFICATION",
+      "population": "Route 6.1 synthetic mathematical fixtures (1-unique-group, 2-unique-groups, rank-deficient, cancellation traps)",
+      "scope": "Bernoulli LLR objective, Coordinate Descent vs PDN, Companion Support(B)>=2, matrix conditioning",
+      "configuration": "route6_math_engine/math_engine.py (Milestone 1)",
+      "metrics": {
+        "unit_tests_passed": "53/53 (exit 0)",
+        "joint_solve_8comp_25grp_ms": 3.89,
+        "isolated_math_bench_range_ms": "32-46 (excludes NL extraction)"
+      },
+      "artifact_hashes": {
+        "route6_math_engine/math_engine.py": "D0FEAB4461B7F583AF038F58DFE69D40AC31028B89555BF6FBE908C454B1C410"
+      },
+      "verification_level": "VERIFIED_FROM_REPORT",
+      "limitations": [
+        "Milestone 2 (NL evidence extractor) never built; zero corpus evaluation metrics."
+      ]
+    },
+    {
+      "evidence_id": "EV-TRACK-A-AUTH06-E0-TO-E6",
+      "tier": "HISTORICAL_DEVELOPMENT",
+      "population": "Historical Dev Pool Aggregate N=370 (Frozen_Phase2=80, Diagnostic_v1=30, Diagnostic_v2=160, Validation_v1=100; N_req=154, Neg=152, CapGap=42, Cross=22)",
+      "scope": "AUTH-06 14-config Track A experiment (E-0 through E-6) scored via score_router_v5.py",
+      "configuration": "Router v5 Track A (E6_tau_9_0_full_12_0 frozen vs 5 relaxed E-6 configs + E-0..E-5)",
+      "metrics": {
+        "E0_baseline": {"macro_recall": 0.961039, "neg_fpr": 0.006579, "cap_gap": 0.0, "p95_ms": 0.9086},
+        "E2_synonyms": {"macro_recall": 0.961039, "neg_fpr": 0.006579, "cap_gap": 0.0, "p95_ms": 1.4702, "status": "REJECTED_NULL_DELTA"},
+        "E3_nmarrf_best": {"macro_recall": 0.961039, "neg_fpr": 0.006579, "cap_gap": 0.0, "status": "REJECTED_NULL_DELTA"},
+        "E4_hierarchy": {"macro_recall": 0.954545, "gsd_recall": 0.703704, "neg_fpr": 0.006579, "status": "REJECTED_GSD_REGRESSION"},
+        "E6_tau_9_0_full_12_0_FROZEN": {"macro_recall": 0.969697, "neg_fpr": 0.098684, "neg_fp_count": "15/152", "cap_gap": 0.0, "cap_gap_count": "0/42", "p95_ms": 1.2807, "status": "PASSED_DEV_FEASIBILITY_ONLY_AUTH07_BLOCKED"},
+        "E6_relaxed_5_configs": {"neg_fpr_range": "0.118421-0.177632 (18-27/152)", "cap_gap": "0.023810 (1/42 PH2-075)", "status": "REJECTED_INFEASIBLE"}
+      },
+      "artifact_hashes": {
+        "commandment_phase2/router_v5/candidate_freeze_manifest_v5.json": "4ED04983698E14B5AE6E42A130713FBDCBE2C829204A2DE827B99ED2A4C53743",
+        "commandment_phase2/router_v5/the_commandment_router_v5.py": "979A8FB7B98BF8916A3CF960918267D3DC6B0A00715F3E72A3ED6A198A40CE4F",
+        "commandment_phase2/router_v5/experiments_auth06/router_v5_auth06_failure_taxonomy.json": "777FA2123AB8C7906819C20ED8195A6D48E64A8F107D3F954C908ACF05D36D7F"
+      },
+      "verification_level": "VERIFIED",
+      "limitations": [
+        "Historical development pool ONLY (high saturation vs Suite v4); frozen E6_tau_9_0_full_12_0 passed dev feasibility (including 0/42 CapGap), NOT independent confirmation; AUTH-07 withheld due to 0.1316 pp FPR headroom (+14 E-1 FPs)."
+      ]
+    },
+    {
+      "evidence_id": "EV-TRACK-B-DRR-HIST-REG",
+      "tier": "HISTORICAL_DEVELOPMENT",
+      "population": "Same Historical Dev Pool Aggregate N=370 (N_req=154, Neg=152, CapGap=42, Cross=22)",
+      "scope": "TRACK-B-AUTH-HIST-REG-2026-12-09 2x2 factorial evaluation (B0, B1, B2-A, B2-B) with frozen raw-Q0 gate",
+      "configuration": "commandment_phase2/track_b_drr/drr_router.py + drr_config.json",
+      "metrics": {
+        "B0_orig_rrf": {"macro_recall": 0.961039, "cmsr_at_8": 0.905660, "gsd_recall": 0.814815, "neg_fpr": 0.006579, "cap_gap": 0.0, "p95_ms": 7.7268, "v4_parity": "370/370"},
+        "B1_enr_rrf": {"macro_recall": 0.963203, "cmsr_at_8": 0.924528, "gsd_recall": 0.814815, "neg_fpr": 0.006579, "cap_gap": 0.0, "p95_ms": 6.2882},
+        "B2_A_orig_score": {"macro_recall": 0.966450, "multi_recall": 0.959119, "cmsr_at_8": 0.943396, "gsd_recall": 0.870370, "neg_fpr": 0.006579, "cap_gap": 0.0, "p95_ms": 3.1305},
+        "B2_B_enr_score": {"macro_recall": 0.963203, "cmsr_at_8": 0.924528, "gsd_recall": 0.814815, "neg_fpr": 0.006579, "cap_gap": 0.0, "p95_ms": 9.6791}
+      },
+      "artifact_hashes": {
+        "commandment_phase2/track_b_drr/drr_router.py": "B04998F254B946535D09698F298BA9F3203331C9EC63DF13CB5AA41C93E938C6",
+        "commandment_phase2/track_b_drr/historical_regression/drr_historical_regression_results.json": "D2C09CC79C354C193322BCDA41FEDF52B2FBAFF143679F7F5828794A1F99AAAD"
+      },
+      "verification_level": "VERIFIED",
+      "limitations": [
+        "Diagnostic historical regression only; NOT fresh dev validation or independent confirmation; 97/95 corpus retains last positive duplicate in drr_fusion.py; 5 raw-Q0 gate misses + 2 multi-skill misses (DEV2-127, DEV2-132) remain."
+      ]
+    },
+    {
+      "evidence_id": "EV-TRACK-B-DEV-V1-POPULATION",
+      "tier": "FRESH_DEVELOPMENT",
+      "population": "TRACK_B_DEV_V1 (Target N=400: 60 ordinary neg, 60 hard tech neg, 100 single, 100 multi (>=40 3+ tasks), 50 CapGap, 30 Cross)",
+      "scope": "Rev2 readiness schemas, validator, guides, & closure trust-boundary fixes (0 prompts authored)",
+      "configuration": "validate_track_b_dev_v1.py + TRACK_B_DEV_V1_EVALUATION_MATRIX_REV2.json",
+      "metrics": {
+        "authored_prompts": 0,
+        "rev2_validator_synthetic_tests": "9/9 passed (Python 3.13.5, exit 0)",
+        "rev2_closure_synthetic_tests": "6/6 passed (Python 3.13.5, exit 0)"
+      },
+      "artifact_hashes": {
+        "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/validate_track_b_dev_v1.py": "FB4AA017300C268218B3BE70B4519C0B2A07D9699F7E13A87C3634C1B71175C6",
+        "commandment_phase2/track_b_drr/fresh_dev_v1_rev2_closure/trust_boundary_closure.py": "CF389A7360878E6CF6671DCB0D0C764AD67A4E05D769FB2278CA74B899A9D5CB"
+      },
+      "verification_level": "VERIFIED",
+      "limitations": [
+        "Zero real prompts authored or evaluated; explicitly a FRESH DEVELOPMENT population for P6 candidate selection, NOT independent blind confirmation (P0-F04); preflight trust-boundary gaps remain (P0-F06)."
+      ]
+    },
+    {
+      "evidence_id": "EV-ERTR-AND-TRANSITION-SYNTHETIC",
+      "tier": "SYNTHETIC_VERIFICATION",
+      "population": "Temporary synthetic fixtures only (ERTR Rev1/Rev2/Closure + Workstream A/B Controlled Transition)",
+      "scope": "Fail-closed preflight invariants (CLOSURE-A01..A04) + isolated R1/R2 synthetic behavior (B2-A, R1, R2-Control, R2-Treatment)",
+      "configuration": "trusted_eval_preflight.py + r1_r2_isolated_research.py",
+      "metrics": {
+        "ertr_rev1_synthetic_tests": "10/10 passed",
+        "ertr_rev2_synthetic_tests": "12/12 passed",
+        "ertr_closure_synthetic_tests": "4/4 passed",
+        "transition_combined_tests": "13/13 passed (0.391s, Python 3.13.5, exit 0)"
+      },
+      "artifact_hashes": {
+        "commandment_phase2/controlled_engineering_transition/trusted_eval_preflight.py": "16394A227AD64CE8D25DF984618441851C98E87B91CA128CEE9AFF188485D064",
+        "commandment_phase2/controlled_engineering_transition/r1_r2_isolated_research.py": "DB0C695D5FF22274C9BCCC5F2551EBEC3067179E90AD47CCECCE0EB9D4AB1BFA",
+        "COMMANDMENT_CONTROLLED_ENGINEERING_TRANSITION_EXPORT.zip": "FE0695144884C067D97FCD98677C7420BEB5379F783EBF666F707C9978AAD847"
+      },
+      "verification_level": "VERIFIED",
+      "limitations": [
+        "Synthetic verification ONLY; zero empirical retrieval superiority claimed; Workstream A preflight still incomplete end-to-end (P0-F06)."
+      ]
+    }
+  ]
+}

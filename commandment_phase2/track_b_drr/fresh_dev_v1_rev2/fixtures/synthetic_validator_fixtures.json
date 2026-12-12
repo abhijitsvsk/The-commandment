@@ -1,0 +1,97 @@
+{
+  "_purpose": "Purely synthetic dummy schema fixtures for unit-testing validate_track_b_dev_v1.py (Rev2). Zero real prompts, zero historical/restricted data.",
+  "valid_unanimous_pair": {
+    "prompt": {
+      "id": "TBDEV1-MLT-001",
+      "dataset": "TRACK_B_DEV_V1",
+      "primary_partition": "REQUIRED_MULTI",
+      "negative_subtype": "NONE",
+      "task_count": 3,
+      "scenario_group": "synth_fixture_group_01",
+      "author_id": "synth_author_01",
+      "source_provenance": "synthetic unit test fixture alpha",
+      "author_rationale": "synthetic 3-task placeholder fixture",
+      "prompt": "synthetic alpha workflow first step second step third step case 001"
+    },
+    "label": {
+      "id": "TBDEV1-MLT-001",
+      "dataset": "TRACK_B_DEV_V1",
+      "primary_partition": "REQUIRED_MULTI",
+      "negative_subtype": "NONE",
+      "task_count": 3,
+      "required_skill_ids": ["a11y-debugging", "automation"],
+      "acceptable_alternatives": ["chrome-devtools"],
+      "annotator_a": {
+        "annotator_id": "synth_ann_a",
+        "primary_partition": "REQUIRED_MULTI",
+        "negative_subtype": "NONE",
+        "task_count": 3,
+        "required_skill_ids": ["a11y-debugging", "automation"],
+        "acceptable_alternatives": ["chrome-devtools"],
+        "ambiguity_flag": false,
+        "rationale": "synthetic annotator a vote requiring two skills"
+      },
+      "annotator_b": {
+        "annotator_id": "synth_ann_b",
+        "primary_partition": "REQUIRED_MULTI",
+        "negative_subtype": "NONE",
+        "task_count": 3,
+        "required_skill_ids": ["a11y-debugging", "automation"],
+        "acceptable_alternatives": [],
+        "ambiguity_flag": false,
+        "rationale": "synthetic annotator b unanimous agreement vote"
+      },
+      "adjudicator_status": "AGREE_UNANIMOUS",
+      "ambiguity_flag": false,
+      "rationale": "synthetic unanimous agreement fixture for rev2 validator unit test"
+    }
+  },
+  "valid_adjudicated_pair": {
+    "prompt": {
+      "id": "TBDEV1-SGL-001",
+      "dataset": "TRACK_B_DEV_V1",
+      "primary_partition": "REQUIRED_SINGLE",
+      "negative_subtype": "NONE",
+      "task_count": 1,
+      "scenario_group": "synth_fixture_group_02",
+      "author_id": "synth_author_02",
+      "source_provenance": "synthetic unit test fixture beta",
+      "author_rationale": "synthetic single-task adjudication fixture",
+      "prompt": "synthetic beta single-skill diagnostic task case 001"
+    },
+    "label": {
+      "id": "TBDEV1-SGL-001",
+      "dataset": "TRACK_B_DEV_V1",
+      "primary_partition": "REQUIRED_SINGLE",
+      "negative_subtype": "NONE",
+      "task_count": 1,
+      "required_skill_ids": ["automation"],
+      "acceptable_alternatives": [],
+      "annotator_a": {
+        "annotator_id": "synth_ann_a",
+        "primary_partition": "REQUIRED_SINGLE",
+        "negative_subtype": "NONE",
+        "task_count": 1,
+        "required_skill_ids": ["automation"],
+        "acceptable_alternatives": [],
+        "ambiguity_flag": true,
+        "rationale": "synthetic annotator a selected automation with mild ambiguity"
+      },
+      "annotator_b": {
+        "annotator_id": "synth_ann_b",
+        "primary_partition": "NEGATIVE_CONTROL",
+        "negative_subtype": "HARD_TECHNICAL",
+        "task_count": 0,
+        "required_skill_ids": [],
+        "acceptable_alternatives": [],
+        "ambiguity_flag": false,
+        "rationale": "synthetic annotator b treated item as negative control"
+      },
+      "adjudicator_status": "ADJUDICATED",
+      "adjudicator_id": "synth_adjudicator_01",
+      "adjudication_rationale": "resolved annotator disagreement in favor of automation capability boundary",
+      "ambiguity_flag": false,
+      "rationale": "synthetic adjudicated resolution of disagreement"
+    }
+  }
+}

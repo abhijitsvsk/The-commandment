@@ -1,0 +1,53 @@
+{
+  "schema_version": "controlled_engineering_transition_manifest_v1",
+  "generated_date": "2026-12-12",
+  "python_version_verified": "3.13.5",
+  "artifact_count": 9,
+  "artifacts": [
+    {
+      "relative_path": "PRESERVED_INVARIANT_VERIFICATION_REPORT.md",
+      "bytes": 2860,
+      "sha256": "E89E23306F6AEFBBC590E338C63ADE531939DAB4FE088364D00410F92BB324A5"
+    },
+    {
+      "relative_path": "R1_R2_MATHEMATICAL_AND_CONTROL_SPECIFICATION.md",
+      "bytes": 8673,
+      "sha256": "E542393AC93721A35D3F1B7BA9AA3EBDA13F555E928BB1C5FD8E9CC1FA4DE28A"
+    },
+    {
+      "relative_path": "RESEARCH_CLOSURE_DECISION_PROPOSAL.md",
+      "bytes": 3601,
+      "sha256": "B24A5B3BC08B7307B6C089C9E2E52281076D5932D939363C9D4A2F0349DC3F6A"
+    },
+    {
+      "relative_path": "SYNTHETIC_EXECUTION_EVIDENCE.txt",
+      "bytes": 3263,
+      "sha256": "242BE7806E3D748B758416805576D5AE02AF9D6A55DE8B2DAD370911394AEC1F"
+    },
+    {
+      "relative_path": "UNRESOLVED_ISSUES_REGISTER.md",
+      "bytes": 3555,
+      "sha256": "4DD9C8FFBF3D9D6A05F52C972D6B828A164CDF9D440A7A2CC241A0FCFAC8640C"
+    },
+    {
+      "relative_path": "r1_r2_isolated_research.py",
+      "bytes": 18695,
+      "sha256": "DB0C695D5FF22274C9BCCC5F2551EBEC3067179E90AD47CCECCE0EB9D4AB1BFA"
+    },
+    {
+      "relative_path": "test_r1_r2_isolated_research.py",
+      "bytes": 10566,
+      "sha256": "73FFAC5BD324EFA4D582D9FB1E3746F76A985D0C6FB20C2CC2C7AB21BD7B7ADE"
+    },
+    {
+      "relative_path": "test_trusted_eval_preflight.py",
+      "bytes": 14793,
+      "sha256": "CE1955C33E515CF58DA0D15C473F05C61A232E8D9A050A10478CE276B3B8DF1A"
+    },
+    {
+      "relative_path": "trusted_eval_preflight.py",
+      "bytes": 27615,
+      "sha256": "16394A227AD64CE8D25DF984618441851C98E87B91CA128CEE9AFF188485D064"
+    }
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "commandment_master_source_register_v1",
+  "task_id": "MP-P0-01",
+  "generated_date": "2026-12-12",
+  "primary_sources_inspected": [
+    {
+      "path": "PROJECT_DECISIONS_AND_GUARDRAILS.md",
+      "lines_read": "1-91",
+      "role": "Core product guardrails (Decisions 1.1-1.3, Constraints 2.1-2.3, Rules 3.1-4.3)"
+    },
+    {
+      "path": "THE_COMMANDMENT_PROJECT_CONTEXT.md",
+      "lines_read": "1-122",
+      "role": "Original lexical firewall vision (narrative operationally superseded)"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "lines_read": "1-82",
+      "role": "Repository checkpoint chronicle through 2026-12-10"
+    },
+    {
+      "path": ".gitignore",
+      "lines_read": "1-54",
+      "role": "Quarantine/secrets exclusions and Rev1 vs Rev2 template asymmetry"
+    },
+    {
+      "path": ".agents/hooks.json",
+      "lines_read": "1-36",
+      "sha256": "14928F5D5965299C5C78E879A97AECD61AFDFA04CB9906F0EC9A14D52EE8CCAE",
+      "role": "Disabled production hook config pointing to disposable Phase 0 spike"
+    },
+    {
+      "path": "phase0_spike/README.md",
+      "lines_read": "1-33",
+      "role": "Phase 0 integration spike documentation"
+    },
+    {
+      "path": "phase0_spike/spike_hook.py",
+      "lines_read": "1-80 (full 1-309 observed across audit)",
+      "role": "Disposable hook script without Commandment router imports"
+    },
+    {
+      "path": "phase0_spike/benchmark_results.json",
+      "lines_read": "1-126",
+      "role": "Verified CLI spawn startup (105.291 ms) & python_e2e_rec p95 (406.793 ms)"
+    },
+    {
+      "path": "phase0_spike/fail_open_results.json",
+      "lines_read": "1-32",
+      "role": "Verified PreInvocation fail-open vs PreToolUse unmarshal fail-closed"
+    },
+    {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log_v59.md",
+      "lines_read": "2980-3164 (sections 94-99)",
+      "role": "Canonical AUTH-02..AUTH-06 decision ledger and v56->v59 branching"
+    },
+    {
+      "path": "route6_math_engine/ROUTE_6_MATHEMATICAL_DECISIONS.md",
+      "lines_read": "1-134",
+      "role": "Route 6.1 Milestone 1 mathematical architecture decisions (DEC-R6-01..11)"
+    },
+    {
+      "path": "route6_math_engine/ROUTE_6_MATH_VALIDATION_REPORT.md",
+      "lines_read": "1-70",
+      "role": "Route 6.1 53/53 math verification and 3.89 ms joint solve evidence"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/ROUTER_V5_AMENDMENT_AND_DECISION_REGISTER.md",
+      "lines_read": "1-97",
+      "role": "13 Revision 2 Track A amendments and AUTH-01..11 status preservation"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/ROUTER_V5_CONSOLIDATED_PROPOSED_SPECIFICATION.md",
+      "lines_read": "1-150, 260-346",
+      "role": "97/95 duplicate disk provenance & AMD-D8-A/B/C strict P95 < 50.0 ms contract"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/phase2_protocol_v5_amendment_1_approved.md",
+      "lines_read": "1-65",
+      "role": "Enacted Gate 3 CapGap == 0.0% and prospective P95 <= 50.0 ms prior to AMD-D8-C"
+    },
+    {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_IMPLEMENTATION_REPORT.md",
+      "lines_read": "1-76",
+      "role": "Track A AUTH-05 implementation & 10/10 synthetic smoke report"
+    },
+    {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_TRACK_A_RESEARCH_CLOSURE.md",
+      "lines_read": "1-182",
+      "role": "AUTH-06 outcomes separating frozen E6_tau_9_0_full_12_0 (0/42 CapGap) from 5 relaxed failures"
+    },
+    {
+      "path": "commandment_phase2/router_v5/candidate_freeze_manifest_v5.json",
+      "lines_read": "1-92",
+      "sha256": "4ED04983698E14B5AE6E42A130713FBDCBE2C829204A2DE827B99ED2A4C53743",
+      "role": "Frozen Track A candidate manifest & dev metrics"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/DRR_B0_B2_IMPLEMENTATION_REPORT.md",
+      "lines_read": "1-44",
+      "role": "Track B B0-B2 implementation & v4 97/95 parity compatibility"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/DRR_HISTORICAL_REGRESSION_REPORT.md",
+      "lines_read": "1-74",
+      "role": "Verified B0-B2-B historical regression metrics on N=370 dev pool"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/DRR_FAILURE_ATTRIBUTION_REPORT.md",
+      "lines_read": "1-37",
+      "role": "Prompt-level attribution on B2-A vs E-1/B1/B2-B and remaining 5+2 misses"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/TRACK_B_DEV_V1_PROPOSED_PROTOCOL_REV2.md",
+      "lines_read": "1-73",
+      "role": "N=400 fresh dev population, blinding roles, and Rev2 validation/seal contract"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/TRACK_B_DEV_V1_EVALUATION_MATRIX_REV2.json",
+      "lines_read": "1-118",
+      "role": "Pre-frozen 5-cell comparison & fresh-dev != confirmation separation"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/TRACK_B_DEV_V1_DECISION_REGISTER_REV2.md",
+      "lines_read": "1-16",
+      "role": "D-DEV-PREP-01..02 enacted vs D-DEV-AUTH/OVL/ANNOT/EVAL/CLARIFY-01 pending"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2_closure/FDEV_REV2_CLOSURE_REPORT.md",
+      "lines_read": "1-27",
+      "role": "FDEV-R2-01..03 trust-boundary fixes & 6/6 closure test verification"
+    },
+    {
+      "path": "commandment_phase2/external_research_ertr_rev2/ERTR_PROPOSED_EXPERIMENTAL_PROTOCOL_REV2.md",
+      "lines_read": "1-42",
+      "role": "Preserved R1-R7 & ERTR-07 nomenclature, strict P95 < 50 ms, Top-8 vs adaptive split"
+    },
+    {
+      "path": "commandment_phase2/external_research_ertr_rev2/ERTR_DECISION_REGISTER_REV2.md",
+      "lines_read": "1-20",
+      "role": "Rev2 ERTR ADOPT/ADAPT/DEFER/REJECT classifications"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/RESEARCH_CLOSURE_DECISION_PROPOSAL.md",
+      "lines_read": "1-27",
+      "role": "Frozen external literature scope & Workstream A/B transition proposals"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/R1_R2_MATHEMATICAL_AND_CONTROL_SPECIFICATION.md",
+      "lines_read": "1-56",
+      "role": "Verified B2-A vs R1 vs R2-Control vs R2-Treatment mathematical differences"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/trusted_eval_preflight.py",
+      "lines_read": "1-606",
+      "sha256": "16394A227AD64CE8D25DF984618441851C98E87B91CA128CEE9AFF188485D064",
+      "role": "Fail-closed preflight implementation inspected for P0-F06 limitations"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/UNRESOLVED_ISSUES_REGISTER.md",
+      "lines_read": "1-25",
+      "role": "Deferred ERTR limitations DEF-R-01..06 & unapproved governance proposals"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/SYNTHETIC_EXECUTION_EVIDENCE.txt",
+      "lines_read": "1-33",
+      "role": "13/13 combined Workstream A+B synthetic tests verified under Python 3.13.5"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/PRESERVED_INVARIANT_VERIFICATION_REPORT.md",
+      "lines_read": "1-33",
+      "role": "Preserved SHA-256 verification table for 13 prior files/exports"
+    },
+    {
+      "path": "commandment_project_state_audit/MASTER_PROJECT_STATE_AUDIT.md",
+      "lines_read": "1-56",
+      "role": "Prior audit baseline reconciled under P0-F01..F08"
+    }
+  ],
+  "excluded_quarantined_paths": [
+    "commandment_phase1/phase1_7_confirmation/*",
+    "commandment_phase1/blind_confirmation_*",
+    "commandment_phase1/benchmark_v1_5_confirmation_*",
+    "commandment_phase2/architecture_investigation/dev_extension_*",
+    "commandment_phase2/architecture_investigation/annotation_batches/*",
+    "*.jsonl raw historical/restricted prompt-label corpora"
+  ]
+}

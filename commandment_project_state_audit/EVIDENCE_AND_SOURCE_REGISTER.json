@@ -1,0 +1,203 @@
+{
+  "schema_version": "commandment_evidence_and_source_register_v1",
+  "audit_date": "2026-12-12",
+  "git_commit_verified": "f9f76e8e96d23d6962eaddcb0d8676a8e37dc2a1",
+  "inspected_primary_sources": [
+    {
+      "path": ".agents/hooks.json",
+      "sha256": "14928F5D5965299C5C78E879A97AECD61AFDFA04CB9906F0EC9A14D52EE8CCAE",
+      "finding_tag": "VERIFIED",
+      "note": "phase0-spike-hook.enabled=false"
+    },
+    {
+      "path": "THE_COMMANDMENT_PROJECT_CONTEXT.md",
+      "lines": "1-122",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "PROJECT_DECISIONS_AND_GUARDRAILS.md",
+      "lines": "1-91",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "lines": "1-82",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "ANTIGRAVITY_NEW_CHAT_STARTER.md",
+      "lines": "1-49",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "ROUTER_V5_FEASIBILITY_AND_ARCHITECTURE_DECISION.md",
+      "lines": "1-160",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": ".gitignore",
+      "lines": "1-54",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "phase0_spike/README.md",
+      "lines": "1-33",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "phase0_spike/spike_hook.py",
+      "lines": "1-309",
+      "sha256": "56FA4424E62273E4695CE254751F68BF2C4DD1AB325C8700F6293A35CF87F96F",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "phase0_spike/benchmark_results.json",
+      "lines": "1-126",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "phase0_spike/fail_open_results.json",
+      "lines": "1-32",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase1/README.md",
+      "lines": "1-66",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase1/build_inventory.py",
+      "lines": "1-120",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase1/human_approval_log.md",
+      "lines": "1-186",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase1/phase1_6_gate_calibration/phase1_6_calibration_decision_log_v59.md",
+      "lines": "1-140, 2920-3164",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "route6_math_engine/ROUTE_6_MATHEMATICAL_DECISIONS.md",
+      "lines": "1-134",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "route6_math_engine/ROUTE_6_MATH_VALIDATION_REPORT.md",
+      "lines": "1-60",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/COMMANDMENT_COMPREHENSIVE_CURRENT_STATE_AUDIT.md",
+      "lines": "1-160",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/the_commandment_router_v4.py",
+      "lines": "1-90, 315-433",
+      "sha256": "71503B3E22805FFFBBC22DFA4558F23D50AB178CA7BE58BC4257020B65C65F51",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/architecture_investigation/ROUTER_V5_AMENDMENT_AND_DECISION_REGISTER.md",
+      "lines": "1-97",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_IMPLEMENTATION_REPORT.md",
+      "lines": "1-76",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/router_v5/ROUTER_V5_TRACK_A_RESEARCH_CLOSURE.md",
+      "lines": "1-182",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/router_v5/v5_decomposition.py",
+      "lines": "1-186",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/router_v5/score_router_v5.py",
+      "lines": "1-180",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/drr_gate.py",
+      "lines": "1-320",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/drr_fusion.py",
+      "lines": "1-253",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/drr_router.py",
+      "lines": "1-190",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/drr_config.json",
+      "lines": "1-60",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/DRR_B0_B2_IMPLEMENTATION_REPORT.md",
+      "lines": "1-44",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/DRR_HISTORICAL_REGRESSION_REPORT.md",
+      "lines": "1-74",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/DRR_FAILURE_ATTRIBUTION_REPORT.md",
+      "lines": "1-37",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/validate_track_b_dev_v1.py",
+      "lines": "515-850, 940-1320",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/TRACK_B_DEV_V1_EVALUATION_MATRIX_REV2.json",
+      "lines": "1-118",
+      "finding_tag": "VERIFIED"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/PROTOCOL_CLARIFICATION_AND_AMENDMENT_REGISTER.md",
+      "lines": "1-31",
+      "finding_tag": "VERIFIED"
+    }
+  ],
+  "excluded_quarantined_and_unverified": [
+    {
+      "target": "commandment_phase1/phase1_7_confirmation/* & blind_confirmation_*",
+      "finding_tag": "BLOCKED",
+      "reason": "Permanent AUTH-02 / Rule 3.1 quarantine; unopened."
+    },
+    {
+      "target": "commandment_phase2/architecture_investigation/dev_extension_* & annotation_batches/*",
+      "finding_tag": "BLOCKED",
+      "reason": "Restricted commissioning/annotation sets; unopened."
+    },
+    {
+      "target": "origin/main remote live state on github.com/abhijitsvsk/The-commandment.git",
+      "finding_tag": "UNVERIFIED",
+      "reason": "Local remote-tracking ref f9f76e8 verified locally; live remote not queried over network (read-only offline check)."
+    }
+  ],
+  "key_transition_export": {
+    "filename": "COMMANDMENT_CONTROLLED_ENGINEERING_TRANSITION_EXPORT.zip",
+    "bytes": 31831,
+    "sha256": "FE0695144884C067D97FCD98677C7420BEB5379F783EBF666F707C9978AAD847",
+    "finding_tag": "VERIFIED"
+  }
+}

@@ -1,0 +1,35 @@
+ERTR REV2 CLOSURE TEST & COUNTEREXAMPLE EVIDENCE
+=================================================
+Date: 2026-12-12
+Python Runtime: Python 3.13.5 (stdlib only, zero corpus/dataset reads)
+Preserved Base Rev2 Export SHA-256: 322A05B16B389E2C794D63AC08CB8E13D4F5F895D1D9619516087CA8AD0CFB21
+
+1. VERBATIM REV2 COUNTEREXAMPLE REPRODUCTIONS
+---------------------------------------------
+- ERTR-R2-01 (`selective_gate_ref_rev2.py` with skill-meta-winner=14.0 & skill-full-different=20.0, spec=0.8):
+  SelectiveGateDecisionRev2(activate=True, reason='SELECTIVE_ACCEPT', effective_confidence=1.0, effective_confidence_units=10000, raw_unfiltered_score=1.0, specificity_ratio=0.8, eligible=True, consensus=False)
+- ERTR-R2-02..05 (`aspect_extraction_rev2.py`):
+  1. "Review the deployment script without executing it" -> mode=NEGATED_ONLY pos=() neg=('review', 'deployment', 'script', 'executing') pos_cov_count=0
+  2. "Avoid pandas and NumPy" -> mode=COORDINATED_ASPECTS pos=(('numpy',),) neg=('pandas',) pos_cov_count=1
+  3. "Don't just review the code; fix it too" -> mode=COORDINATED_ASPECTS pos=(('fix', 'too'),) neg=('don', 'just', 'review', 'code') pos_cov_count=2
+  4. 30 distinct tokens -> mode=OVERLAPPING_LER_WINDOWS pos_cov_count=20 (dropped tokens 20..29)
+  5. "__SPAN_0__" -> EXCEPTION IndexError: list index out of range
+
+2. CLOSURE TEST SUITE EXECUTION
+-------------------------------
+Command:
+$env:PYTHONPATH="D:\Z_shared\Gravity needs\decide\commandment_phase2\external_research_ertr_rev2_closure"; python -V; python -m unittest discover -s "D:\Z_shared\Gravity needs\decide\commandment_phase2\external_research_ertr_rev2_closure" -p "test_*.py" -v
+
+Exit Code: 0
+
+Verbatim Output:
+Python 3.13.5
+test_hard_exclusion_and_three_hypotheses_distinction (test_ertr_rev2_closure.TestERTRR201CandidateCoherence.test_hard_exclusion_and_three_hypotheses_distinction) ... ok
+test_mixed_id_splicing_reproduced_in_comparator_and_fixed_in_candidate_gate (test_ertr_rev2_closure.TestERTRR201CandidateCoherence.test_mixed_id_splicing_reproduced_in_comparator_and_fixed_in_candidate_gate) ... ok
+test_ambiguous_negation_fallback_and_coordinated_list (test_ertr_rev2_closure.TestERTRR202To05AspectExtraction.test_ambiguous_negation_fallback_and_coordinated_list) ... ok
+test_five_independent_counterexamples_resolved (test_ertr_rev2_closure.TestERTRR202To05AspectExtraction.test_five_independent_counterexamples_resolved) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.001s
+
+OK

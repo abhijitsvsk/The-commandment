@@ -1,0 +1,85 @@
+{
+  "audit_id": "COMMANDMENT_MASTER_PROJECT_STATE_AUDIT_2026_12_12",
+  "mode": "READ_ONLY_AUDIT",
+  "generated_utc_date": "2026-12-12",
+  "artifact_count": 12,
+  "artifacts": [
+    {
+      "filename": "MASTER_PROJECT_STATE_AUDIT.md",
+      "relative_path": "commandment_project_state_audit/MASTER_PROJECT_STATE_AUDIT.md",
+      "bytes": 8270,
+      "sha256": "378A8C7F9F25ACF8EF996C5B9D2A3D26DC5DC2AF0F6719494AE9680EAB3D1A41"
+    },
+    {
+      "filename": "ORIGINAL_PROJECT_RECONSTRUCTION.md",
+      "relative_path": "commandment_project_state_audit/ORIGINAL_PROJECT_RECONSTRUCTION.md",
+      "bytes": 6157,
+      "sha256": "1C48A2D0C0AB6C262FE322B57D1CCA0924D2FB906FB8513F091842DE0759BEA6"
+    },
+    {
+      "filename": "CURRENT_COMPONENT_INVENTORY.json",
+      "relative_path": "commandment_project_state_audit/CURRENT_COMPONENT_INVENTORY.json",
+      "bytes": 19165,
+      "sha256": "10B242264FB8E6728BA37F818A459C5F68B1BE156366B55F37B069909142FF2B"
+    },
+    {
+      "filename": "CURRENT_ARCHITECTURE_AND_EXECUTION_FLOW.md",
+      "relative_path": "commandment_project_state_audit/CURRENT_ARCHITECTURE_AND_EXECUTION_FLOW.md",
+      "bytes": 5395,
+      "sha256": "C926535B54478AA1849CB9C94BBB2692EDA71A1386DB929B82CE8C1B8AE52D93"
+    },
+    {
+      "filename": "ANTIGRAVITY_INTEGRATION_AUDIT.md",
+      "relative_path": "commandment_project_state_audit/ANTIGRAVITY_INTEGRATION_AUDIT.md",
+      "bytes": 5047,
+      "sha256": "45B1AA782D55116016786F9809E7E27A8B5395F880D1D65716D20FFA6255DB32"
+    },
+    {
+      "filename": "ROUTER_AND_RESEARCH_EVOLUTION.md",
+      "relative_path": "commandment_project_state_audit/ROUTER_AND_RESEARCH_EVOLUTION.md",
+      "bytes": 6593,
+      "sha256": "9E6408C132AEBC945C3412F4509A945AB6A6550C158D79C30C908BF6E9A618DC"
+    },
+    {
+      "filename": "GOVERNANCE_RECONCILIATION.md",
+      "relative_path": "commandment_project_state_audit/GOVERNANCE_RECONCILIATION.md",
+      "bytes": 10953,
+      "sha256": "E9C509A4A5FA487268F6B363A30C181A0E858EEB6F9A8B3E85DDCAF2F2CF65B7"
+    },
+    {
+      "filename": "RESEARCH_TO_PRODUCT_MAPPING.md",
+      "relative_path": "commandment_project_state_audit/RESEARCH_TO_PRODUCT_MAPPING.md",
+      "bytes": 8204,
+      "sha256": "AFFBF84497C4F4AFD09018D7C8621295B8F0B22C4C4DAC0C55DCD018DA4FF0C9"
+    },
+    {
+      "filename": "GIT_REPOSITORY_STATE.md",
+      "relative_path": "commandment_project_state_audit/GIT_REPOSITORY_STATE.md",
+      "bytes": 5555,
+      "sha256": "105F85E8539F090027AE1624A89A522F6D04090DE826A44650D790546F9737EF"
+    },
+    {
+      "filename": "TECHNICAL_DEBT_AND_BLOCKERS.md",
+      "relative_path": "commandment_project_state_audit/TECHNICAL_DEBT_AND_BLOCKERS.md",
+      "bytes": 6325,
+      "sha256": "7C92A6FA0B3D707E90B3156F669B0395958EC17337C8F086D7C50EF0D5126922"
+    },
+    {
+      "filename": "CONSOLIDATED_PROJECT_ROADMAP.md",
+      "relative_path": "commandment_project_state_audit/CONSOLIDATED_PROJECT_ROADMAP.md",
+      "bytes": 6271,
+      "sha256": "007E594135A4519820BC5DBE28FE01C254775314819A9F3EC3BE187875D415BF"
+    },
+    {
+      "filename": "EVIDENCE_AND_SOURCE_REGISTER.json",
+      "relative_path": "commandment_project_state_audit/EVIDENCE_AND_SOURCE_REGISTER.json",
+      "bytes": 6362,
+      "sha256": "16C62FDB0D99EACE0D730015AC08F46D866D936EE5B0A8DED248EBDA990205AC"
+    }
+  ],
+  "verified_separate_export": {
+    "filename": "COMMANDMENT_CONTROLLED_ENGINEERING_TRANSITION_EXPORT.zip",
+    "bytes": 31831,
+    "sha256": "FE0695144884C067D97FCD98677C7420BEB5379F783EBF666F707C9978AAD847"
+  }
+}

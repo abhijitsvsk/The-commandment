@@ -1,0 +1,29 @@
+python: 3.14.2 (tags/v3.14.2:df79316, Dec  5 2025, 17:18:21) [MSC v.1944 64 bit (AMD64)]
+exit_code: 0
+
+STDOUT:
+
+STDERR:
+test_01_empty_templates_and_manifest_pass (__main__.TestTrackBDevV1Rev2Validator.test_01_empty_templates_and_manifest_pass)
+Empty templates and unsealed rev2 template manifest must pass --mode empty-template via CLI and API. ... ok
+test_02_fdev01_mode_separation_and_cryptographic_seal (__main__.TestTrackBDevV1Rev2Validator.test_02_fdev01_mode_separation_and_cryptographic_seal)
+FDEV-01: draft/full never certify seal; seal rejects missing/tampered hashes, counts, status, or receipts. ... ok
+test_03_three_plus_multi_shortfall_rejected (__main__.TestTrackBDevV1Rev2Validator.test_03_three_plus_multi_shortfall_rejected)
+Full and seal modes reject REQUIRED_MULTI with < 40 prompts having task_count >= 3. ... ok
+test_04_fdev02_near_duplicate_blocks_seal_until_hash_bound_disposition (__main__.TestTrackBDevV1Rev2Validator.test_04_fdev02_near_duplicate_blocks_seal_until_hash_bound_disposition)
+FDEV-02: J3 >= 0.80 blocks seal without hash-bound disposition; prompt edit invalidates stale disposition. ... ok
+test_05_fdev03_role_separation_and_adjudication_truthfulness (__main__.TestTrackBDevV1Rev2Validator.test_05_fdev03_role_separation_and_adjudication_truthfulness)
+FDEV-03: Pairwise 4-role separation, nested validation, honest unanimous check, explicit adjudication. ... ok
+test_06_fdev04_fdev06_quarantine_allowlist_and_synthetic_isolation (__main__.TestTrackBDevV1Rev2Validator.test_06_fdev04_fdev06_quarantine_allowlist_and_synthetic_isolation)
+FDEV-04 & FDEV-06: Auth required, realpath/hash/traversal/spoof/symlink checks, synthetic isolation. ... ok
+test_07_fdev05_role_handoff_guides_blindness_hygiene (__main__.TestTrackBDevV1Rev2Validator.test_07_fdev05_role_handoff_guides_blindness_hygiene)
+FDEV-05: External author, blind annotator, and adjudicator guides contain zero internal failure IDs or metrics. ... ok
+test_08_cons01_duplicate_json_key_rejection (__main__.TestTrackBDevV1Rev2Validator.test_08_cons01_duplicate_json_key_rejection)
+CONS-01: Duplicate JSON keys rejected in prompts JSONL, labels JSONL, manifests, and dispositions. ... ok
+test_09_fdev06_bundled_catalog_and_cli_seal (__main__.TestTrackBDevV1Rev2Validator.test_09_fdev06_bundled_catalog_and_cli_seal)
+FDEV-06: Standalone bundled catalog resolves and CLI exits 0 on valid sealed synthetic dataset. ... ok
+
+----------------------------------------------------------------------
+Ran 9 tests in 26.296s
+
+OK

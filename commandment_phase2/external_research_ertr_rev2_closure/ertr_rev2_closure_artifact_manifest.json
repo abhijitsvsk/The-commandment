@@ -1,0 +1,38 @@
+{
+  "schema_version": "closure_artifact_manifest_v1",
+  "generated_date": "2026-12-12",
+  "python_version_verified": "3.13.5",
+  "preserved_base_package": "external_research_ertr_rev2",
+  "preserved_base_manifest_relpath": "commandment_phase2/external_research_ertr_rev2/ertr_rev2_artifact_manifest.json",
+  "preserved_base_manifest_sha256": "B8A7F28A3482D53AC3F91E1E6930A0C075CCCBA2B8F2A2FFC900F8D9FDDE58BD",
+  "preserved_base_export_zip": "COMMANDMENT_ERTR_RESEARCH_REV2_EXPORT.zip",
+  "preserved_base_export_zip_sha256": "322A05B16B389E2C794D63AC08CB8E13D4F5F895D1D9619516087CA8AD0CFB21",
+  "artifact_count": 5,
+  "artifacts": [
+    {
+      "relative_path": "ERTR_REV2_CLOSURE_REPORT.md",
+      "bytes": 5839,
+      "sha256": "7C709DC84CC486CC07C50E83ABA4D9F75F146AC0C103EDA38EC5FF8F906EB15C"
+    },
+    {
+      "relative_path": "TEST_EVIDENCE_ERTR_CLOSURE.txt",
+      "bytes": 2517,
+      "sha256": "8925AA349B0CFAADCC305187C266F35F0A82514C8D8F74A177AE3A3D971231DF"
+    },
+    {
+      "relative_path": "aspect_extraction_closure.py",
+      "bytes": 12137,
+      "sha256": "D40A765B28FB3C56CACE399D8A827D38EDFA9B182C6DB835FB31AEAE4775A7F0"
+    },
+    {
+      "relative_path": "candidate_gate_closure.py",
+      "bytes": 10945,
+      "sha256": "36D592B0AE5EC4785507EDEB6CEB7FADE269B510610931653D1710E768DD303F"
+    },
+    {
+      "relative_path": "test_ertr_rev2_closure.py",
+      "bytes": 7410,
+      "sha256": "A530E8A4A0EB2D75BD8CFF84FDEAB5F3E90A102F08F82FAECC67A243364D2EC7"
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+{
+  "schema_version": "track_b_dev_v1_dispositions_rev2",
+  "dataset_name": "TRACK_B_DEV_V1",
+  "trigram_jaccard_threshold": 0.8,
+  "dispositions": []
+}
