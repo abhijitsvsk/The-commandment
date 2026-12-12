@@ -1,0 +1,121 @@
+{
+  "schedule": {
+    "subprocess_benchmarks": {
+      "warmup": 10,
+      "timed_warm": 100
+    },
+    "in_process_and_persistent_ipc": {
+      "warmup": 20,
+      "timed_warm": 500
+    },
+    "percentile_rule": "nearest_rank ceil(p * N) - 1"
+  },
+  "environment": {
+    "platform": "Windows-11-10.0.26300-SP0",
+    "python_hook_runtime": "C:\\Users\\jithu\\AppData\\Local\\Programs\\Python\\Python314\\python.exe",
+    "node_available": true,
+    "prod_hooks_sha256_before": "14928F5D5965299C5C78E879A97AECD61AFDFA04CB9906F0EC9A14D52EE8CCAE",
+    "prod_hooks_sha256_after": "14928F5D5965299C5C78E879A97AECD61AFDFA04CB9906F0EC9A14D52EE8CCAE"
+  },
+  "benchmarks": {
+    "bare_cmd_c_echo": {
+      "warm_count": 100,
+      "cold_ms": 70.265,
+      "min_ms": 22.3528,
+      "p50_ms": 27.785,
+      "p95_ms": 40.2939,
+      "p99_ms": 131.7536,
+      "max_ms": 185.0222,
+      "mean_ms": 31.9875
+    },
+    "direct_python_startup": {
+      "warm_count": 100,
+      "cold_ms": 39.1622,
+      "min_ms": 26.4104,
+      "p50_ms": 32.4258,
+      "p95_ms": 48.808,
+      "p99_ms": 110.0854,
+      "max_ms": 149.8108,
+      "mean_ms": 36.4387
+    },
+    "direct_python_hook_arch_a": {
+      "warm_count": 100,
+      "cold_ms": 62.2951,
+      "min_ms": 39.5725,
+      "p50_ms": 50.6357,
+      "p95_ms": 105.2953,
+      "p99_ms": 180.3732,
+      "max_ms": 192.5382,
+      "mean_ms": 58.9797
+    },
+    "complete_cmd_python_hook_arch_a": {
+      "warm_count": 100,
+      "cold_ms": 106.9434,
+      "min_ms": 68.425,
+      "p50_ms": 84.1562,
+      "p95_ms": 165.5094,
+      "p99_ms": 278.0147,
+      "max_ms": 540.6393,
+      "mean_ms": 100.325
+    },
+    "complete_cmd_python_hook_arch_c_delivery": {
+      "warm_count": 100,
+      "cold_ms": 159.3769,
+      "min_ms": 68.8822,
+      "p50_ms": 86.6911,
+      "p95_ms": 172.4917,
+      "p99_ms": 312.0086,
+      "max_ms": 319.1139,
+      "mean_ms": 102.4725
+    },
+    "persistent_tcp_loopback_ipc_warm_client": {
+      "warm_count": 500,
+      "cold_ms": 4.5548,
+      "min_ms": 0.3839,
+      "p50_ms": 0.8428,
+      "p95_ms": 16.6491,
+      "p99_ms": 24.4588,
+      "max_ms": 26.7761,
+      "mean_ms": 6.201
+    },
+    "complete_cmd_python_ipc_client_to_daemon": {
+      "warm_count": 100,
+      "cold_ms": 192.9265,
+      "min_ms": 74.133,
+      "p50_ms": 84.4385,
+      "p95_ms": 151.3598,
+      "p99_ms": 296.8626,
+      "max_ms": 335.6669,
+      "mean_ms": 95.7397
+    },
+    "complete_cmd_node_hook": {
+      "warm_count": 100,
+      "cold_ms": 102.0044,
+      "min_ms": 70.548,
+      "p50_ms": 98.4814,
+      "p95_ms": 195.1051,
+      "p99_ms": 352.2285,
+      "max_ms": 381.1826,
+      "mean_ms": 116.7387
+    },
+    "in_process_p2_adapter_only": {
+      "warm_count": 500,
+      "cold_ms": 0.0734,
+      "min_ms": 0.0108,
+      "p50_ms": 0.0117,
+      "p95_ms": 0.0282,
+      "p99_ms": 0.0446,
+      "max_ms": 0.2355,
+      "mean_ms": 0.0153
+    }
+  },
+  "isolation_checks": {
+    "native_agents_discovered": [
+      "synth-native-unmanaged"
+    ],
+    "commandment_managed_outside_agents": [
+      "synth-pdf-ops"
+    ],
+    "sandbox_created_and_removed": true
+  }
+}

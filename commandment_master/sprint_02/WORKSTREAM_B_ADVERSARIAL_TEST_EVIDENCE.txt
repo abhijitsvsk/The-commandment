@@ -1,0 +1,20 @@
+Command: python -B -m unittest discover -s commandment_master/sprint_02 -p test_governed_eval_launcher.py -v
+Python: C:\Users\jithu\anaconda3\python.exe (3.13.5)
+Exit Code: 0
+
+test_01_and_10_valid_synthetic_runs_snapshot_and_blocks_real_escalation (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_01_and_10_valid_synthetic_runs_snapshot_and_blocks_real_escalation) ... ok
+test_02_forged_governance_configuration_rejected (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_02_forged_governance_configuration_rejected) ... ok
+test_03_dataset_mutation_detected_on_raw_bytes (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_03_dataset_mutation_detected_on_raw_bytes) ... ok
+test_04_incorrect_category_quotas_rejected (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_04_incorrect_category_quotas_rejected) ... ok
+test_05_missing_annotation_roles_or_role_collision_rejected (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_05_missing_annotation_roles_or_role_collision_rejected) ... ok
+test_06_duplicate_json_keys_and_nonfinite_values_rejected (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_06_duplicate_json_keys_and_nonfinite_values_rejected) ... ok
+test_07_missing_or_incorrect_eval_config_hash_rejected (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_07_missing_or_incorrect_eval_config_hash_rejected) ... ok
+test_08_incomplete_screening_evidence_rejected (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_08_incomplete_screening_evidence_rejected) ... ok
+test_09_permission_replay_blocked_while_reusable_seal_reusable (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_09_permission_replay_blocked_while_reusable_seal_reusable) ... ok
+test_10_concurrent_sqlite_permission_consumption_allows_exactly_one (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_10_concurrent_sqlite_permission_consumption_allows_exactly_one) ... ok
+test_11_legacy_validator_bypass_and_caller_override_ignored (test_governed_eval_launcher.TestGovernedEvalLauncherAdversarial.test_11_legacy_validator_bypass_and_caller_override_ignored) ... ok
+
+----------------------------------------------------------------------
+Ran 11 tests in 0.604s
+
+OK

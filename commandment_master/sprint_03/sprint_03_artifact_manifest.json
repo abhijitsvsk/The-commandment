@@ -1,0 +1,109 @@
+{
+  "sprint_id": "SPRINT_03_VERTICAL_PROTOTYPE_HOST_FEASIBILITY_LAUNCHER_V2",
+  "generated_date": "2026-12-12",
+  "git_head": "1859233b6ad6e8e9964ee5fbb4a64be590a3e7ce",
+  "protected_baselines_verified": 18,
+  "artifact_count": 20,
+  "artifacts": [
+    {
+      "relative_path": "commandment_master/sprint_03/HOST_FEASIBILITY_AND_LATENCY_REPORT.md",
+      "bytes": 6558,
+      "sha256": "693A25394D4791C2A32D9497AA8F961907B44E03B58F9DB644BDD7976126D8C5"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/LAUNCHER_V2_HARDENING_AND_REV2_PARITY_REPORT.md",
+      "bytes": 5909,
+      "sha256": "DAE4C4F0A17EF963A24A188E0CC39D533DE2886466361CF8E560BC6B676423A2"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/PROTECTED_BASELINE_VERIFICATION_REPORT.md",
+      "bytes": 3364,
+      "sha256": "7CF80B1EBF988922B5E2CE26F3442F6191DCC2AD395962FE2AC4ECD1216649F2"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/PROTOTYPE_ARCHITECTURE_AND_COMPATIBILITY_REPORT.md",
+      "bytes": 4515,
+      "sha256": "A5079D928887622E3A82CEC628D6486B10ABCFFD1207657EA8EC10685F0AA634"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/PROTOTYPE_TEST_EVIDENCE.txt",
+      "bytes": 1294,
+      "sha256": "749445A8361819D2894A2FFA4B9B64E7EC7AC8F2BD70D27FACB1F509D8951E75"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/SPRINT_03_RESULTS_AND_NEXT_TASK.md",
+      "bytes": 3761,
+      "sha256": "3DD534C8CCC7BB0CFBDB480F53C1D61707CF5937EAD8A406BF0652692A06EDAA"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/TRACK_B_DEV_V1_HUMAN_DECISION_SHEET.md",
+      "bytes": 5063,
+      "sha256": "26731E684DE88815B41280C258BC62B4DAE3BAA87DA7AD19A81E9AF6BAF8C3B2"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/WORKSTREAM_C_LAUNCHER_V2_TEST_EVIDENCE.txt",
+      "bytes": 2041,
+      "sha256": "FC4CDF868B57A92915B4E7F20B41726D513FE7680B6BDC7517A077640110E7C9"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/benchmark_sprint_03.py",
+      "bytes": 11723,
+      "sha256": "0DB10D855A88D88165328E3CA45EEE6E8854BA354216B20333D003089BF73ADF"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/governed_eval_launcher_v2.py",
+      "bytes": 56759,
+      "sha256": "1AC5B9540AC388281325E9FBD1EC54EC4E5F5D805EE006584CF9E695666B96BC"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/prototype/__init__.py",
+      "bytes": 1296,
+      "sha256": "2559771600F3A9B8324DC00870143AFDB7CEA95162A2BED0C89C22A4637C346B"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/prototype/cli_demo.py",
+      "bytes": 4317,
+      "sha256": "3ECC3D5F23C468DA47E185203B664B7154E0DC4942A0E9DDDC454D3768CFC724"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/prototype/l1_infrastructure.py",
+      "bytes": 9334,
+      "sha256": "ED65CA2D788E302FE26D544B59CF908DA0B71EC71867577238DEF5EECB539B75"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/prototype/l2_knowledge.py",
+      "bytes": 3177,
+      "sha256": "4B10A192565FA6458BB2877B14598C37408E1AF717CD967E98EB184009E535D5"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/prototype/l3_intelligence.py",
+      "bytes": 12115,
+      "sha256": "793CBB47BD0EB75C6D8C789BEBE4BCBBCCFAFAD0D5F3F6AAA60A274BE2CE8FE9"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/prototype/l4_orchestration.py",
+      "bytes": 11828,
+      "sha256": "C7E4010936508A7A7E3F10876C5341EC5DECD60A5E8970407DEE8C220BC25981"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/prototype/l5_platform.py",
+      "bytes": 5150,
+      "sha256": "5904ADAD73FEB2E531D4F8A81645CA1E8AADC45660CCE050B7FD780A4829FE45"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/prototype/test_prototype_vertical.py",
+      "bytes": 12653,
+      "sha256": "055CC1E0FCEA1B1E0FC2369381A89CA7CEA31986888F661AFA4CF28D124B68D4"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/sprint_03_latency_observations.json",
+      "bytes": 49627,
+      "sha256": "F92EFA75EC812132CABE5333A2E381AA5616B67C93942D9C5775995EDEBD0DF2"
+    },
+    {
+      "relative_path": "commandment_master/sprint_03/test_governed_eval_launcher_v2.py",
+      "bytes": 35780,
+      "sha256": "0DA2E66A07E10413106E55343E6959857A1FBB3528E6AD9BAFB9460846F6A9C4"
+    }
+  ]
+}

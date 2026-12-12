@@ -1,0 +1,69 @@
+{
+  "sprint_id": "SPRINT_02_P2_LIVE_01_AND_P5_LAUNCHER_01",
+  "generated_date": "2026-12-12",
+  "git_head": "1859233b6ad6e8e9964ee5fbb4a64be590a3e7ce",
+  "protected_baselines_verified": 17,
+  "artifact_count": 12,
+  "artifacts": [
+    {
+      "relative_path": "commandment_master/sprint_02/P2_INTEGRATION_FEASIBILITY_AND_ARCHITECTURE_REPORT.md",
+      "bytes": 10411,
+      "sha256": "AEF79D41A2080F84A7FDB8B4DFE3459A383A61AF73135A873C0E4AA7C8FC0E6F"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/P5_EVALUATION_LAUNCHER_AND_ADVERSARIAL_REPORT.md",
+      "bytes": 5692,
+      "sha256": "2F57D6D90490F83D928EEFEB5465B46C6BA8D40E731F05C64B53EBE4BDCB327F"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/PROTECTED_BASELINE_VERIFICATION_REPORT.md",
+      "bytes": 3203,
+      "sha256": "C7C14456A0AD30FDC64FAD0BF3C94053F1CF8A6E99655A49457946C1A66A5EDB"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/SPRINT_02_PREFLIGHT_AND_BASELINE_VERIFICATION.md",
+      "bytes": 3243,
+      "sha256": "B5CD434CFE1284A317376935241D168E5F0A624E81C82E1620859386C62723E5"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/SPRINT_02_RESULTS_AND_BLOCKERS.md",
+      "bytes": 4407,
+      "sha256": "E79C2FEA3AED52E8767669ED204FFCABC202AF225FEAD3D0D91450848DB95794"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/WORKSTREAM_A_ISOLATION_TEST_EVIDENCE.txt",
+      "bytes": 635,
+      "sha256": "A14E36FFED46AF765E4B41C83A48E5339B7AB1FE57890EBE7DFC1CE3DEBC69D1"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/WORKSTREAM_B_ADVERSARIAL_TEST_EVIDENCE.txt",
+      "bytes": 2342,
+      "sha256": "C916941525DC54AD4FA7248E532C835084F0F3CEFE75D94C5159902DEAD962D8"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/governed_eval_launcher.py",
+      "bytes": 41549,
+      "sha256": "DAC0823B125A1C83941DFF394DA8712F2778158AE2828201947B1B600E39B1A9"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/p2_latency_raw_observations.json",
+      "bytes": 3234,
+      "sha256": "1CDEFA02764E13D79278F6A9FD7784608F2DDFC95BE989D33767C1F0520674FD"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/run_p2_isolated_benchmarks.py",
+      "bytes": 14956,
+      "sha256": "D9675453D9F386C06F3D46C05877470963C83D35C0D5D22F2B54F9A551A07FA5"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/test_governed_eval_launcher.py",
+      "bytes": 20325,
+      "sha256": "3D39FF46854F8D81EDD8096BB7EBC6276A0BAFA50638AC789C572B9228D92FBB"
+    },
+    {
+      "relative_path": "commandment_master/sprint_02/test_p2_live_isolation.py",
+      "bytes": 8638,
+      "sha256": "AAADD384EB74FAB6A2946A35F670A96CB74EFE918B16938D036433362745D765"
+    }
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "schema_version": "commandment_p2_synthetic_skills_v1",
+  "note": "Completely synthetic placeholder skills for offline P2 harness testing; zero overlap with production catalog.",
+  "skills": [
+    {
+      "skill_id": "synth-pdf-ops",
+      "skill_md_relpath": "sandbox_skills/synth-pdf-ops/SKILL.md",
+      "canary_token": "CANARY-SYNTH-914",
+      "description": "Synthetic workflow for extracting structured summary fields from PDF documents."
+    },
+    {
+      "skill_id": "synth-sheet-grid",
+      "skill_md_relpath": "sandbox_skills/synth-sheet-grid/SKILL.md",
+      "canary_token": "CANARY-SYNTH-207",
+      "description": "Synthetic workflow for auditing tabular grid formulas and CSV exports."
+    },
+    {
+      "skill_id": "synth-css-audit",
+      "skill_md_relpath": "sandbox_skills/synth-css-audit/SKILL.md",
+      "canary_token": "CANARY-SYNTH-552",
+      "description": "Synthetic workflow for checking UI layout contrast and CSS grid alignment."
+    },
+    {
+      "skill_id": "synth-general-docs",
+      "skill_md_relpath": "sandbox_skills/synth-general-docs/SKILL.md",
+      "canary_token": "CANARY-SYNTH-881",
+      "description": "Synthetic workflow for drafting structured markdown release notes."
+    }
+  ]
+}

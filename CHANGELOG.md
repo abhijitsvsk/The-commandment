@@ -6,6 +6,25 @@ All notable architectural specifications, mathematical engines, sealed implement
 
 ---
 
+## [`Sprint 03` — Five-Layer Vertical Prototype, Host Isolation Study & Launcher v2 Hardening] — 2026-12-12
+
+### Added (`commandment_master/sprint_03/`)
+- **Executable Five-Layer Vertical Slice (`commandment_master/sprint_03/prototype/`):** Implemented pure Python stdlib L1–L5 prototype (`l1_infrastructure.py`, `l2_knowledge.py`, `l3_intelligence.py`, `l4_orchestration.py`, `l5_platform.py`, `cli_demo.py`) reusing untouched `drr_gate.tokenize`, `ImmutableBM25Engine`, and `drr_fusion.score_aware_fusion` via explicitly labeled `SyntheticDRRB2AAdapter` alongside read-only `CanonicalDRRB2APassThrough` and `MockAntigravityHost`. Integration suite `test_prototype_vertical.py` passed (`7/7 OK`).
+- **Actual Antigravity Host Feasibility & Latency Evidence (`HOST_FEASIBILITY_AND_LATENCY_REPORT.md`, `sprint_03_latency_observations.json`):** Inspected installed Antigravity `44.9.1` (`resources/app.asar` `dist/paths.js`, `dist/main.js`) verifying `os.homedir()/.gemini` resolution without desktop CLI isolation flags and absence of `agy` CLI / `google-antigravity` SDK; stopped live desktop experiments and documented human isolation setups. Captured full individual latency observations (`0` failed exits): in-process L1–L5 `P95 = 3.4972 ms`, persistent TCP daemon `P95 = 25.4908 ms`, per-turn `cmd /c python -B -S` `P95 = 235.5160 ms`.
+- **Hardened Evaluation Launcher v2 (`governed_eval_launcher_v2.py`):** Closed `S02-A01`–`S02-A06` via process-bound `OperatorTrustRoot`, HMAC-anchored SQLite `TrustedSQLitePermissionLedger`, pre-dispatch authorization separation, `REGISTERED_EVALUATORS` callable SHA-256 verification, hard-pinned 4-file canonical historical screening (`ALLOW_SCREENING_WAIVER = False`), and complete Rev2 disposition validation. Adversarial suite `test_governed_eval_launcher_v2.py` passed (`6/6 OK`, including 4-process `subprocess.Popen` SQLite concurrency race).
+- **Human Readiness Decision Sheet (`TRACK_B_DEV_V1_HUMAN_DECISION_SHEET.md`):** Consolidated sequential operator sign-offs required before `TRACK_B_DEV_V1` authoring, annotation, screening, sealing, and `P6` evaluation.
+
+---
+
+## [`Sprint 01` & `Sprint 02` — `P0` Closure, `P1` Contracts, Isolated `P2` Sandbox & Launcher v1] — 2026-12-12
+
+### Added (`commandment_master/sprint_01/`, `commandment_master/sprint_02/`)
+- **`P0` Formal Closure & `P1` Product Contract (`sprint_01/`):** Recorded formal human `P0` closure (carrying exceptions `P0-C01`–`P0-C03`) and consolidated the `P1` lexical firewall contract (`PRODUCT_AND_ARCHITECTURE_CONTRACT.md`) alongside synthetic `P2` harness checks (`test_harness_p2_integration.py`: `7/7 OK`) and `EVALUATION_READINESS_ACTION_PLAN.md` (`PREF-01`–`05`).
+- **`P2-LIVE-01` Isolation & Architecture Comparison (`sprint_02/`):** Verified Architecture C external `.commandment/managed_skills/` discovery separation and real `cmd /c python` subprocess fail-open contracts inside ephemeral temp sandboxes (`test_p2_live_isolation.py`: `2/2 OK`), identifying per-invocation script startup (`151.36–195.11 ms` P95) vs. warm persistent loopback TCP (`16.65 ms` P95). Marked `P2-LIVE-01` partial pending live host isolation.
+- **Hardened Evaluation Launcher v1 (`sprint_02/governed_eval_launcher.py`):** Implemented pure stdlib single-read `ExecutableDatasetSnapshot`, `strict_json_loads`, `PRODUCTION_QUOTAS`, external HMAC verification, and transactional `SQLitePermissionLedger` (`test_governed_eval_launcher.py`: `11/11 OK`).
+
+---
+
 ## [`MP-P0-01` / `MP-P0-02` — Master Project Reconciliation & Preserved Research] — 2026-12-12
 
 ### Added & Reconciled (`commandment_master/`, `commandment_project_state_audit/`, & Pre-P1 Artifacts)

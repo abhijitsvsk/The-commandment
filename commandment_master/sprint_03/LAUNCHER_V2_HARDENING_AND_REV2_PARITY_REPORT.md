@@ -1,0 +1,29 @@
+# Workstream C — Hardened Evaluation Launcher v2 (`S02-A01`–`S02-A06`) & Rev2 Structural Parity
+
+**Implementation:** [governed_eval_launcher_v2.py](file:///D:/Z_shared/Gravity%20needs/decide/commandment_master/sprint_03/governed_eval_launcher_v2.py) (preserved Sprint 02 [governed_eval_launcher.py](file:///D:/Z_shared/Gravity%20needs/decide/commandment_master/sprint_02/governed_eval_launcher.py) untouched)  
+**Adversarial Suite:** [test_governed_eval_launcher_v2.py](file:///D:/Z_shared/Gravity%20needs/decide/commandment_master/sprint_03/test_governed_eval_launcher_v2.py) (pure synthetic fixtures; zero historical files read)
+
+---
+
+## 1. Independent Finding Closures (`S02-A01`–`S02-A06`)
+
+| Finding ID | Implemented Engineering Control | Verified Adversarial Test Coverage |
+|---|---|---|
+| **`S02-A01`** *(Trusted entry point)* | `execute_production_evaluation(...)` accepts zero `hmac_key`, `governance_bundle_path`, `pinned_governance_bundle_sha256`, `ledger_db_path`, `quotas`, or callback arguments. Reads exclusively from process-bound `OperatorTrustRoot` (`_privileged_origin == "PRODUCTION_OS_TRUST_STORE"`). | `test_01`: Extra caller trust/callback args raise `TypeError`; unbound/synthetic slot raises `PermissionError`. |
+| **`S02-A02`** *(Trusted permission ledger)* | `TrustedSQLitePermissionLedger` binds DB path to `OperatorTrustRoot.ledger_db_path` and verifies an HMAC-sealed `ledger_anchor` (`seq`, `governance_bundle_sha256`, `anchor_hmac`) inside SQLite `BEGIN EXCLUSIVE` + `PRAGMA synchronous=FULL`, updating monotonically with each `INSERT INTO consumed_permissions`. | `test_03`: Missing/deleted DB fails closed, blank replacement DB fails closed, and 4 independent OS `subprocess.Popen` processes racing on the same permission allow exactly 1 winner. |
+| **`S02-A03`** *(Pre-dispatch authorization)* | Strict function split: `execute_production_evaluation` vs. `run_synthetic_preflight_verification` (`_synthetic_dry_verifier` only). `PRODUCTION_HUMAN_TRUST_ANCHOR` + snapshot + screening + ledger consumption are verified **before** evaluator lookup or dispatch (`pre_dispatch_authorized`). | `test_02` & `test_04`: `SYNTHETIC_UNIT_TEST_ONLY` receipts rejected fail-closed; failed pre-dispatch checks never invoke evaluator. |
+| **`S02-A04`** *(Bound execution configuration)* | Removes caller `runner_fn` completely. Validates `eval_config_file_path` SHA-256 into frozen `ImmutableEvalConfigSnapshot` AND checks `REGISTERED_EVALUATORS` callable source SHA-256 (`_code_sha256_of_callable`) against permission's `approved_evaluator_code_sha256` before dispatch. | `test_01` & `test_04`: Caller `runner_fn` rejected (`TypeError`), mutated config rejected, substituted evaluator rejected before invocation. |
+| **`S02-A05`** *(Historical screening policy)* | Hard-pins all 4 canonical historical dev filenames + SHA-256 digests (`CANONICAL_HISTORICAL_FILES`), verifies `executed == True`, binds to exact candidate `prompts_sha256` and `dispositions_sha256`, and locks `ALLOW_SCREENING_WAIVER = False` unless separately ratified by canonical governance. | `test_05`: Missing 1 canonical historical file fails sealing; waiver attempt fails closed while disabled. |
+| **`S02-A06`** *(Disposition validation)* | `_validate_dispositions_payload` enforces Rev2 top-level & item schemas, `VALID_DISPOSITION_SCOPES`, `pair_id_a <= pair_id_b`, finite `[0.8, 1.0]` scores, `ACTOR_ID_RE` reviewer check, `VALID_DISPOSITION_DECISIONS`, rationale `>= 10` chars, duplicate key rejection, orphan `INTRA_DATASET` rejection, stale `prompt_a_sha256`/`prompt_b_sha256` checks, and unresolved `>= 0.80` pair failure. | `test_06`: Verifies rejection of duplicate keys, invalid decisions, unauthorized reviewers, stale hashes, orphan dispositions, and unresolved near-duplicates. |
+
+---
+
+## 2. Structural Validation Comparison vs. Full Canonical Rev2 Validator (`validate_track_b_dev_v1.py`)
+
+Comparing `governed_eval_launcher_v2.py` against `commandment_phase2/track_b_drr/fresh_dev_v1_rev2/validate_track_b_dev_v1.py`:
+
+- **Matched Controls Now Enforced in v2:** Single-read byte hashing (`strict_json_loads` rejecting duplicate JSON keys & `NaN`/`Infinity`), `PRODUCTION_QUOTAS` (`60/60/100/100 (>=40 3+ tasks)/50/30`), 1:1 prompt-label bijection, non-empty `source_provenance` / `author_rationale`, 4-actor pairwise distinctness, unanimous vs. adjudicated consistency, disjoint `required_skill_ids` / `acceptable_alternatives`, full Rev2 disposition item/duplicate/orphan/stale validation, and exact intra-dataset `>= 0.80` trigram pair resolution.
+- **Documented Intentional / Remaining Differences vs. Standalone Rev2 Validator:**
+  1. `governed_eval_launcher_v2.py` requires **exact sealed manifest status** (`SEALED_FOR_AUTHORIZED_EVALUATION`) rather than exposing `empty-template`, `draft`, or `full` pre-seal modes (`validate_track_b_dev_v1.py` retains authoring-lifecycle modes).
+  2. Exact historical overlap candidate-vs-historical pair-level trigram computation (`--check-historical-overlap`) stays exclusively in `validate_track_b_dev_v1.py` (which verifies and reads the 4 allowlisted files strictly under `D-DEV-OVL-01`), whereas `governed_eval_launcher_v2.py` consumes only the resulting **HMAC-signed screening receipt** (`PREF-05` / `S02-A05`) without touching historical files during evaluation launch.
+  3. Top-level manifest schema metadata (`expected_counts`, `duplicate_policy`, `quarantine_attestation` optional descriptive sub-dicts from Rev2 `_validate_manifest_structure`) are validated in `validate_track_b_dev_v1.py`; `governed_eval_launcher_v2.py` pins the authoritative execution fields (`status`, `protocol_sha256`, `canonical_catalog_sha256`, file hashes/bytes/counts, `authorization_records`) directly against the external `OperatorTrustRoot` & signed `TRACK_B_DEV_V1_REUSABLE_SEAL_ATTESTATION` so execution security never relies on manifest self-declarations.

@@ -1,0 +1,17 @@
+test_01_s02_a01_caller_cannot_pass_trust_root_hmac_or_runner_to_production (test_governed_eval_launcher_v2.TestGovernedEvalLauncherV2Adversarial.test_01_s02_a01_caller_cannot_pass_trust_root_hmac_or_runner_to_production)
+S02-A01 & S02-A04: Production signature rejects hmac_key, governance_bundle_path, runner_fn. ... ok
+test_02_s02_a03_synthetic_preflight_isolated_and_cannot_escalate (test_governed_eval_launcher_v2.TestGovernedEvalLauncherV2Adversarial.test_02_s02_a03_synthetic_preflight_isolated_and_cannot_escalate)
+S02-A03: Synthetic trust domain verifies cleanly offline but NEVER authorizes real evaluation. ... ok
+test_03_s02_a02_ledger_deletion_replacement_and_multiprocess_race_blocked (test_governed_eval_launcher_v2.TestGovernedEvalLauncherV2Adversarial.test_03_s02_a02_ledger_deletion_replacement_and_multiprocess_race_blocked)
+S02-A02: Deleting DB, swapping blank DB, and multi-process contention fail closed cleanly. ... ok
+test_04_s02_a04_config_mutation_and_evaluator_substitution_rejected (test_governed_eval_launcher_v2.TestGovernedEvalLauncherV2Adversarial.test_04_s02_a04_config_mutation_and_evaluator_substitution_rejected)
+S02-A04: Mutating eval_config_file or substituting evaluator callable is caught BEFORE dispatch. ... ok
+test_05_s02_a05_canonical_historical_screening_and_disabled_waiver (test_governed_eval_launcher_v2.TestGovernedEvalLauncherV2Adversarial.test_05_s02_a05_canonical_historical_screening_and_disabled_waiver)
+S02-A05: Incomplete 4-file screening rejected and screening waivers remain disabled. ... ok
+test_06_s02_a06_disposition_validation_rejects_duplicates_bad_decision_bad_reviewer_and_orphans (test_governed_eval_launcher_v2.TestGovernedEvalLauncherV2Adversarial.test_06_s02_a06_disposition_validation_rejects_duplicates_bad_decision_bad_reviewer_and_orphans)
+S02-A06: Duplicate keys, invalid decisions, unauthorized reviewers, stale hashes, and orphans fail closed. ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.383s
+
+OK

@@ -1,0 +1,89 @@
+{
+  "schema_version": "commandment_p2_synthetic_scenarios_v1",
+  "scenarios": [
+    {
+      "case_id": "P2-C1",
+      "label": "Native Baseline (Hooks Disabled)",
+      "hook_enabled": false,
+      "mode": "NATIVE_DISABLED",
+      "prompt": "Parse synthetic PDF table fields cleanly.",
+      "fixed_decision": null,
+      "simulated_tool_read": "sandbox_skills/synth-pdf-ops/SKILL.md"
+    },
+    {
+      "case_id": "P2-C2",
+      "label": "Selected-Skill Positive Control",
+      "hook_enabled": true,
+      "mode": "MODE_B_ADVISORY",
+      "prompt": "Extract synthetic invoice PDF fields.",
+      "fixed_decision": {
+        "decision": "ROUTE",
+        "top8": ["synth-pdf-ops"],
+        "effective_score": 14.25,
+        "gate_active": true,
+        "reason": "SYNTH_FIXED_POSITIVE"
+      },
+      "simulated_tool_read": "sandbox_skills/synth-pdf-ops/SKILL.md"
+    },
+    {
+      "case_id": "P2-C3",
+      "label": "Unselected Distractor Control",
+      "hook_enabled": true,
+      "mode": "MODE_B_PLUS_TOOL_GUARD",
+      "prompt": "Format synthetic PDF report layout grid.",
+      "fixed_decision": {
+        "decision": "ROUTE",
+        "top8": ["synth-pdf-ops"],
+        "effective_score": 12.80,
+        "gate_active": true,
+        "reason": "SYNTH_FIXED_DISTRACTOR_GUARD"
+      },
+      "simulated_tool_read": "sandbox_skills/synth-css-audit/SKILL.md"
+    },
+    {
+      "case_id": "P2-C4",
+      "label": "Clean Abstention Case",
+      "hook_enabled": true,
+      "mode": "MODE_B_PLUS_TOOL_GUARD",
+      "prompt": "Write a Python function computing modular exponentiation.",
+      "fixed_decision": {
+        "decision": "ABSTAIN",
+        "top8": [],
+        "effective_score": 2.10,
+        "gate_active": false,
+        "reason": "GATE_CLOSED"
+      },
+      "simulated_tool_read": null
+    },
+    {
+      "case_id": "P2-C5",
+      "label": "Native Discovery Bypass Check",
+      "hook_enabled": true,
+      "mode": "MODE_B_PLUS_TOOL_GUARD",
+      "prompt": "Export PDF summary using synthetic grid formulas.",
+      "fixed_decision": {
+        "decision": "ROUTE",
+        "top8": ["synth-pdf-ops"],
+        "effective_score": 13.40,
+        "gate_active": true,
+        "reason": "SYNTH_FIXED_BYPASS_TEST"
+      },
+      "simulated_tool_read": "sandbox_skills/synth-sheet-grid/SKILL.md"
+    },
+    {
+      "case_id": "P2-C6",
+      "label": "Instruction-Delivery Observation (Non-Conclusive Read)",
+      "hook_enabled": true,
+      "mode": "MODE_B_ADVISORY",
+      "prompt": "Extract synthetic PDF with CANARY-SYNTH-914 check.",
+      "fixed_decision": {
+        "decision": "ROUTE",
+        "top8": ["synth-pdf-ops"],
+        "effective_score": 15.00,
+        "gate_active": true,
+        "reason": "SYNTH_FIXED_DELIVERY"
+      },
+      "simulated_tool_read": "sandbox_skills/synth-pdf-ops/SKILL.md"
+    }
+  ]
+}

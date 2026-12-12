@@ -46,15 +46,21 @@ In reality, **no connected end-to-end pipeline exists**. The codebase consists o
   ├── route6_math_engine/math_engine.py (Route 6.1 Milestone 1 LLR math only; no NL extractor)
   └── commandment_phase2/controlled_engineering_transition/r1_r2_isolated_research.py (Synthetic R1/R2)
 
-[Disconnected Antigravity Hook Surface (DISABLED)]
-  Antigravity IDE ──(disabled: .agents/hooks.json "enabled": false)──X──► phase0_spike/spike_hook.py
-     ├── Does NOT import any router above
-     ├── PreInvocation: hardcoded test probes + JSON diagnostic log (python_e2e_rec p95 = 406.793 ms)
-     └── PreToolUse: unconditional {"decision": "allow"} (host unmarshal errors fail closed)
+[Executable Offline Vertical Prototype (Sprint 03: commandment_master/sprint_03/prototype/)]
+  L1 Managed Discovery (outside .agents/.gemini) ──► L2 Isolated BM25 (drr_gate)
+     ──► L3 SyntheticDRRB2AAdapter / Canonical PassThrough
+     ──► L4 Snapshot-Bound Orchestration + Fail-Open Guard
+     ──► L5 AntigravityHookAdapter + MockAntigravityHost (7/7 tests OK; in-process P95 = 3.50 ms)
 
-[Isolated Evaluation Readiness Tooling]
-  fresh_dev_v1_rev2/validate_track_b_dev_v1.py + controlled_engineering_transition/trusted_eval_preflight.py
-  (Synthetic-verified; TRACK_B_DEV_V1 templates hold 0 authored prompts; unlinked to live runner)
+[Disconnected Antigravity Host Surface (DISABLED / ISOLATION BLOCKED)]
+  Antigravity Desktop 44.9.1 (os.homedir()/.gemini hardcoded in dist/paths.js; agy/SDK absent)
+     ──(disabled: .agents/hooks.json "enabled": false)──X──► phase0_spike/spike_hook.py
+     ├── Does NOT import DRR routers or Sprint 03 prototype
+     └── Per-turn cmd /c script spawn measures 150.74-242.70 ms P95 (vs TCP daemon 25.49 ms P95)
+
+[Hardened Evaluation Readiness Tooling (Sprints 02-03)]
+  fresh_dev_v1_rev2/validate_track_b_dev_v1.py + sprint_03/governed_eval_launcher_v2.py
+  (PREF-01..05 & S02-A01..06 synthetic-verified 6/6 OK; TRACK_B_DEV_V1 holds 0 authored prompts)
 ```
 
 ---

@@ -1,0 +1,12 @@
+test_01_cli_demo_executes_end_to_end (test_prototype_vertical.TestFiveLayerVerticalPrototype.test_01_cli_demo_executes_end_to_end) ... ok
+test_02_repeated_deterministic_runs_and_ordering (test_prototype_vertical.TestFiveLayerVerticalPrototype.test_02_repeated_deterministic_runs_and_ordering) ... ok
+test_03_catalog_change_detection_and_stale_snapshot_rejection (test_prototype_vertical.TestFiveLayerVerticalPrototype.test_03_catalog_change_detection_and_stale_snapshot_rejection) ... ok
+test_04_missing_selected_content_fails_open (test_prototype_vertical.TestFiveLayerVerticalPrototype.test_04_missing_selected_content_fails_open) ... ok
+test_05_duplicate_identity_and_native_path_safety_rejected (test_prototype_vertical.TestFiveLayerVerticalPrototype.test_05_duplicate_identity_and_native_path_safety_rejected) ... ok
+test_06_malformed_requests_abstention_errors_and_timeouts (test_prototype_vertical.TestFiveLayerVerticalPrototype.test_06_malformed_requests_abstention_errors_and_timeouts) ... ok
+test_07_session_isolation_and_within_session_deduplication (test_prototype_vertical.TestFiveLayerVerticalPrototype.test_07_session_isolation_and_within_session_deduplication) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.541s
+
+OK

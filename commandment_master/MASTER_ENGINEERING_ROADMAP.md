@@ -37,3 +37,16 @@
 1. **Parallel Tracks After `P1`:** `P2` (Antigravity host integration feasibility) and `P5` (`TRACK_B_DEV_V1` + preflight closure) have **zero dependency on each other** and should be scheduled independently once `P1` contracts exist.
 2. **`R1`/`R2` Non-Blocking Policy (`P0-F03`):** `R1` (canonical corpus deduplication) and `R2` (`BM25F`) are **prioritized experimental hypotheses**, NOT mandatory product release prerequisites. If `DRR B2-A` passes `P6`/`P7`, v1 product release proceeds cleanly without waiting on `R3`–`R7` research.
 3. **Separate Development vs. Confirmation (`P0-F04`):** `P6` selects and freezes on fresh dev `TRACK_B_DEV_V1`; `P7` conducts single-shot independent blind confirmation on separate held-out datasets (`Suite v4` remains permanently quarantined).
+
+---
+
+## 3. Current Execution Progress Snapshot (`Sprint 01`–`Sprint 03`, `2026-12-12`)
+
+| Phase | Current Status | Verified Evidence & Remaining Gate |
+|---|---|---|
+| **`P0`** | **Closed (w/ Exceptions)** | Formal human closure in Sprint 01 carrying exceptions `P0-C01`–`P0-C03` to the next authorized commit. |
+| **`P1`** | **Contract Written** | Consolidated in [PRODUCT_AND_ARCHITECTURE_CONTRACT.md](sprint_01/PRODUCT_AND_ARCHITECTURE_CONTRACT.md). |
+| **`P2`** | **Partial / Host Blocked** | Sandbox hooks & outside-`.agents/` managed storage verified (`sprint_02`); live host testing halted on Desktop `44.9.1` `os.homedir()/.gemini` coupling + absent `agy`/SDK (`sprint_03/HOST_FEASIBILITY_AND_LATENCY_REPORT.md`). |
+| **`P3` / `P4` Slice** | **Offline Prototype Verified** | L1–L5 pure-stdlib prototype (`sprint_03/prototype/` `7/7 OK`), in-process `3.50 ms` P95, persistent TCP daemon `25.49 ms` P95. Live transport binding still awaits `P2` host isolation setup. |
+| **`P5`** | **Infra Hardened / Awaiting Human Sign-Off** | `PREF-01`–`05` & `S02-A01`–`06` closed in `governed_eval_launcher_v2.py` (`6/6 OK`); awaiting operator decisions in `TRACK_B_DEV_V1_HUMAN_DECISION_SHEET.md`. |
+| **`P6`–`P9`** | **Blocked / Unstarted** | Gated sequentially behind `P5` dataset seal (`D-DEV-*`), `P7` confirmation, `P8` validation, and `AUTH-11`. |

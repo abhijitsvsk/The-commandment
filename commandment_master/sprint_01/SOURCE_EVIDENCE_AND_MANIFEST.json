@@ -1,0 +1,149 @@
+{
+  "sprint_id": "SPRINT_01_P0_CLOSURE_P1_CONTRACT_P2_FEASIBILITY",
+  "generated_date": "2026-12-12",
+  "repo_head_commit": "1859233b6ad6e8e9964ee5fbb4a64be590a3e7ce",
+  "authoritative_sources_inspected": [
+    {
+      "path": "C:\\Users\\jithu\\AppData\\Local\\Programs\\antigravity\\version",
+      "observed": "44.9.1"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\SKILL.md",
+      "lines": "1-109"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\hooks.md",
+      "lines": "1-429"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\skills.md",
+      "lines": "1-70"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\plugins.md",
+      "lines": "1-112"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\json_configs.md",
+      "lines": "1-118"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\agy-customizations\\docs\\rules.md",
+      "lines": "1-40"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\SKILL.md",
+      "lines": "1-65"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\app.md",
+      "lines": "1-85"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\cli.md",
+      "lines": "1-44"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\ide.md",
+      "lines": "1-76"
+    },
+    {
+      "path": "C:\\Users\\jithu\\.gemini\\antigravity\\builtin\\skills\\antigravity_guide\\references\\sdk.md",
+      "lines": "1-94"
+    },
+    {
+      "path": ".agents/hooks.json",
+      "lines": "1-36"
+    },
+    {
+      "path": "phase0_spike/spike_hook.py",
+      "lines": "1-309"
+    },
+    {
+      "path": "phase0_spike/spike_hook.js",
+      "lines": "1-51"
+    },
+    {
+      "path": "phase0_spike/test_fail_open.py",
+      "lines": "1-114"
+    },
+    {
+      "path": "phase0_spike/probe_transcript.py",
+      "lines": "1-55"
+    },
+    {
+      "path": "phase0_spike/benchmark_results.json",
+      "lines": "1-126"
+    },
+    {
+      "path": "phase0_spike/fail_open_results.json",
+      "lines": "1-32"
+    },
+    {
+      "path": "commandment_phase2/controlled_engineering_transition/trusted_eval_preflight.py",
+      "lines": "1-606"
+    },
+    {
+      "path": "commandment_phase2/track_b_drr/fresh_dev_v1_rev2/validate_track_b_dev_v1.py",
+      "lines": "1-100 (+ earlier Rev2 sections)"
+    }
+  ],
+  "artifact_count": 11,
+  "artifacts": [
+    {
+      "relative_path": "commandment_master/sprint_01/ANTIGRAVITY_INTEGRATION_FEASIBILITY_REPORT.md",
+      "bytes": 7787,
+      "sha256": "A823B30DC669B3045828D788777467C7FB907F9D85CA650799CF8BC878E1B2A0"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/EVALUATION_READINESS_ACTION_PLAN.md",
+      "bytes": 5977,
+      "sha256": "541DC992B07E047066326D30E518782694CD541A6C5380A952D8A0F6AF0B3831"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/fixtures/fixed_routing_scenarios.json",
+      "bytes": 2829,
+      "sha256": "3FA2781A880AA688F97B6C8CBE24A08204754627EEEE440FFF3F0404EE1E8436"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/fixtures/synthetic_skills.json",
+      "bytes": 1235,
+      "sha256": "C70027AEBF78BAE72492834F89A39F02D9EE29492BEFCA0502C68F58BA3C4147"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/harness_p2_integration.py",
+      "bytes": 12020,
+      "sha256": "1AD5FBDA4F1ACC5D1BDF1EB2577B38399C9A89E22BCB7E6B34EE0A2E03C3C662"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/ISOLATED_INTEGRATION_EXPERIMENT_SPEC.md",
+      "bytes": 5217,
+      "sha256": "153ED5F433CB655F011867396FE095F8D6607DED38B3D0C09599AAA2D508476F"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/P0_CLOSURE_AND_BASELINE_VERIFICATION.md",
+      "bytes": 4292,
+      "sha256": "C8AFC08F23E135AB9861861ED6921C30280B4449679AC81920429128BE570175"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/PRODUCT_AND_ARCHITECTURE_CONTRACT.md",
+      "bytes": 8708,
+      "sha256": "D8700C80CC8F8BC91CAB2085E2790F2B98BE2D074B9AE40004909BC9E5753669"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/SPRINT_01_DECISIONS_AND_BLOCKERS.md",
+      "bytes": 4243,
+      "sha256": "D7542D1B2BEFC72AC23F386ECB5294BB6A05EA4D82848C932B5EE78E5E5B1DA7"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/SYNTHETIC_HARNESS_TEST_EVIDENCE.txt",
+      "bytes": 2598,
+      "sha256": "C4560003E6BC503FFE0F207E3855A828B6579DA5909C57EE32CE6F6755E91B42"
+    },
+    {
+      "relative_path": "commandment_master/sprint_01/test_harness_p2_integration.py",
+      "bytes": 7535,
+      "sha256": "65D9EEBF7B82B5D5A3BCD4C5F0FF21A3907AFCEE5EAE7B1C0CAA7ABA9B70E0CF"
+    }
+  ]
+}

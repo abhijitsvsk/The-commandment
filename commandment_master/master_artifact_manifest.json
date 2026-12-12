@@ -1,8 +1,15 @@
 {
   "task_id": "MP-P0-02",
   "generated_date": "2026-12-12",
-  "artifact_count": 16,
+  "checkpoint_commit": "1859233b6ad6e8e9964ee5fbb4a64be590a3e7ce",
+  "artifact_count": 18,
   "artifacts": [
+    {
+      "filename": "GIT_COMMIT_AND_PUSH_EVIDENCE.txt",
+      "relative_path": "commandment_master/GIT_COMMIT_AND_PUSH_EVIDENCE.txt",
+      "bytes": 1263,
+      "sha256": "184E2C013C9EF61BC989655635829D6E6C4E1781426A8B7011EB2EEDB39820EC"
+    },
     {
       "filename": "MASTER_ARCHITECTURE.md",
       "relative_path": "commandment_master/MASTER_ARCHITECTURE.md",
@@ -62,6 +69,12 @@
       "relative_path": "commandment_master/P0_RECONCILIATION_REPORT.md",
       "bytes": 13397,
       "sha256": "F70E8C1F533FA4BCD790AC656DC2A9E43C4696FF512D52875A5B7B4801AC490F"
+    },
+    {
+      "filename": "P0_REPOSITORY_CHECKPOINT_REPORT.md",
+      "relative_path": "commandment_master/P0_REPOSITORY_CHECKPOINT_REPORT.md",
+      "bytes": 3318,
+      "sha256": "2B900BFBB36F76CA208C5D59966427F196ED8830B16555D2E6C7437252D0AD5F"
     },
     {
       "filename": "P1_TASK_PROPOSAL.md",

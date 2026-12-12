@@ -1,0 +1,29 @@
+SPRINT 01 — P2 SYNTHETIC HARNESS & WINDOWS LATENCY EVIDENCE
+===========================================================
+Python Interpreter: C:\Users\jithu\anaconda3\python.exe (3.13.5)
+Flags: python -B -m unittest discover -s commandment_master/sprint_01 -p test_harness_p2_integration.py -v
+Exit Code: 0
+
+STDERR (Unit Test Results):
+test_p2_c1_native_baseline_disabled_returns_empty_and_allows_reads (test_harness_p2_integration.TestP2SyntheticIntegrationHarness.test_p2_c1_native_baseline_disabled_returns_empty_and_allows_reads) ... ok
+test_p2_c2_selected_positive_control_and_dedup_history_protection (test_harness_p2_integration.TestP2SyntheticIntegrationHarness.test_p2_c2_selected_positive_control_and_dedup_history_protection) ... ok
+test_p2_c3_and_p2_c5_unselected_distractor_and_bypass_denied_under_tool_guard (test_harness_p2_integration.TestP2SyntheticIntegrationHarness.test_p2_c3_and_p2_c5_unselected_distractor_and_bypass_denied_under_tool_guard) ... ok
+test_p2_c4_clean_abstention_emits_empty_and_no_block (test_harness_p2_integration.TestP2SyntheticIntegrationHarness.test_p2_c4_clean_abstention_emits_empty_and_no_block) ... ok
+test_p2_c6_read_file_is_non_conclusive_observation_only (test_harness_p2_integration.TestP2SyntheticIntegrationHarness.test_p2_c6_read_file_is_non_conclusive_observation_only) ... ok
+test_p2_c7_failure_and_fallback_fail_open_never_fail_closed_on_pre_tool_use (test_harness_p2_integration.TestP2SyntheticIntegrationHarness.test_p2_c7_failure_and_fallback_fail_open_never_fail_closed_on_pre_tool_use) ... ok
+test_p2_c8_in_process_adapter_submillisecond_and_no_production_imports (test_harness_p2_integration.TestP2SyntheticIntegrationHarness.test_p2_c8_in_process_adapter_submillisecond_and_no_production_imports) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.003s
+
+OK
+
+ISOLATED LATENCY COMPARISON (SYNTHETIC HARNESS + HOST SHELL BENCHMARK):
+1. Bare Windows `cmd /c echo {}` (N=24 warm, cold=47.866 ms): P50=27.633 ms | P95=39.513 ms | Min=23.471 ms | Max=43.403 ms
+2. In-Process `P2IntegrationAdapter.handle_stdin_json()` (N=50 warm, cold=0.0810 ms): P50=0.0120 ms | P95=0.0194 ms | Max=0.0290 ms
+
+Interpretation Note:
+- In-process adapter serialization & routing formatting executes in sub-millisecond time.
+- Because Antigravity `hooks.md` currently executes `type: command` via `cmd /c` on Windows,
+  bare shell invocation overhead alone (~40-46 ms P95) leaves near-zero headroom under 50.0 ms
+  even before any persistent daemon client startup or IPC pipe round-trip.
